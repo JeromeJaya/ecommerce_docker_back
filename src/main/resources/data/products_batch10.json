@@ -1,0 +1,182 @@
+[
+  {
+    "id": 271,
+    "name": "Gift Basket Gourmet Deluxe",
+    "insertDate": "2024-02-03T14:00:00",
+    "description": "Luxurious gourmet gift basket filled with premium chocolates cheeses and artisan treats. Hand-selected assortment of international delicacies appeals to sophisticated palates. Elegant wicker basket with ribbon presentation ready for immediate gift giving. Includes wine crackers preserves and truffles for complete tasting experience. Perfect for corporate gifts housewarmings and special celebrations. Each item carefully chosen for quality and exceptional flavor profile. Accompanying gift card allows personalized message for recipient. Secure packaging ensures contents arrive in perfect condition. Memorable gift that shows thoughtfulness and good taste. Suitable for food lovers and anyone who appreciates fine dining experiences.",
+    "categoryName": "Gifts & Occasions",
+    "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=400",
+    "price": 4180
+  },
+  {
+    "id": 272,
+    "name": "Personalized Photo Album",
+    "insertDate": "2024-02-03T14:30:00",
+    "description": "Beautiful leather-bound photo album with custom embossed name or message on cover. Holds 200 4x6 photos with memo space for captions and dates. Acid-free archival pages preserve precious memories for generations to come. Elegant design complements home decor when displayed on coffee table or bookshelf. Perfect wedding anniversary baby shower or retirement gift. Professional gift wrapping available for impressive presentation. Available in multiple leather colors to match recipient preferences. Protective box included for storage and safekeeping. Quality craftsmanship ensures album lasts as long as memories inside. Create lasting keepsake for milestone celebrations and life events.",
+    "categoryName": "Gifts & Occasions",
+    "image": "https://images.unsplash.com/photo-1512909006721-3d6018887383?w=400",
+    "price": 6710
+  },
+  {
+    "id": 273,
+    "name": "Spa Gift Set Relaxation",
+    "insertDate": "2024-02-03T15:00:00",
+    "description": "Complete spa experience gift set brings luxury relaxation to home environment. Includes bath bombs body scrub lotion candle and plush bathrobe for pampering. Natural ingredients nourish skin while aromatherapy calms mind and reduces stress. Beautifully packaged in reusable gift box with ribbon and gift tag. Perfect for birthdays Mother's Day teacher appreciation and self-care encouragement. Products suitable for sensitive skin types with gentle formulations. Creates memorable at-home spa day without expensive salon prices. Thoughtful gift for anyone needing relaxation and stress relief. High-quality items rival professional spa products in effectiveness. Encourages recipient to prioritize self-care and wellness.",
+    "categoryName": "Gifts & Occasions",
+    "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=400",
+    "price": 7740
+  },
+  {
+    "id": 274,
+    "name": "Wine Gift Box Set",
+    "insertDate": "2024-02-03T15:30:00",
+    "description": "Elegant wine gift set includes premium red wine and essential accessories. Stainless steel corkscrew wine stopper and drip ring complete the experience. Wooden box with hinged lid provides sophisticated presentation and storage. Suitable for wine enthusiasts and casual drinkers alike. Perfect for housewarmings dinner parties and corporate thank-you gifts. Wine selected for broad appeal with smooth approachable flavor profile. Accessories made from quality materials for lasting durability. Gift message card included for personalized sentiment. Professional packaging prevents breakage during shipping. Creates memorable unboxing experience for recipient.",
+    "categoryName": "Gifts & Occasions",
+    "image": "https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=400",
+    "price": 4920
+  },
+  {
+    "id": 275,
+    "name": "Birthday Gift Box Surprise",
+    "insertDate": "2024-02-03T16:00:00",
+    "description": "Curated birthday gift box contains assortment of treats gadgets and fun surprises. Each box themed for different interests like self-care tech or gourmet food. High-quality items selected for delight factor and practical usefulness. Beautiful presentation eliminates need for additional wrapping. Suitable for friends family coworkers and hard-to-shop-for recipients. Monthly subscription option available for year-long celebration. Unboxing experience designed for maximum joy and excitement. Items change seasonally keeping gifts fresh and interesting. Gift message included to personalize for birthday celebrant. Convenient solution for last-minute birthday shopping needs.",
+    "categoryName": "Gifts & Occasions",
+    "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?w=400",
+    "price": 4900
+  },
+  {
+    "id": 276,
+    "name": "Anniversary Keepsake Box",
+    "insertDate": "2024-02-03T16:30:00",
+    "description": "Beautiful wooden keepsake box commemorates wedding anniversaries and milestone celebrations. Personalized engraving includes couple names date and anniversary year. Velvet-lined interior protects treasured mementos and jewelry inside. Compact size stores easily on dresser or nightstand for daily viewing. Perfect for storing wedding photos love letters and special tokens. Available in various wood finishes to match home decor. Heirloom-quality craftsmanship ensures lasting beauty for decades. Meaningful gift that becomes more valuable over time. Includes care instructions for maintaining wood finish. Symbolizes lasting love and commitment between partners.",
+    "categoryName": "Gifts & Occasions",
+    "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=400",
+    "price": 3280
+  },
+  {
+    "id": 277,
+    "name": "New Baby Gift Hamper",
+    "insertDate": "2024-02-03T17:00:00",
+    "description": "Thoughtful baby gift hamper welcomes new arrival with essential items and treats. Includes organic onesies soft blanket baby care products and parent snacks. Gender-neutral design suitable for baby showers and surprise arrivals. Beautifully arranged in reusable fabric basket for nursery storage. High-quality items selected for safety and newborn comfort. Practical gifts parents will actually use during exhausting early weeks. Gift card allows personal message for growing family. Professional packaging ensures safe delivery to hospital or home. Celebrates new life while supporting new parents practically. Memorable gift that shows care for entire family unit.",
+    "categoryName": "Gifts & Occasions",
+    "image": "https://images.unsplash.com/photo-1512909006721-3d6018887383?w=400",
+    "price": 1700
+  },
+  {
+    "id": 278,
+    "name": "Graduation Gift Frame",
+    "insertDate": "2024-02-03T17:30:00",
+    "description": "Elegant graduation photo frame celebrates academic achievement with style and sophistication. Engraved with inspirational quote and space for custom message. Holds standard diploma size or 8x10 graduation photo. Quality wood or metal construction ensures lasting display for years. Available in school colors for personalized touch. Perfect for high school college and graduate school celebrations. Easel back and wall-mount options for versatile display. Gift box included for impressive presentation ceremony. Commemorates hard work and dedication to education. Inspires continued success in future endeavors and career.",
+    "categoryName": "Gifts & Occasions",
+    "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=400",
+    "price": 4880
+  },
+  {
+    "id": 279,
+    "name": "Holiday Ornament Collection",
+    "insertDate": "2024-02-03T18:00:00",
+    "description": "Set of six handcrafted holiday ornaments adds charm to Christmas tree decorating. Each ornament unique design with intricate details and quality materials. Durable construction withstands years of holiday use and storage. Gift box with ribbon ready for holiday gift giving. Collectible designs become treasured family traditions over time. Various themes available including religious nature and whimsical styles. Non-breakable options available for homes with children and pets. Creates memories with each year's tree decorating ritual. Perfect for ornament exchanges and hostess gifts. Beautiful addition to any Christmas decor collection.",
+    "categoryName": "Gifts & Occasions",
+    "image": "https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=400",
+    "price": 2330
+  },
+  {
+    "id": 280,
+    "name": "Thank You Gift Basket",
+    "insertDate": "2024-02-03T18:30:00",
+    "description": "Gratitude gift basket expresses appreciation with gourmet treats and thoughtful items. Curated selection of chocolates cookies tea and scented candle included. Beautiful presentation shows recipients how much their help meant. Perfect for thanking teachers mentors colleagues and helpful neighbors. Handwritten gift card conveys personal message of thanks. High-quality items demonstrate sincerity of appreciation gesture. Suitable for professional and personal thank you occasions. Reusable basket serves as reminder of gratitude long after contents enjoyed. Timely way to acknowledge kindness and support received. Strengthens relationships through meaningful acknowledgment.",
+    "categoryName": "Gifts & Occasions",
+    "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?w=400",
+    "price": 7390
+  },
+  {
+    "id": 281,
+    "name": "Facial Cleansing Brush Electric",
+    "insertDate": "2024-02-04T09:15:00",
+    "description": "Sonic facial cleansing brush removes makeup dirt and oil six times better than hands. Two-speed settings customize cleansing for sensitive and normal skin types. Waterproof design allows use in shower for convenient skincare routine. Rechargeable battery provides 30 uses per single charge for travel convenience. Gentle silicone bristles hygienic and resist bacteria buildup unlike nylon brushes. Timer ensures proper cleansing duration for optimal results. Compact size perfect for gym bag and travel skincare kit. Dermatologist recommended for clearer smoother skin texture. Improves absorption of serums and moisturizers after deep cleansing. Suitable for all skin types including acne-prone and sensitive.",
+    "categoryName": "Beauty & Personal Care",
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400",
+    "price": 520
+  },
+  {
+    "id": 282,
+    "name": "Vitamin C Serum Brightening",
+    "insertDate": "2024-02-04T09:45:00",
+    "description": "Potent 20% Vitamin C serum brightens skin tone and reduces dark spots effectively. Hyaluronic acid provides deep hydration plumping fine lines and wrinkles. Ferulic acid stabilizes formula and enhances antioxidant protection against environmental damage. Lightweight texture absorbs quickly without greasy residue or pilling under makeup. Daily use improves skin radiance and evens complexion within weeks. Suitable for all skin types including sensitive and acne-prone. Dark amber glass bottle preserves potency and extends shelf life. Cruelty-free and vegan formulation ethical beauty choice. Apply morning and evening before moisturizer for best results. Visible improvement in skin clarity and luminosity guaranteed.",
+    "categoryName": "Beauty & Personal Care",
+    "image": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=400",
+    "price": 390
+  },
+  {
+    "id": 283,
+    "name": "Yoga Mat Premium Thick",
+    "insertDate": "2024-02-04T10:15:00",
+    "description": "Extra-thick 6mm yoga mat provides cushioning and joint protection during practice. Non-slip textured surface maintains stability in hot yoga and sweaty sessions. Eco-friendly TPE material free from PVC latex and harmful chemicals. Lightweight and portable with carrying strap for studio and travel use. Double-sided design with alignment lines helps proper pose positioning. Closed-cell surface prevents sweat absorption and bacterial growth for hygiene. Durable construction withstands daily use without tearing or flaking. Easy to clean with damp cloth and mild soap after practice. Suitable for yoga pilates stretching and floor exercises. Available in multiple colors to match personal style preferences.",
+    "categoryName": "Health & Wellness",
+    "image": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400",
+    "price": 7720
+  },
+  {
+    "id": 284,
+    "name": "Resistance Bands Set 5",
+    "insertDate": "2024-02-04T10:45:00",
+    "description": "Complete set of five resistance bands with varying strength levels for progressive training. Color-coded bands from extra light to extra heavy accommodate all fitness levels. Versatile for strength training physical therapy stretching and rehabilitation exercises. Portable and lightweight perfect for home gym travel and outdoor workouts. Door anchor and handles included for expanded exercise possibilities. Natural latex construction provides consistent resistance and durability. Exercise guide demonstrates proper form for full-body workout routines. Cost-effective alternative to expensive gym memberships and bulky equipment. Suitable for beginners through advanced athletes seeking variety. Compact storage bag keeps bands organized and travel-ready.",
+    "categoryName": "Health & Wellness",
+    "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400",
+    "price": 9580
+  },
+  {
+    "id": 285,
+    "name": "Basketball Indoor/Outdoor",
+    "insertDate": "2024-02-04T11:15:00",
+    "description": "Official size 7 basketball suitable for competitive play and recreational shooting. Composite leather cover provides excellent grip in indoor and outdoor conditions. Deep channel design improves ball control for dribbling passing and shooting. Butyl bladder retains air shape and bounce consistency over time. NFHS approved for high school competition and practice use. Moisture-wicking surface maintains grip during intense sweaty games. Durable construction withstands asphalt concrete and hardwood court surfaces. Suitable for players age 12 and up including adults. Classic orange color with black lines for traditional basketball appearance. Pump included for maintaining optimal inflation pressure.",
+    "categoryName": "Sports & Outdoors",
+    "image": "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=400",
+    "price": 6490
+  },
+  {
+    "id": 286,
+    "name": "Tennis Racket Professional",
+    "insertDate": "2024-02-04T11:45:00",
+    "description": "Professional-grade tennis racket balances power and control for competitive players. Graphite composite frame provides lightweight strength and vibration dampening. 100 square inch head size offers generous sweet spot for forgiving shots. Pre-strung with synthetic gut strings ready for immediate court use. Comfortable grip size options accommodate various hand sizes and preferences. Suitable for intermediate to advanced players seeking performance upgrade. Includes protective head cover for transport and storage protection. String pattern optimized for spin generation and control. Modern design aesthetics with bold color accents. Improve your game with equipment matching your skill level.",
+    "categoryName": "Sports & Outdoors",
+    "image": "https://images.unsplash.com/photo-1461896836934- voices-6e9f5e2e7e1f?w=400",
+    "price": 3630
+  },
+  {
+    "id": 287,
+    "name": "Fiction Bestseller Collection",
+    "insertDate": "2024-02-04T12:15:00",
+    "description": "Curated collection of five bestselling fiction novels from award-winning authors. Diverse genres including mystery romance historical fiction and literary fiction. Hardcover editions with dust jackets for beautiful bookshelf display. Perfect for book clubs vacation reading and expanding literary horizons. Critically acclaimed titles that have captivated millions of readers worldwide. Thought-provoking stories that spark discussion and emotional connection. Quality binding ensures books withstand multiple readings and lending. Excellent gift for avid readers and book lovers of all ages. Escape into compelling narratives and unforgettable characters. Build personal library with contemporary literary classics.",
+    "categoryName": "Books & Stationery",
+    "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400",
+    "price": 1160
+  },
+  {
+    "id": 288,
+    "name": "Planner 2024 Leather",
+    "insertDate": "2024-02-04T12:45:00",
+    "description": "Premium leather 2024 planner organizes schedule goals and daily tasks with style. Monthly weekly and daily views accommodate various planning preferences. Goal-setting sections help track progress on personal and professional objectives. Ribbon bookmark and elastic closure keep place and protect pages. Quality paper prevents ink bleed-through from pens and markers. Pocket folder stores loose papers receipts and important documents. Professional appearance suitable for business meetings and office use. Start any month flexibility maximizes full year of use. Inspiring quotes and habit trackers support productivity and wellness. Thoughtful gift for organized professionals and students.",
+    "categoryName": "Books & Stationery",
+    "image": "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=400",
+    "price": 1530
+  },
+  {
+    "id": 289,
+    "name": "Remote Control Car Racing",
+    "insertDate": "2024-02-04T13:15:00",
+    "description": "High-speed remote control car reaches 20 mph for exciting racing action. 2.4GHz frequency allows multiple cars to race without interference. Four-wheel drive handles various terrains including grass gravel and pavement. Rechargeable battery provides 20 minutes of play per charge. Durable construction withstands crashes and rough play from enthusiastic kids. Responsive controls develop hand-eye coordination and spatial awareness. Suitable for ages 8 and up including adult hobby enthusiasts. LED headlights enable nighttime racing adventures. Independent suspension absorbs bumps for smooth stable handling. Perfect gift for birthdays holidays and outdoor family fun.",
+    "categoryName": "Toys & Games",
+    "image": "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=400",
+    "price": 320
+  },
+  {
+    "id": 290,
+    "name": "Board Game Strategy Classic",
+    "insertDate": "2024-02-04T13:45:00",
+    "description": "Classic strategy board game challenges players to outthink and outmaneuver opponents. 2-6 players ages 10 and up for family game nights and parties. Average 60-minute play time provides substantial entertainment value. High-quality game pieces and board construction for years of play. Easy to learn rules with deep strategic complexity for replayability. Encourages critical thinking negotiation and social interaction skills. Updated edition includes refined rules and improved components. Perfect for game collections and introducing new players to hobby gaming. Creates memorable experiences and friendly competition among players. Timeless entertainment that brings people together across generations.",
+    "categoryName": "Toys & Games",
+    "image": "https://images.unsplash.com/photo-1558060370-d644479cb6f7?w=400",
+    "price": 1780
+  }
+]

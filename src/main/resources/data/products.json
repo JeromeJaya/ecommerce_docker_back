@@ -1,0 +1,542 @@
+[
+  {
+    "id": 1,
+    "name": "Smart LED TV 55 inch",
+    "insertDate": "2024-01-15T10:30:00",
+    "description": "Experience stunning 4K resolution with this Smart LED TV featuring HDR support and vibrant colors. Built-in WiFi allows seamless streaming from popular apps like Netflix and YouTube. The slim bezel design maximizes screen space while complementing any living room decor. Multiple HDMI and USB ports provide versatile connectivity options for gaming consoles and media players. Voice control compatibility with Alexa and Google Assistant enables hands-free operation. The TV features advanced picture processing technology for smooth motion during fast scenes. Energy-efficient LED backlighting reduces power consumption while maintaining brightness. Dolby Audio delivers immersive sound quality for movies and music. Smart home integration allows control of compatible devices from your TV screen. Regular software updates ensure access to the latest features and security patches.",
+    "categoryName": "Electronics",
+    "image": "https://images.unsplash.com/photo-1498049860654-af1a5c5668ba?w=400",
+    "price": 17680
+  },
+  {
+    "id": 2,
+    "name": "Wireless Bluetooth Speaker",
+    "insertDate": "2024-01-15T11:00:00",
+    "description": "Portable wireless speaker delivers powerful 360-degree sound with deep bass and crystal-clear highs. Bluetooth 5.0 ensures stable connectivity up to 30 feet from your device. The waterproof design makes it perfect for pool parties and outdoor adventures. Built-in microphone enables hands-free calling with noise cancellation technology. Rechargeable battery provides up to 20 hours of continuous playback on a single charge. Compact size fits easily in backpacks for music on the go. Multi-device pairing allows switching between phone, tablet, and laptop seamlessly. Rugged construction withstands drops and impacts during travel. Aux input provides wired connection option for non-Bluetooth devices. Available in multiple colors to match your personal style and preferences.",
+    "categoryName": "Electronics",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400",
+    "price": 29350
+  },
+  {
+    "id": 3,
+    "name": "Digital Camera 24MP",
+    "insertDate": "2024-01-15T11:30:00",
+    "description": "Capture life's precious moments with this professional-grade 24-megapixel digital camera. The large APS-C sensor delivers stunning image quality even in low-light conditions. Fast autofocus system locks onto subjects quickly for sharp action shots. 4K video recording capability creates cinema-quality home movies with rich detail. Built-in WiFi and Bluetooth enable instant sharing to social media platforms. The tilting touchscreen LCD makes vlogging and selfies effortless. Multiple shooting modes cater to beginners and experienced photographers alike. RAW format support provides maximum flexibility for post-processing edits. Compact body design ensures comfortable handling during extended shooting sessions. Includes versatile kit lens covering wide-angle to portrait focal lengths for various scenarios.",
+    "categoryName": "Electronics",
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=400",
+    "price": 40460
+  },
+  {
+    "id": 4,
+    "name": "Wireless Earbuds Pro",
+    "insertDate": "2024-01-15T12:00:00",
+    "description": "Premium wireless earbuds feature active noise cancellation for immersive listening in any environment. Custom-tuned drivers deliver balanced sound with punchy bass and clear treble. Transparency mode lets you hear ambient sounds when needed for safety and awareness. Ergonomic design with multiple ear tip sizes ensures comfortable fit for all ear shapes. Touch controls on each earbud manage music playback and calls without reaching for your phone. Sweat and water resistance makes them ideal for workouts and outdoor activities. Charging case provides additional 24 hours of battery life beyond the 8-hour earbuds capacity. Quick charge feature gives 2 hours of playback from just 15 minutes of charging. Seamless pairing with both iOS and Android devices through Bluetooth 5.2 technology. Voice assistant support enables hands-free commands for messaging and navigation.",
+    "categoryName": "Electronics",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400",
+    "price": 38970
+  },
+  {
+    "id": 5,
+    "name": "Gaming Console Pro",
+    "insertDate": "2024-01-15T12:30:00",
+    "description": "Next-generation gaming console delivers stunning 4K graphics at 120fps for smooth immersive gameplay. Ultra-fast SSD eliminates loading times and enables instant game switching. Ray tracing technology creates realistic lighting and reflections in supported games. Backward compatibility lets you play thousands of titles from previous console generations. Built-in streaming apps transform your console into an entertainment hub for movies and shows. The redesigned controller features haptic feedback and adaptive triggers for tactile immersion. Expandable storage options accommodate your growing game library without compromise. Online multiplayer connects you with friends and gamers worldwide for competitive and cooperative play. Game Pass subscription provides access to hundreds of games for one monthly fee. Quiet operation ensures your gaming sessions never disturb others in your household.",
+    "categoryName": "Electronics",
+    "image": "https://images.unsplash.com/photo-1526738549149-8e07eca6c147?w=400",
+    "price": 13530
+  },
+  {
+    "id": 6,
+    "name": "Tablet 10.5 inch",
+    "insertDate": "2024-01-15T13:00:00",
+    "description": "Versatile tablet combines productivity and entertainment in a sleek portable package. The 10.5-inch Retina display showcases vibrant colors and sharp text for reading and browsing. Powerful processor handles multitasking between apps without lag or slowdown. Compatible with stylus for note-taking, drawing, and precise navigation. All-day battery life keeps you productive from morning meetings to evening entertainment. Stereo speakers deliver immersive audio for movies, music, and video calls. Front and rear cameras capture photos and enable high-quality video conferencing. Fingerprint sensor provides secure and convenient device unlocking. Split-screen multitasking allows running two apps simultaneously for enhanced productivity. Lightweight design makes it perfect for travel, commuting, and comfortable extended use.",
+    "categoryName": "Electronics",
+    "image": "https://images.unsplash.com/photo-1498049860654-af1a5c5668ba?w=400",
+    "price": 41650
+  },
+  {
+    "id": 7,
+    "name": "Smart Watch Series 7",
+    "insertDate": "2024-01-15T13:30:00",
+    "description": "Advanced smartwatch keeps you connected and healthy with comprehensive fitness tracking features. Always-on Retina display shows time and notifications without raising your wrist. ECG app and blood oxygen monitoring provide insights into your cardiovascular health. Built-in GPS tracks outdoor workouts accurately without needing your phone. Water resistance to 50 meters enables swimming and water sports tracking. Fall detection and emergency SOS offer peace of mind for active lifestyles. Sleep tracking analyzes your rest patterns and provides improvement suggestions. Cellular connectivity allows calls and texts even when away from your phone. Thousands of watch faces and apps customize the experience to your preferences. Fast charging gives 8 hours of use from just 15 minutes on the charger.",
+    "categoryName": "Electronics",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400",
+    "price": 39790
+  },
+  {
+    "id": 8,
+    "name": "External SSD 1TB",
+    "insertDate": "2024-01-15T14:00:00",
+    "description": "Ultra-fast external SSD provides blazing 1050MB/s transfer speeds for quick file backups. Rugged design withstands drops from up to 2 meters and is water-resistant for outdoor use. Compact pocket-sized form factor makes it ideal for travel and mobile workflows. 1TB capacity stores thousands of photos, hundreds of videos, and countless documents. USB-C connectivity ensures compatibility with modern laptops, tablets, and smartphones. Hardware encryption protects sensitive data from unauthorized access if lost or stolen. Shock-resistant construction keeps your data safe during daily commutes and adventures. Plug-and-play operation requires no software installation on Windows or Mac systems. LED indicator shows transfer status and drive health at a glance. Includes both USB-C to C and USB-C to A cables for maximum device compatibility.",
+    "categoryName": "Electronics",
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=400",
+    "price": 36280
+  },
+  {
+    "id": 9,
+    "name": "Wireless Mouse Ergonomic",
+    "insertDate": "2024-01-15T14:30:00",
+    "description": "Ergonomic wireless mouse designed for comfort during long hours of computer use. Sculpted shape supports natural hand position reducing strain and preventing repetitive stress injuries. Precision optical sensor tracks accurately on various surfaces including glass. Customizable buttons allow programming shortcuts for frequently used commands and macros. Long battery life lasts up to 24 months on a single AA battery. Silent clicking mechanism won't disturb colleagues in shared workspaces. Dual connectivity via USB receiver or Bluetooth for flexible setup options. Adjustable DPI settings switch sensitivity on the fly for different tasks. Compatible with Windows, Mac, and Linux operating systems without driver installation. Premium build quality ensures years of reliable daily use in professional environments.",
+    "categoryName": "Electronics",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400",
+    "price": 21560
+  },
+  {
+    "id": 10,
+    "name": "Mechanical Keyboard RGB",
+    "insertDate": "2024-01-15T15:00:00",
+    "description": "Premium mechanical keyboard features tactile switches for satisfying typing and gaming feedback. Customizable RGB backlighting with millions of colors and dynamic lighting effects. Aircraft-grade aluminum frame provides durability and stability during intense gaming sessions. N-key rollover ensures every keystroke registers accurately even during rapid inputs. Dedicated media controls adjust volume and playback without interrupting your workflow. Detachable wrist rest supports comfortable typing posture during extended use. Programmable macro keys execute complex commands with single button presses. USB passthrough port conveniently connects mouse or headset directly to keyboard. Software suite enables deep customization of lighting, macros, and key remapping. Double-shot keycaps resist wear and maintain legends clearly after years of heavy use.",
+    "categoryName": "Electronics",
+    "image": "https://images.unsplash.com/photo-1526738549149-8e07eca6c147?w=400",
+    "price": 41430
+  },
+  {
+    "id": 11,
+    "name": "WiFi Router AX6000",
+    "insertDate": "2024-01-15T15:30:00",
+    "description": "Next-gen WiFi 6 router delivers ultra-fast speeds up to 6Gbps for seamless 4K streaming and gaming. Eight high-gain antennas provide whole-home coverage eliminating dead zones in large houses. MU-MIMO technology connects multiple devices simultaneously without bandwidth degradation. Advanced QoS prioritizes gaming and video traffic for lag-free online experiences. Built-in security features protect your network from malware and unauthorized access. Parental controls manage screen time and filter inappropriate content for children. Easy setup through mobile app guides you through installation in minutes. USB 3.0 port shares printers and storage across your network. Beamforming technology directs signal specifically to your devices improving connection stability. Regular firmware updates add features and protect against emerging security threats.",
+    "categoryName": "Electronics",
+    "image": "https://images.unsplash.com/photo-1498049860654-af1a5c5668ba?w=400",
+    "price": 34010
+  },
+  {
+    "id": 12,
+    "name": "Power Bank 20000mAh",
+    "insertDate": "2024-01-15T16:00:00",
+    "description": "High-capacity power bank keeps your devices charged during travel and emergencies. 20000mAh capacity provides multiple full charges for smartphones and tablets. Dual USB ports charge two devices simultaneously at full speed. USB-C Power Delivery supports fast charging for laptops and Nintendo Switch. LED display shows exact remaining battery percentage for precise power management. Compact design fits easily in backpacks and carry-on luggage for travel. Safety protections prevent overcharging, overheating, and short circuits. Included cables work with most devices right out of the box. Pass-through charging allows charging the power bank and connected devices simultaneously. Durable construction withstands daily use and occasional drops without damage.",
+    "categoryName": "Electronics",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400",
+    "price": 43410
+  },
+  {
+    "id": 13,
+    "name": "Webcam 4K Pro",
+    "insertDate": "2024-01-15T16:30:00",
+    "description": "Professional 4K webcam delivers crystal-clear video for streaming, conferencing, and content creation. HDR technology balances exposure in challenging lighting conditions for natural-looking video. Autofocus keeps you sharp even when moving around during presentations. Dual microphones with noise cancellation capture clear audio without external mics. Wide 90-degree field of view accommodates multiple people or shows your workspace. Privacy shutter physically blocks the camera when not in use for security. Plug-and-play compatibility works instantly with Zoom, Teams, Skype, and streaming platforms. Mounting options include monitor clip, tripod thread, and desk stand for flexible positioning. Automatic low-light correction maintains video quality in dim environments. Software enables customization of zoom, pan, tilt, and color settings to your preference.",
+    "categoryName": "Electronics",
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=400",
+    "price": 29750
+  },
+  {
+    "id": 14,
+    "name": "Soundbar with Subwoofer",
+    "insertDate": "2024-01-15T17:00:00",
+    "description": "Immersive soundbar system transforms your TV audio with theater-quality surround sound. Wireless subwoofer delivers deep powerful bass without running cables across your room. Dolby Atmos creates three-dimensional audio that seems to come from all around you. Multiple sound modes optimize audio for movies, music, news, and sports content. Bluetooth connectivity streams music directly from your phone or tablet. HDMI ARC simplifies setup with single-cable connection to your TV. Voice enhancement mode makes dialogue crisp and clear for better understanding. Night mode reduces bass and dynamics to avoid disturbing sleeping family members. Sleek low-profile design fits beneath most TVs without blocking the screen. Wall-mountable option saves space and creates clean modern aesthetic in your living room.",
+    "categoryName": "Electronics",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400",
+    "price": 22310
+  },
+  {
+    "id": 15,
+    "name": "Drone with 4K Camera",
+    "insertDate": "2024-01-15T17:30:00",
+    "description": "Feature-packed drone captures stunning aerial photography and video with stabilized 4K camera. Three-axis gimbal eliminates shake for smooth cinematic footage even in wind. Intelligent flight modes follow subjects automatically and create professional-looking shots. Obstacle avoidance sensors prevent crashes during autonomous flights. 30-minute flight time per battery lets you capture extended sequences. GPS return-to-home brings the drone back safely if signal is lost or battery runs low. Compact folding design fits in backpacks for travel and outdoor adventures. Live video feed streams to your phone from up to 10km away. QuickShot modes create impressive videos with single tap for social media sharing. Geofencing and altitude limits ensure compliance with local drone regulations.",
+    "categoryName": "Electronics",
+    "image": "https://images.unsplash.com/photo-1526738549149-8e07eca6c147?w=400",
+    "price": 36640
+  },
+  {
+    "id": 16,
+    "name": "VR Headset Pro",
+    "insertDate": "2024-01-15T18:00:00",
+    "description": "Premium VR headset delivers immersive virtual reality experiences with stunning visual fidelity. High-resolution displays eliminate screen-door effect for crystal-clear graphics. Precise inside-out tracking follows your movements without external sensors or base stations. Comfortable design with adjustable straps accommodates extended gaming sessions without fatigue. Spatial audio creates 360-degree soundscapes that enhance immersion. Large library of games and apps provides entertainment for all interests and ages. Passthrough cameras let you see your surroundings without removing the headset. Hand tracking enables natural interaction without controllers in supported experiences. PC connectivity unlocks high-end VR gaming with powerful graphics. Social features let you meet friends in virtual spaces and attend live events together.",
+    "categoryName": "Electronics",
+    "image": "https://images.unsplash.com/photo-1498049860654-af1a5c5668ba?w=400",
+    "price": 12330
+  },
+  {
+    "id": 17,
+    "name": "Smart Home Hub",
+    "insertDate": "2024-01-15T18:30:00",
+    "description": "Central smart home hub connects and controls all your compatible devices from one interface. Voice control through built-in assistant manages lights, thermostats, locks, and more hands-free. Automation routines execute multiple actions based on time, location, or device triggers. Compatible with thousands of devices from major brands for flexible ecosystem building. Touchscreen display shows weather, calendars, cameras, and visual responses to queries. Video calling keeps you connected with family through the large high-quality screen. Privacy features include physical camera shutter and microphone mute button. Music streaming services play through the powerful built-in speakers. Recipe guidance provides step-by-step cooking instructions with video demonstrations. Multi-user recognition personalizes responses and content for each household member.",
+    "categoryName": "Electronics",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400",
+    "price": 16270
+  },
+  {
+    "id": 18,
+    "name": "Portable Projector HD",
+    "insertDate": "2024-01-15T19:00:00",
+    "description": "Compact portable projector creates big-screen entertainment anywhere you go. Native 1080p resolution delivers sharp detailed images up to 120 inches diagonal. Built-in battery provides 3 hours of video playback without power outlet access. Auto-focus and keystone correction ensure perfect image alignment in seconds. Built-in streaming apps eliminate need for external devices for Netflix and YouTube. Dual speakers provide decent audio without external sound system in small rooms. HDMI and USB inputs connect gaming consoles, laptops, and USB drives easily. Quiet fan operation won't distract during quiet movie scenes. Compact size fits in backpacks for outdoor movie nights and presentations. Screen mirroring displays your phone or tablet content wirelessly on the big screen.",
+    "categoryName": "Electronics",
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=400",
+    "price": 40590
+  },
+  {
+    "id": 19,
+    "name": "Noise Cancelling Headphones",
+    "insertDate": "2024-01-15T19:30:00",
+    "description": "Premium over-ear headphones feature industry-leading noise cancellation for peaceful listening anywhere. Premium materials including memory foam ear cushions provide comfort for long flights and commutes. 30-hour battery life with ANC on ensures your music lasts all day and night. Quick charge provides 5 hours of playback from just 10 minutes of charging. Transparency mode lets you hear announcements and conversations without removing headphones. Multipoint connection pairs with two devices simultaneously for seamless switching. Premium drivers deliver rich detailed sound with deep bass and sparkling highs. Foldable design with included case makes travel and storage convenient. Touch controls on earcups manage playback, volume, and calls intuitively. Companion app customizes EQ, noise cancellation levels, and button functions to preference.",
+    "categoryName": "Electronics",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400",
+    "price": 7720
+  },
+  {
+    "id": 20,
+    "name": "Action Camera 5K",
+    "insertDate": "2024-01-15T20:00:00",
+    "description": "Rugged action camera captures adrenaline-filled moments in stunning 5K resolution. HyperSmooth stabilization creates gimbal-like footage without external accessories. Waterproof to 33 feet without housing for underwater adventures and water sports. Front and rear screens make vlogging and selfie shots effortless and well-framed. TimeWarp creates mesmerizing time-lapse videos during movement and activities. Live streaming shares your adventures directly to social media platforms in real-time. Voice control operates the camera hands-free when mounted or in action. 8x slow-motion captures every detail of fast action for dramatic effect. Rugged construction withstands drops, dust, and extreme temperatures during adventures. Mod compatibility adds lights, microphones, and displays for professional content creation.",
+    "categoryName": "Electronics",
+    "image": "https://images.unsplash.com/photo-1526738549149-8e07eca6c147?w=400",
+    "price": 42340
+  },
+  {
+    "id": 21,
+    "name": "iPhone 15 Pro Max",
+    "insertDate": "2024-01-16T09:15:00",
+    "description": "The latest iPhone 15 Pro Max features a stunning Super Retina XDR display with ProMotion technology for smooth scrolling. Powered by the A17 Pro chip, it delivers exceptional performance for gaming and multitasking. The advanced camera system includes a 48MP main sensor for incredible detail and low-light performance. Titanium construction makes it both durable and lightweight for everyday use. USB-C connectivity enables faster charging and universal accessory compatibility. Action button provides customizable quick access to your favorite features. Dynamic Island keeps notifications and live activities visible without interrupting your workflow. All-day battery life keeps you connected from morning to night. iOS 17 brings new personalization options and enhanced privacy features. Available in multiple storage capacities to suit your needs and budget.",
+    "categoryName": "Mobile Phones",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400",
+    "price": 59190
+  },
+  {
+    "id": 22,
+    "name": "Samsung Galaxy S24 Ultra",
+    "insertDate": "2024-01-16T09:45:00",
+    "description": "Samsung Galaxy S24 Ultra pushes mobile technology boundaries with its AI-powered features and S Pen integration. The 6.8-inch Dynamic AMOLED 2X display offers stunning visuals with 120Hz refresh rate. Quad camera system with 200MP main sensor captures professional-quality photos and 8K video. Snapdragon 8 Gen 3 processor handles demanding apps and games with ease. S Pen enables precise note-taking, drawing, and navigation on the large screen. Galaxy AI features translate calls, summarize notes, and enhance photos automatically. 5000mAh battery supports all-day use with super-fast charging capability. Armor Aluminum frame and Gorilla Glass Victus 2 provide premium durability. One UI 6.1 delivers intuitive interface with extensive customization options. DeX mode transforms your phone into desktop computer with external monitor.",
+    "categoryName": "Mobile Phones",
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=400",
+    "price": 17310
+  },
+  {
+    "id": 23,
+    "name": "Google Pixel 8 Pro",
+    "insertDate": "2024-01-16T10:15:00",
+    "description": "Google Pixel 8 Pro showcases the best of Android with pure stock experience and exclusive AI features. Tensor G3 chip enables on-device machine learning for photo enhancement and voice recognition. Magic Editor lets you reimagine photos by moving subjects and changing backgrounds effortlessly. Best Take combines multiple group photos so everyone looks their best in one shot. Call Screen uses AI to filter spam calls and transcribe voicemail in real-time. The 6.7-inch LTPO OLED display adapts refresh rate from 1Hz to 120Hz for efficiency. Seven years of OS and security updates ensure long-term value and protection. Pro camera controls give photographers manual settings for creative shots. Real Tone technology accurately represents all skin tones in photos and video. Temperature sensor adds unique utility for checking surface temperatures of objects.",
+    "categoryName": "Mobile Phones",
+    "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=400",
+    "price": 59980
+  },
+  {
+    "id": 24,
+    "name": "OnePlus 12",
+    "insertDate": "2024-01-16T10:45:00",
+    "description": "OnePlus 12 delivers flagship performance at competitive price with Hasselblad camera partnership. The 2K 120Hz ProXDR display offers stunning brightness and color accuracy for content consumption. Snapdragon 8 Gen 3 with up to 16GB RAM ensures smooth multitasking and gaming. 5400mAh battery with 100W wired and 50W wireless charging eliminates battery anxiety. OxygenOS provides clean fast interface with useful customization options. Alert slider offers quick silent, vibrate, and ring mode switching. In-display fingerprint sensor unlocks phone quickly and securely. Stereo speakers with Dolby Atmos create immersive audio experience. 5G connectivity ensures fast network speeds where available. Three major Android updates and four years of security patches promised.",
+    "categoryName": "Mobile Phones",
+    "image": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=400",
+    "price": 50600
+  },
+  {
+    "id": 25,
+    "name": "Xiaomi 14 Ultra",
+    "insertDate": "2024-01-16T11:15:00",
+    "description": "Xiaomi 14 Ultra features Leica optics for professional-grade mobile photography experience. The 6.73-inch AMOLED display with 120Hz LTPO provides smooth visuals and power efficiency. Quad 50MP camera system covers wide, ultra-wide, and two telephoto focal lengths. Snapdragon 8 Gen 3 delivers flagship performance for demanding applications and games. 5300mAh battery supports 90W wired and 80W wireless fast charging. Ceramic and vegan leather back options provide premium feel and durability. MIUI 15 offers feature-rich interface with extensive customization possibilities. Infrared blaster controls TVs, ACs, and other home appliances conveniently. IP68 water and dust resistance protects against accidents and weather. Harman Kardon tuned speakers deliver excellent audio quality for media consumption.",
+    "categoryName": "Mobile Phones",
+    "image": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=400",
+    "price": 62100
+  },
+  {
+    "id": 26,
+    "name": "Nothing Phone 2",
+    "insertDate": "2024-01-16T11:45:00",
+    "description": "Nothing Phone 2 stands out with unique Glyph Interface featuring customizable LED patterns on the back. Snapdragon 8+ Gen 1 provides flagship-level performance for smooth everyday use. The 6.7-inch OLED display with 120Hz refresh rate offers fluid scrolling and gaming. Dual 50MP cameras deliver excellent photo quality in various lighting conditions. Nothing OS provides clean Android experience with thoughtful unique features. Glyph Interface shows notifications, charging progress, and camera fill light. 4700mAh battery supports 45W fast charging and 15W wireless charging. Transparent design elements showcase internal components for distinctive aesthetic. Three years of OS updates and four years of security patches guaranteed. Community-driven development incorporates user feedback into software improvements regularly.",
+    "categoryName": "Mobile Phones",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400",
+    "price": 77410
+  },
+  {
+    "id": 27,
+    "name": "Motorola Edge 40 Pro",
+    "insertDate": "2024-01-16T12:15:00",
+    "description": "Motorola Edge 40 Pro offers premium features with near-stock Android experience and ready for platform. The 6.67-inch pOLED 165Hz display provides incredibly smooth visuals for gaming. Snapdragon 8 Gen 2 delivers flagship performance with excellent power efficiency. 50MP main camera with OIS captures sharp photos day and night. 125W TurboPower charging gives full charge in just 20 minutes. IP68 water resistance protects against accidental submersion and rain. Stereo speakers with Dolby Atmos support create immersive audio experience. ThinkShield security provides hardware-level protection for sensitive data. Moto gestures enable convenient shortcuts like flashlight chop and camera twist. Clean Android interface with minimal bloatware ensures smooth performance over time.",
+    "categoryName": "Mobile Phones",
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=400",
+    "price": 71640
+  },
+  {
+    "id": 28,
+    "name": "ASUS ROG Phone 8",
+    "insertDate": "2024-01-16T12:45:00",
+    "description": "ASUS ROG Phone 8 is the ultimate gaming smartphone with AirTrigger ultrasonic buttons and advanced cooling. Snapdragon 8 Gen 3 with GameCool 8 thermal system sustains peak performance during long sessions. 6.78-inch 165Hz AMOLED display with 720Hz touch sampling for competitive gaming. 5500mAh battery with 65W fast charging keeps you gaming without interruption. AeroActive Cooler X accessory provides active cooling for extreme performance mode. Side-mounted USB-C port allows comfortable charging while gaming in landscape. Dual front-facing speakers deliver immersive game audio with Dirac Virtuo. Aura RGB lighting on the back adds gaming aesthetic customization. Multiple accessories including controllers and docks enhance gaming experience. Armory Crate software optimizes performance settings per game for best experience.",
+    "categoryName": "Mobile Phones",
+    "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=400",
+    "price": 22880
+  },
+  {
+    "id": 29,
+    "name": "Sony Xperia 1 V",
+    "insertDate": "2024-01-16T13:15:00",
+    "description": "Sony Xperia 1 V targets creators with unique 4K 120Hz OLED display and pro camera features. 6.5-inch 21:9 CinemaWide display shows movies without black bars and enables multitasking. Exmor T sensor with variable zoom delivers true optical zoom from 85mm to 125mm. Photography Pro and Videography Pro apps offer manual controls like Alpha cameras. 3.5mm headphone jack preserves high-quality wired audio for audiophiles and creators. Front-facing stereo speakers deliver balanced sound for media consumption. Snapdragon 8 Gen 2 handles demanding apps and 4K video editing smoothly. IP65/68 water resistance and Gorilla Glass Victus 2 ensure durability. 5000mAh battery supports all-day use with 30W charging. MicroSD card slot expands storage for photos, videos, and music collections.",
+    "categoryName": "Mobile Phones",
+    "image": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=400",
+    "price": 75950
+  },
+  {
+    "id": 30,
+    "name": "iPhone 15",
+    "insertDate": "2024-01-16T13:45:00",
+    "description": "iPhone 15 brings Dynamic Island and USB-C to the standard lineup with excellent value. The 6.1-inch Super Retina XDR display offers vibrant colors and high brightness outdoors. A16 Bionic chip delivers fast performance for everyday tasks and mobile gaming. Dual camera system with 48MP main sensor captures detailed photos with 2x telephoto quality. USB-C enables charging with universal cables and faster data transfers. Dynamic Island shows live activities, music, and notifications without interrupting workflow. Ceramic Shield front provides excellent drop protection for daily use. iOS 17 introduces Contact Posters, Live Voicemail, and improved messaging features. Face ID provides secure authentication and works with masks enabled. Five color options let you choose a style that matches your personality.",
+    "categoryName": "Mobile Phones",
+    "image": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=400",
+    "price": 46650
+  },
+  {
+    "id": 31,
+    "name": "Samsung Galaxy Z Fold 5",
+    "insertDate": "2024-01-16T14:15:00",
+    "description": "Samsung Galaxy Z Fold 5 refines the foldable experience with improved hinge and brighter displays. The 7.6-inch main screen unfolds to tablet size for productivity and immersive content. Cover screen allows full smartphone functionality without unfolding the device. Snapdragon 8 Gen 2 optimized for Galaxy delivers smooth multitasking performance. Taskbar enables quick app switching and drag-and-drop between apps. S Pen support on the main screen enables note-taking and creative work. Improved Flex Hinge allows the phone to close completely flat when folded. IPX8 water resistance protects against accidental water exposure. 4400mAh battery supports all-day use with both screens active. Five years of security updates ensure long-term protection and value.",
+    "categoryName": "Mobile Phones",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400",
+    "price": 12500
+  },
+  {
+    "id": 32,
+    "name": "Samsung Galaxy Z Flip 5",
+    "insertDate": "2024-01-16T14:45:00",
+    "description": "Samsung Galaxy Z Flip 5 features a larger cover screen for quick interactions without unfolding. The 3.4-inch Flex Window displays widgets, notifications, and allows full app usage when closed. 6.7-inch main display unfolds to full smartphone size with 120Hz refresh rate. Compact folded size fits comfortably in pockets and small bags. Flex Mode enables hands-free video calls and photography at various angles. Snapdragon 8 Gen 2 delivers flagship performance in compact foldable form. Improved hinge design enhances durability and allows gapless closure when folded. Customizable cover screen with widgets and clock styles personalizes your device. 3700mAh battery supports full day use with optimized power management. Multiple color options with customizable Flex Window graphics express your style.",
+    "categoryName": "Mobile Phones",
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=400",
+    "price": 35320
+  },
+  {
+    "id": 33,
+    "name": "Google Pixel 8a",
+    "insertDate": "2024-01-16T15:15:00",
+    "description": "Google Pixel 8a brings flagship Pixel features to mid-range price with excellent camera performance. Tensor G3 chip enables AI features like Magic Eraser and Best Take for photos. The 6.1-inch OLED display with 120Hz refresh rate offers smooth scrolling experience. Dual camera system captures excellent photos day and night with computational photography. Seven years of security updates provide exceptional long-term value and protection. Actua display technology ensures excellent brightness and color accuracy. IP67 water resistance protects against rain and accidental splashes. 4492mAh battery provides all-day usage with extreme battery saver mode. Clean Android interface with Pixel-exclusive features and timely updates. Compact size makes it comfortable for one-handed use and pockets.",
+    "categoryName": "Mobile Phones",
+    "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=400",
+    "price": 59370
+  },
+  {
+    "id": 34,
+    "name": "OnePlus Nord 3",
+    "insertDate": "2024-01-16T15:45:00",
+    "description": "OnePlus Nord 3 offers premium features at affordable price with MediaTek Dimensity 9000 processor. The 6.74-inch 120Hz AMOLED display provides smooth visuals and responsive touch experience. 50MP main camera with OIS captures sharp photos and steady videos. 80W SUPERVOOC charging fully charges 5000mAh battery in just 30 minutes. OxygenOS delivers clean interface with useful features and customization options. Alert slider provides quick silent, vibrate, and ring mode switching. In-display fingerprint sensor offers fast and secure unlocking. Stereo speakers with Dolby Atmos create immersive audio for media. 5G connectivity ensures fast network speeds in supported areas. Three years of OS updates and four years of security patches promised.",
+    "categoryName": "Mobile Phones",
+    "image": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=400",
+    "price": 24810
+  },
+  {
+    "id": 35,
+    "name": "Realme GT 5 Pro",
+    "insertDate": "2024-01-16T16:15:00",
+    "description": "Realme GT 5 Pro delivers flagship specifications with periscope telephoto camera at competitive price. Snapdragon 8 Gen 3 provides top-tier performance for gaming and multitasking. The 6.78-inch 144Hz AMOLED display offers incredibly smooth visuals. 50MP main camera with Sony LYT-808 sensor captures excellent photos. Periscope telephoto enables 3x optical zoom for distant subjects. 5400mAh battery supports 100W wired and 50W wireless fast charging. Realme UI provides feature-rich interface with extensive customization options. In-display fingerprint sensor unlocks phone quickly and securely. Dolby Atmos stereo speakers deliver excellent audio quality. AI features enhance photography and daily usage experience.",
+    "categoryName": "Mobile Phones",
+    "image": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=400",
+    "price": 74650
+  },
+  {
+    "id": 36,
+    "name": "Vivo X100 Pro",
+    "insertDate": "2024-01-16T16:45:00",
+    "description": "Vivo X100 Pro features Zeiss optics and V3 chip for exceptional photography and videography. The 6.78-inch 120Hz AMOLED display offers stunning visuals with high brightness. 50MP main camera with 1-inch sensor delivers professional-quality images. Zeiss APO super telephoto enables excellent zoom capabilities. MediaTek Dimensity 9300 provides flagship performance with efficiency. 5400mAh battery supports 100W wired and 50W wireless charging. Funtouch OS offers feature-rich interface with AI enhancements. IP68 water and dust resistance ensures durability. Hi-Fi audio chip delivers excellent sound quality for music lovers. Astrophotography mode captures stunning night sky images.",
+    "categoryName": "Mobile Phones",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400",
+    "price": 12040
+  },
+  {
+    "id": 37,
+    "name": "OPPO Find X7 Ultra",
+    "insertDate": "2024-01-16T17:15:00",
+    "description": "OPPO Find X7 Ultra features quad 50MP cameras with Hasselblad color calibration for photography excellence. The 6.82-inch 120Hz LTPO AMOLED display offers stunning brightness and color accuracy. Snapdragon 8 Gen 3 delivers flagship performance for demanding applications. Dual periscope telephoto cameras enable versatile zoom range from wide to telephoto. 5000mAh battery supports 100W wired and 50W wireless SuperVOOC charging. ColorOS provides polished interface with extensive features and customization. Alert slider offers quick notification mode switching. In-display fingerprint sensor provides fast secure unlocking. Dolby Vision and HDR10+ support enhance video viewing experience. Premium build quality with glass and metal construction feels luxurious in hand.",
+    "categoryName": "Mobile Phones",
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=400",
+    "price": 79100
+  },
+  {
+    "id": 38,
+    "name": "Honor Magic 6 Pro",
+    "insertDate": "2024-01-16T17:45:00",
+    "description": "Honor Magic 6 Pro features unique eye-tracking technology and excellent camera system. The 6.8-inch 120Hz LTPO OLED display offers stunning visuals with high peak brightness. Snapdragon 8 Gen 3 delivers flagship performance with excellent power efficiency. 180MP periscope telephoto enables incredible zoom capabilities. Magic Capsule shows notifications and activities around the front camera cutout. 5600mAh battery with 80W wired and 66W wireless charging eliminates range anxiety. MagicOS provides feature-rich interface with AI enhancements. IP68 water resistance protects against accidents and weather. Stereo speakers deliver immersive audio experience. Satellite communication enables emergency messaging without cellular coverage.",
+    "categoryName": "Mobile Phones",
+    "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=400",
+    "price": 40090
+  },
+  {
+    "id": 39,
+    "name": "Redmi Note 13 Pro Plus",
+    "insertDate": "2024-01-16T18:15:00",
+    "description": "Redmi Note 13 Pro Plus offers flagship features at budget price with 200MP camera and fast charging. MediaTek Dimensity 7200 Ultra provides excellent performance for everyday tasks and gaming. The 6.67-inch 120Hz AMOLED display offers smooth visuals with high brightness. 200MP main camera captures incredibly detailed photos with pixel binning. 120W HyperCharge fully charges 5000mAh battery in just 19 minutes. IP68 water resistance is rare at this price point. MIUI provides feature-rich interface with extensive customization. In-display fingerprint sensor offers convenient secure unlocking. Stereo speakers deliver good audio quality for media consumption. IR blaster controls home appliances conveniently.",
+    "categoryName": "Mobile Phones",
+    "image": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=400",
+    "price": 17710
+  },
+  {
+    "id": 40,
+    "name": "Poco F6 Pro",
+    "insertDate": "2024-01-16T18:45:00",
+    "description": "Poco F6 Pro delivers flagship killer performance with Snapdragon 8 Gen 2 and 120W charging. The 6.67-inch 120Hz QHD+ AMOLED display offers stunning clarity and smoothness. 50MP main camera with OIS captures excellent photos in various lighting. 120W HyperCharge fully charges 5000mAh battery in just 19 minutes. LiquidCool Technology 4.0 sustains performance during gaming sessions. MIUI for Poco provides clean interface with gaming optimizations. In-display fingerprint sensor unlocks phone quickly and securely. Dolby Atmos stereo speakers create immersive audio experience. 5G connectivity ensures fast network speeds where available. Competitive pricing makes flagship features accessible to more users.",
+    "categoryName": "Mobile Phones",
+    "image": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=400",
+    "price": 25350
+  },
+  {
+    "id": 41,
+    "name": "MacBook Pro 16 inch M3",
+    "insertDate": "2024-01-17T14:20:00",
+    "description": "MacBook Pro 16-inch with M3 Max chip delivers exceptional performance for professionals and creators. The Liquid Retina XDR display offers stunning brightness and color accuracy for content creation. M3 Max chip with up to 16-core CPU and 40-core GPU handles demanding workflows effortlessly. Up to 128GB unified memory enables working with massive datasets and complex projects. 22-hour battery life provides all-day productivity without needing a charger. Three Thunderbolt 4 ports, HDMI, and SD card slot offer versatile connectivity options. Magic Keyboard with Touch ID provides secure authentication and comfortable typing. Six-speaker sound system with spatial audio creates immersive listening experience. macOS Sonoma brings new features and enhanced performance to the Mac ecosystem. Premium aluminum unibody construction ensures durability and professional aesthetic.",
+    "categoryName": "Laptops & Computers",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400",
+    "price": 28560
+  },
+  {
+    "id": 42,
+    "name": "Dell XPS 15",
+    "insertDate": "2024-01-17T14:50:00",
+    "description": "Dell XPS 15 combines stunning OLED display with powerful performance in elegant compact design. The 15.6-inch 3.5K OLED touchscreen delivers vibrant colors and deep blacks for content creation. 13th Gen Intel Core i9 processor and NVIDIA RTX 4070 handle demanding creative workloads. CNC machined aluminum and carbon fiber palm rest provide premium build quality. InfinityEdge display minimizes bezels for immersive viewing experience. Quad-speaker design with 8W output delivers impressive audio quality. Large precision touchpad and edge-to-edge keyboard enhance productivity and comfort. Thunderbolt 4 and full-size SD card reader offer professional connectivity options. Windows 11 Pro provides enterprise-grade security and management features. ExpressCharge fully charges battery in just 60 minutes for minimal downtime.",
+    "categoryName": "Laptops & Computers",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400",
+    "price": 120180
+  },
+  {
+    "id": 43,
+    "name": "Lenovo ThinkPad X1 Carbon",
+    "insertDate": "2024-01-17T15:20:00",
+    "description": "Lenovo ThinkPad X1 Carbon Gen 11 is the ultimate business ultrabook with legendary reliability and performance. The 14-inch 2.8K OLED display offers stunning visuals with low blue light certification. 13th Gen Intel Core i7 vPro processor ensures business-grade security and manageability. Carbon fiber and magnesium alloy construction provides durability while weighing under 1.2kg. Legendary ThinkPad keyboard offers best-in-class typing experience for professionals. Dolby Atmos speaker system delivers clear audio for video conferencing and media. Multiple security features including fingerprint reader and IR camera with Windows Hello. 4G LTE and 5G options ensure connectivity anywhere work takes you. Rapid Charge provides 80% battery in just 60 minutes. MIL-STD-810H testing ensures durability in challenging conditions.",
+    "categoryName": "Laptops & Computers",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=400",
+    "price": 52820
+  },
+  {
+    "id": 44,
+    "name": "ASUS ROG Zephyrus G14",
+    "insertDate": "2024-01-17T15:50:00",
+    "description": "ASUS ROG Zephyrus G14 packs desktop-class gaming performance in compact 14-inch form factor. AMD Ryzen 9 7940HS and RTX 4070 Laptop GPU handle latest games at high settings. AniMe Matrix LED display on lid enables custom animations and notifications. 14-inch 165Hz QHD display offers fast refresh rate and excellent color accuracy. Compact size and 1.72kg weight make it surprisingly portable for a gaming laptop. ROG Intelligent Cooling with liquid metal keeps temperatures under control during intense sessions. Dolby Atmos speakers deliver immersive audio for gaming and entertainment. 76Wh battery provides decent unplugged usage for productivity tasks. MUX Switch enables direct GPU mode for maximum gaming performance. Premium magnesium-aluminum alloy chassis provides durability and premium feel.",
+    "categoryName": "Laptops & Computers",
+    "image": "https://images.unsplash.com/photo-1593642632823-8f78536788c6?w=400",
+    "price": 25400
+  },
+  {
+    "id": 45,
+    "name": "HP Spectre x360",
+    "insertDate": "2024-01-17T16:20:00",
+    "description": "HP Spectre x360 is a premium convertible laptop with stunning design and versatile functionality. The 13.5-inch 3K2K OLED display offers touch and pen support for creative work. 13th Gen Intel Core i7 processor delivers excellent performance with Intel Evo certification. Gem-cut design with angular edges and dual chamfer makes it visually striking. 360-degree hinge converts between laptop, tablet, tent, and stand modes seamlessly. HP Pen included for sketching, note-taking, and precise navigation. Bang & Olufsen quad speakers deliver impressive audio quality for entertainment. All-day battery life with fast charge support for productivity on the go. HP Wolf Security provides hardware-enforced protection against threats. Sustainable design incorporates recycled materials and ocean-bound plastics.",
+    "categoryName": "Laptops & Computers",
+    "image": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=400",
+    "price": 131460
+  },
+  {
+    "id": 46,
+    "name": "Razer Blade 15",
+    "insertDate": "2024-01-17T16:50:00",
+    "description": "Razer Blade 15 combines gaming power with professional aesthetics in CNC aluminum chassis. 13th Gen Intel Core i7 and RTX 4070 deliver excellent 1080p and 1440p gaming performance. 15.6-inch 240Hz QHD display provides smooth competitive gaming experience. Per-key RGB Razer Chroma keyboard enables extensive customization options. Vapor chamber cooling maintains performance during extended gaming sessions. Compact design makes it suitable for both gaming and professional environments. THX Spatial Audio delivers immersive 7.1 surround sound experience. Windows Hello facial recognition provides convenient secure login. Upgradeable RAM and SSD allow future performance enhancements. Razer Synapse software enables deep system customization and optimization.",
+    "categoryName": "Laptops & Computers",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400",
+    "price": 122610
+  },
+  {
+    "id": 47,
+    "name": "Microsoft Surface Laptop Studio",
+    "insertDate": "2024-01-17T17:20:00",
+    "description": "Microsoft Surface Laptop Studio features unique Dynamic Woven Hinge for versatile creative workflows. The 14.4-inch 120Hz touchscreen works with Surface Pen for digital art and note-taking. Intel Core i7 and RTX 4050 handle creative applications and light gaming. Stage mode brings the display forward for presentations and touch interactions. Studio mode lays flat for drawing and writing like a digital canvas. Premium aluminum construction provides durability and professional appearance. Quad Omnisonic speakers with Dolby Atmos create immersive audio experience. Thunderbolt 4 ports enable high-speed data transfer and external GPU support. Windows 11 optimized for touch and pen input enhances productivity. Surface Precision Haptic touchpad provides precise navigation feedback.",
+    "categoryName": "Laptops & Computers",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400",
+    "price": 141610
+  },
+  {
+    "id": 48,
+    "name": "Acer Predator Helios 16",
+    "insertDate": "2024-01-17T17:50:00",
+    "description": "Acer Predator Helios 16 delivers extreme gaming performance with mini-LED display technology. 13th Gen Intel Core i9 and RTX 4080 handle 4K gaming and content creation. 16-inch 250Hz mini-LED display offers incredible brightness and local dimming zones. PredatorSense software provides granular control over performance and cooling. 5th Gen AeroBlade 3D fans keep temperatures low during intense gaming. Per-key RGB keyboard with customizable lighting effects and macros. DTS X Ultra audio delivers immersive 3D sound for gaming. Killer WiFi 6E ensures low-latency online gaming experience. Easy upgrade access for RAM and storage expansion. Metal chassis provides premium feel and structural rigidity.",
+    "categoryName": "Laptops & Computers",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=400",
+    "price": 131770
+  },
+  {
+    "id": 49,
+    "name": "MSI Stealth 15",
+    "insertDate": "2024-01-17T18:20:00",
+    "description": "MSI Stealth 15 offers gaming performance in professional-looking design for work and play. Intel Core i7 and RTX 4060 deliver solid 1080p gaming at high settings. 15.6-inch 144Hz display provides smooth gameplay without compromising portability. Thin and light design at just 1.8kg makes it truly portable for a gaming laptop. Cooler Boost Trinity+ cooling maintains performance during extended sessions. SteelSeries keyboard with per-key RGB offers excellent typing and gaming experience. Hi-Res Audio certification ensures high-quality sound output. MSI Center software optimizes performance profiles for different scenarios. Thunderbolt 4 enables fast data transfer and external display connectivity. Professional aesthetic fits in any environment from office to coffee shop.",
+    "categoryName": "Laptops & Computers",
+    "image": "https://images.unsplash.com/photo-1593642632823-8f78536788c6?w=400",
+    "price": 112020
+  },
+  {
+    "id": 50,
+    "name": "LG Gram 17",
+    "insertDate": "2024-01-17T18:50:00",
+    "description": "LG Gram 17 offers large screen productivity in incredibly lightweight magnesium alloy chassis. The 17-inch WQXGA display provides expansive workspace for multitasking and content creation. Intel Core i7 Evo platform delivers excellent performance with all-day battery life. Weighs just 1.35kg despite large screen size for exceptional portability. 80Wh battery provides up to 20 hours of usage on single charge. Thunderbolt 4 and multiple USB ports offer versatile connectivity options. DTS X Ultra audio delivers immersive sound through stereo speakers. MIL-STD-810H durability testing ensures reliability for travel. Full-size keyboard with numpad enhances productivity for data entry. Large touchpad provides comfortable navigation for extended use.",
+    "categoryName": "Laptops & Computers",
+    "image": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=400",
+    "price": 126100
+  },
+  {
+    "id": 51,
+    "name": "Samsung Galaxy Book3 Ultra",
+    "insertDate": "2024-01-17T19:20:00",
+    "description": "Samsung Galaxy Book3 Ultra combines Samsung ecosystem integration with powerful creative performance. The 16-inch 3K AMOLED display offers stunning visuals with 120Hz refresh rate. Intel Core i9 and RTX 4070 handle demanding creative applications smoothly. Seamless integration with Galaxy phones, tablets, and Buds enhances productivity. S Pen support enables note-taking and creative work on the touchscreen. AKG quad speakers with Dolby Atmos create immersive audio experience. Studio-quality dual microphones ensure clear video calls and voice recording. Galaxy ecosystem features include Quick Share and Second Screen functionality. Premium aluminum construction provides durability and professional appearance. Fast charging provides hours of use from minutes of charging.",
+    "categoryName": "Laptops & Computers",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400",
+    "price": 30600
+  },
+  {
+    "id": 52,
+    "name": "Alienware x16",
+    "insertDate": "2024-01-17T19:50:00",
+    "description": "Alienware x16 represents premium gaming with stunning design and exceptional build quality. Intel Core i9 and RTX 4080 deliver desktop-class gaming performance. 16-inch 480Hz FHD+ display offers incredibly smooth competitive gaming experience. AlienFX RGB lighting with per-key customization and chassis lighting zones. Element 31 thermal interface material improves heat dissipation for sustained performance. Cherry MX mechanical keyboard provides tactile feedback for gaming and typing. Dolby Atmos and Dolby Vision enhance audio and visual experiences. Alienware Command Center enables deep system customization and monitoring. Premium materials including magnesium alloy and anodized aluminum. Advanced cooling with quad fans and vapor chamber technology.",
+    "categoryName": "Laptops & Computers",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400",
+    "price": 111000
+  },
+  {
+    "id": 53,
+    "name": "Framework Laptop 16",
+    "insertDate": "2024-01-17T20:20:00",
+    "description": "Framework Laptop 16 brings modular repairable design to high-performance computing with upgradeable graphics. AMD Ryzen 9 7940HS and swappable RX 7700S GPU module offer unique upgradeability. Input modules allow customizing keyboard, numpad, and macro pad layouts. 16-inch 165Hz display provides smooth visuals for gaming and content creation. Expansion cards enable customizable port selection based on your needs. Open ecosystem encourages third-party module development and community innovation. Repairable design with guides and parts available for DIY maintenance. Pre-built and DIY editions cater to different technical comfort levels. Sustainable approach reduces e-waste through upgradeability and repairability. Active community provides support and customization options.",
+    "categoryName": "Laptops & Computers",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=400",
+    "price": 88800
+  },
+  {
+    "id": 54,
+    "name": "Gigabyte AERO 16",
+    "insertDate": "2024-01-17T20:50:00",
+    "description": "Gigabyte AERO 16 targets creative professionals with color-accurate OLED display and powerful specs. The 16-inch 4K OLED display offers 100% DCI-P3 color gamut for professional work. Intel Core i9 and RTX 4070 handle video editing, 3D rendering, and design applications. Pantone Validated and X-Rite Certified ensure color accuracy for professional work. CNC aluminum chassis provides premium build quality and durability. Windforce Infinity cooling maintains performance during intensive creative workloads. Thunderbolt 4 enables fast data transfer and external display connectivity. Microsoft Azure AI optimizes performance profiles for different applications. 99Wh battery provides extended unplugged usage for on-location work. Creator Center software provides system monitoring and optimization tools.",
+    "categoryName": "Laptops & Computers",
+    "image": "https://images.unsplash.com/photo-1593642632823-8f78536788c6?w=400",
+    "price": 54030
+  },
+  {
+    "id": 55,
+    "name": "Huawei MateBook X Pro",
+    "insertDate": "2024-01-17T21:20:00",
+    "description": "Huawei MateBook X Pro features premium design with stunning 3.1K OLED touchscreen display. 13th Gen Intel Core i7 Evo platform delivers excellent performance with efficiency. The 14.2-inch 90Hz OLED display offers touch and stylus support for creativity. Metal unibody construction with ceramic sandblasting provides luxurious feel. Pressure-sensitive touchpad with haptic feedback offers innovative navigation experience. Six speakers with quad microphones deliver excellent audio and voice capture. Huawei Share enables seamless device collaboration with phones and tablets. SuperCharge technology provides fast charging for minimal downtime. Lightweight at just 1.26kg for excellent portability. Premium design and build quality rival top-tier competitors.",
+    "categoryName": "Laptops & Computers",
+    "image": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=400",
+    "price": 29040
+  },
+  {
+    "id": 56,
+    "name": "Schenker Vision 16",
+    "insertDate": "2024-01-17T21:50:00",
+    "description": "Schenker Vision 16 offers German engineering with customizable configurations and excellent build quality. The 16-inch 240Hz QHD+ display provides smooth gaming and content creation experience. Intel Core i7 and RTX 4070 deliver excellent performance for demanding applications. Magnesium alloy chassis provides durability while maintaining light weight. Configurable RAM, storage, and thermal paste options for enthusiasts. Silent Wings fans provide excellent cooling with minimal noise. Mechanical keyboard option available for tactile typing experience. Thunderbolt 4 and ample port selection offer versatile connectivity. German customer support and assembly ensure quality and service. Competitive pricing for high-performance specifications.",
+    "categoryName": "Laptops & Computers",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400",
+    "price": 47870
+  },
+  {
+    "id": 57,
+    "name": "System76 Oryx Pro",
+    "insertDate": "2024-01-17T22:20:00",
+    "description": "System76 Oryx Pro is a Linux-first laptop designed for developers and open-source enthusiasts. 13th Gen Intel Core i7 and RTX 4070 provide excellent performance for development and light gaming. Pop!_OS or Ubuntu pre-installed and optimized for hardware compatibility. The 15.6-inch 165Hz QHD display offers smooth visuals for work and entertainment. Open firmware with Coreboot option available for privacy-conscious users. Upgradeable RAM and storage with easy access panels for maintenance. System76 driver management ensures hardware works flawlessly with Linux. Open source ethos extends to repairability and documentation. US-based support team understands Linux-specific needs and issues. Community-driven development incorporates user feedback into improvements.",
+    "categoryName": "Laptops & Computers",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400",
+    "price": 34790
+  },
+  {
+    "id": 58,
+    "name": "Tuxedo InfinityBook Pro 16",
+    "insertDate": "2024-01-17T22:50:00",
+    "description": "Tuxedo InfinityBook Pro 16 offers Linux-optimized hardware with excellent Linux compatibility out of box. AMD Ryzen 9 and configurable graphics options suit various Linux workflows. The 16-inch 240Hz WQXGA display provides smooth high-resolution visuals. Tuxedo OS or choice of Linux distributions pre-installed and configured. Open source drivers and firmware ensure transparency and privacy. Upgradeable components with detailed service manuals for DIY maintenance. German engineering and support with Linux expertise. Customizable keyboard layouts including Linux-specific key options. Excellent battery optimization for Linux power management. Community and commercial support options available for all users.",
+    "categoryName": "Laptops & Computers",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=400",
+    "price": 54090
+  },
+  {
+    "id": 59,
+    "name": "Purism Librem 14",
+    "insertDate": "2024-01-17T23:20:00",
+    "description": "Purism Librem 14 prioritizes privacy and security with hardware kill switches and open source firmware. Intel Core i7 with disabled Intel ME provides secure computing environment. Hardware kill switches for camera, microphone, and WiFi provide physical privacy control. PureOS Linux distribution respects user privacy and software freedom. The 14-inch Full HD display offers matte finish for reduced glare. Open source coreboot firmware replaces proprietary BIOS for transparency. Nitrokey integration provides hardware security key functionality. Made in USA option available for supply chain security. Privacy-focused design extends to all hardware and software choices. Community of privacy-conscious users provides support and resources.",
+    "categoryName": "Laptops & Computers",
+    "image": "https://images.unsplash.com/photo-1593642632823-8f78536788c6?w=400",
+    "price": 63330
+  },
+  {
+    "id": 60,
+    "name": "Star Labs StarFighter",
+    "insertDate": "2024-01-17T23:50:00",
+    "description": "Star Labs StarFighter offers Linux-first design with excellent build quality and open firmware. AMD Ryzen 7 and configurable RAM provide excellent Linux performance. The 15.6-inch 165Hz QHD display offers smooth visuals for work and gaming. Coreboot open source firmware provides transparency and security. Choice of Linux distributions pre-installed and optimized for hardware. UK-based company with focus on Linux compatibility and support. Upgradeable storage and RAM with accessible design. Open source ethos with publicly available documentation and schematics. Competitive pricing for Linux-optimized hardware. Active community provides support and feedback for improvements.",
+    "categoryName": "Laptops & Computers",
+    "image": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=400",
+    "price": 29140
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": 101,
+    "name": "Nike Air Max Running Shoes",
+    "insertDate": "2024-01-20T08:00:00",
+    "description": "Iconic Nike Air Max running shoes combine style and performance for athletes and casual wearers alike. Visible Air cushioning unit in heel provides exceptional impact absorption and all-day comfort. Breathable mesh upper allows airflow to keep feet cool during intense workouts and long walks. Durable rubber outsole with waffle pattern delivers excellent traction on various surfaces and conditions. Padded collar and tongue provide plush comfort around ankle and prevent irritation during movement. Lace-up closure ensures secure adjustable fit for different foot shapes and sizes. Available in wide range of colorways from classic white to bold limited editions. Suitable for running, gym training, and everyday casual wear with versatile styling options. Removable insole accommodates custom orthotics for personalized support and comfort. Timeless design that has remained popular across generations of sneaker enthusiasts worldwide.",
+    "categoryName": "Footwear",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
+    "price": 7170
+  },
+  {
+    "id": 102,
+    "name": "Adidas Ultraboost Sneakers",
+    "insertDate": "2024-01-20T08:30:00",
+    "description": "Premium Adidas Ultraboost sneakers feature responsive Boost midsole technology for energy return with every step. Primeknit upper wraps foot in adaptive support and lightweight comfort for natural movement. Continental Rubber outsole provides extraordinary grip in wet and dry conditions for confident strides. Torsion System between heel and forefoot offers stability during heel strike to toe-off transition. Fitcounter molded heel counter allows optimal movement of Achilles tendon for running efficiency. Midfoot cage and heel counter provide locked-in support during high-intensity activities and workouts. Reflective details enhance visibility during early morning runs and evening workouts in low light. Available in various color combinations and collaborations with designers and celebrities regularly. Ideal for long-distance running, daily training, and comfortable all-day casual wear. Sustainable Primeblue version made with Parley Ocean Plastic supports environmental conservation efforts.",
+    "categoryName": "Footwear",
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400",
+    "price": 4280
+  },
+  {
+    "id": 103,
+    "name": "Timberland Premium Waterproof Boots",
+    "insertDate": "2024-01-20T09:00:00",
+    "description": "Legendary Timberland 6-inch Premium waterproof boots provide rugged durability and iconic style for outdoor adventures. Premium full-grain waterproof leather upper keeps feet dry in wet weather conditions and puddles. Seam-sealed construction ensures complete waterproof protection for hiking and urban exploration. 400 grams of PrimaLoft insulation provides warmth in cold winter temperatures and snowy conditions. Padded collar offers comfortable fit around ankle and prevents chafing during extended wear. Rustproof hardware and Taslan nylon laces withstand harsh conditions and maintain durability over time. Rubber lug outsole provides excellent traction on various terrains from city streets to forest trails. Direct-attach waterproof construction creates permanent bond between upper and sole without leaking. Anti-fatigue midsole and footbed provide all-day comfort and support for standing and walking. Classic wheat nubuck color recognized worldwide as symbol of quality craftsmanship and outdoor heritage.",
+    "categoryName": "Footwear",
+    "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=400",
+    "price": 7790
+  },
+  {
+    "id": 104,
+    "name": "Converse Chuck Taylor All Star",
+    "insertDate": "2024-01-20T09:30:00",
+    "description": "Timeless Converse Chuck Taylor All Star sneakers represent authentic American style and cultural heritage since 1917. Canvas upper provides lightweight breathable comfort for casual everyday wear and self-expression. Rubber toe cap protects against scuffs and adds distinctive visual signature to classic design. Vulcanized rubber sole offers flexibility and grip for skateboarding and urban walking. OrthoLite insole cushioning provides enhanced comfort for all-day wear compared to original version. Available in high-top and low-top silhouettes with endless color and pattern options. Iconic ankle patch with Chuck Taylor signature logo represents authentic heritage and quality. Medial eyelets enhance airflow to keep feet cool during warm weather activities. Versatile styling pairs with jeans, shorts, dresses, and suits for any occasion from casual to semi-formal. Customization options allow personal expression through different laces, drawings, and platform versions.",
+    "categoryName": "Footwear",
+    "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400",
+    "price": 3220
+  },
+  {
+    "id": 105,
+    "name": "Dr. Martens 1460 Boots",
+    "insertDate": "2024-01-20T10:00:00",
+    "description": "Iconic Dr. Martens 1460 8-eye boots represent rebellious spirit and durable craftsmanship since 1960. Smooth leather upper develops unique patina over time making each pair distinctly personal. AirWair cushioned sole provides comfort and bounce with signature yellow welt stitching visible. Heat-sealed Goodyear welt construction ensures sole never separates from upper for lifetime durability. Slip-resistant air-cushioned PVC sole offers excellent traction and shock absorption on various surfaces. Classic black and cherry red colors available in smooth, patent, and vegan leather options. 8-eye lace-up closure allows adjustable fit around ankle for personalized comfort and support. Heel loop aids in pulling boots on and adds distinctive visual design element. Original style worn by musicians, workers, and fashion enthusiasts across generations and subcultures. Requires break-in period to soften leather and mold to individual foot shape perfectly.",
+    "categoryName": "Footwear",
+    "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400",
+    "price": 7910
+  },
+  {
+    "id": 106,
+    "name": "Vans Old Skool Skate Shoes",
+    "insertDate": "2024-01-20T10:30:00",
+    "description": "Classic Vans Old Skool skate shoes feature iconic side stripe and durable construction for skateboarding and streetwear. Durable canvas and suede upper withstands grip tape abrasion and daily wear and tear. Padded collar provides support and flexibility for ankle movement during skateboarding tricks. Reinforced toe cap resists wear from repeated ollies and flip tricks on skateboard decks. Original waffle outsole pattern delivers superior grip and board feel for precise skate control. UltraCush sockliner provides lightweight cushioning and comfort for all-day wear and skating. Available in classic black-white and countless colorways, patterns, and collaborations regularly. Low-top silhouette allows full ankle range of motion for technical skateboarding maneuvers. Versatile styling works with jeans, shorts, and casual outfits for everyday wear beyond skateboarding. First Vans shoe to feature leather side stripe known as Jazz Stripe since 1977.",
+    "categoryName": "Footwear",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
+    "price": 5550
+  },
+  {
+    "id": 107,
+    "name": "Crocs Classic Clogs",
+    "insertDate": "2024-01-20T11:00:00",
+    "description": "Lightweight Crocs Classic clogs provide unmatched comfort and versatility for casual wear and specific work environments. Croslite foam construction offers cushioning and comfort that molds to individual foot shape. Ventilation ports increase breathability and allow water and debris to drain easily. Heel strap provides secure fit during active use or can be rotated forward for slip-on convenience. Easy to clean with soap and water making them ideal for gardening and outdoor activities. Available in wide range of colors from neutral to bright and limited edition collaborations. Jibbitz charms allow personalization by inserting decorative buttons into ventilation holes. Water-friendly and buoyant design suitable for beach, pool, and boating activities. Roomy fit accommodates wide feet and provides space for toes to move comfortably. Accepted by healthcare professionals and food service workers for long-shift comfort and easy sanitization.",
+    "categoryName": "Footwear",
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400",
+    "price": 5050
+  },
+  {
+    "id": 108,
+    "name": "Birkenstock Arizona Sandals",
+    "insertDate": "2024-01-20T11:30:00",
+    "description": "Classic Birkenstock Arizona sandals feature legendary footbed design promoting natural walking motion and comfort. Contoured cork-latex footbed molds to individual foot shape over time for custom fit. Deep heel cup cradles heel bone and provides natural cushioning under heel strike area. Raised toe bar encourages natural gripping motion and exercises leg muscles while walking. Two adjustable buckle straps allow customized fit across instep and forefoot for various widths. Suede-lined footbed absorbs moisture and keeps feet comfortable in warm weather. Lightweight EVA sole provides cushioning and shock absorption with durable long-lasting wear. Available in classic leather, suede, Birko-Flor, and EVA materials in various colors. Podiatrist-approved design supports foot health and can alleviate common foot pain issues. Made in Germany since 1774 representing centuries of craftsmanship and orthopedic expertise.",
+    "categoryName": "Footwear",
+    "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=400",
+    "price": 1090
+  },
+  {
+    "id": 109,
+    "name": "UGG Classic Short Boots",
+    "insertDate": "2024-01-20T12:00:00",
+    "description": "Cozy UGG Classic Short boots feature genuine sheepskin lining for ultimate warmth and comfort in cold weather. Twin-face sheepskin upper and lining naturally wick moisture away keeping feet dry and comfortable. Pretreated to repel water and stains for protection against light rain and snow exposure. Treadlite by UGG outsole provides increased cushioning, traction, and durability on various surfaces. 8-inch shaft height hits at mid-calf for versatile styling with jeans, leggings, and dresses. Reinforced heel counter and seams ensure structural integrity through multiple winter seasons. Available in classic chestnut, black, sand, and seasonal fashion colors regularly. Can be worn with or without socks as sheepskin naturally regulates temperature year-round. Suede heel counter label with embossed UGG logo signifies authentic quality and craftsmanship. Originally worn by Australian surfers to warm feet after cold ocean sessions.",
+    "categoryName": "Footwear",
+    "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400",
+    "price": 2800
+  },
+  {
+    "id": 110,
+    "name": "New Balance 990v5 Running Shoes",
+    "insertDate": "2024-01-20T12:30:00",
+    "description": "American-made New Balance 990v5 running shoes combine premium materials and performance technology for serious runners. ENCAP midsole technology combines lightweight foam with durable polyurethane rim for support and durability. Pigskin and mesh upper provides breathable comfort with structural support where needed most. Blown rubber outsole delivers lightweight cushioning and excellent traction on roads and light trails. Dual-density collar foam offers plush comfort and prevents irritation around ankle during long runs. Reflective details enhance visibility during early morning and evening runs in low-light conditions. Made in USA for over 75 years representing commitment to domestic manufacturing quality. Available in multiple widths from narrow to extra-wide for truly personalized fit. Timeless gray colorway recognized as status symbol of understated quality and comfort. Ortholite premium insert provides additional cushioning and antimicrobial properties to reduce odor.",
+    "categoryName": "Footwear",
+    "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400",
+    "price": 3700
+  },
+  {
+    "id": 111,
+    "name": "Clarks Desert Boots",
+    "insertDate": "2024-01-20T13:00:00",
+    "description": "Timeless Clarks Desert Boots feature simple design inspired by footwear worn by British officers in WWII. Premium suede or leather upper provides soft comfortable fit that improves with age and wear. Natural crepe rubber sole offers cushioning and flexibility for all-day walking comfort. Two-eyelet lace-up closure allows easy on and off with adjustable fit across instep. Unlined interior provides breathable comfort in warm weather and accommodates various sock thicknesses. Ankle-height design pairs effortlessly with jeans, chinos, and casual trousers for versatile styling. Available in classic beeswax leather, sand suede, and various seasonal colors and materials. Iconic silhouette that has remained virtually unchanged since introduction in 1950. Lightweight construction makes them ideal for travel and packing in luggage. Goodyear welted construction allows sole replacement to extend boot lifespan significantly.",
+    "categoryName": "Footwear",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
+    "price": 3860
+  },
+  {
+    "id": 112,
+    "name": "Hunter Original Rain Boots",
+    "insertDate": "2024-01-20T13:30:00",
+    "description": "Iconic Hunter Original tall rain boots provide waterproof protection with distinctive style since 1856. Handcrafted from 28 parts using natural rubber for flexibility and durability in wet conditions. Quick-dry nylon lining provides comfort and can be paired with Hunter socks for warmth. Adjustable buckle at calf allows customized fit around leg for various calf sizes. Multi-layered cushioned sponge insole provides comfort for all-day wear during rainy weather. Traditional calendered sole offers excellent traction on wet and slippery surfaces safely. Waterproof construction keeps feet completely dry during heavy rain and puddle walking. Available in classic colors and limited edition fashion colors and prints seasonally. First commissioned by British military and worn by royal family members for decades. Matte, gloss, and refined finishes available to suit different style preferences and occasions.",
+    "categoryName": "Footwear",
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400",
+    "price": 980
+  },
+  {
+    "id": 113,
+    "name": "Sperry Boat Shoes",
+    "insertDate": "2024-01-20T14:00:00",
+    "description": "Authentic Sperry boat shoes feature original razor-cut Wave-Siping traction for wet and dry surfaces. Premium leather or canvas upper provides breathable comfort and classic nautical style. Hand-sewn moccasin construction ensures durability and molds to foot shape over time. 360-degree lacing system with rawhide laces allows customized fit around entire foot. Non-marking rubber outsole with signature Sperry traction pattern prevents slips on boat decks. Ortholite cushioning provides underfoot comfort for all-day wear on land and sea. Genuine rust-proof eyelets withstand saltwater exposure during marine activities. Available in classic brown leather, navy, and various colors and materials seasonally. Unlined interior provides breathable comfort in warm weather without socks. Timeless design equally appropriate for boating, casual Fridays, and weekend outings since 1935.",
+    "categoryName": "Footwear",
+    "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=400",
+    "price": 7730
+  },
+  {
+    "id": 114,
+    "name": "Steve Madden Platform Sandals",
+    "insertDate": "2024-01-20T14:30:00",
+    "description": "Trendy Steve Madden platform sandals add height and fashion-forward style to summer and evening outfits. Chunky platform sole provides elevation while maintaining stability and comfort for walking. Adjustable ankle strap with buckle closure ensures secure fit and prevents foot sliding forward. Faux leather or suede upper in various colors complements different outfit choices and occasions. Open toe design shows off pedicure and keeps feet cool in warm weather. Padded footbed provides cushioning for comfortable wear during extended periods. 4-inch platform heel adds dramatic height without uncomfortable angle of traditional high heels. Versatile styling works with maxi dresses, jeans, and shorts for various looks. Synthetic sole provides durability and traction on various surfaces. Fashionable choice for festivals, parties, and nights out when making style statement.",
+    "categoryName": "Footwear",
+    "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400",
+    "price": 5260
+  },
+  {
+    "id": 115,
+    "name": "Brooks Ghost Running Shoes",
+    "insertDate": "2024-01-20T15:00:00",
+    "description": "Versatile Brooks Ghost running shoes provide smooth balanced cushioning for neutral runners on daily runs. DNA LOFT and BioMoGo DNA cushioning offer soft yet responsive ride without losing energy return. Engineered mesh upper provides breathable comfort and structured support where needed. Segmented Crash Pad adapts to each footfall for smooth heel-to-toe transition on various surfaces. 3D Fit Print applies strategic stretch and structure for optimal fit around foot. Blown rubber outsole provides traction and durability for road running mileage. Available in multiple widths to accommodate narrow to wide foot shapes comfortably. Neutral support type suits runners with normal arches and efficient biomechanics. Reflective elements enhance visibility during low-light running conditions for safety. Consistently rated among top daily training shoes by runners and publications worldwide.",
+    "categoryName": "Footwear",
+    "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400",
+    "price": 3460
+  },
+  {
+    "id": 116,
+    "name": "Skechers Go Walk Slip-Ons",
+    "insertDate": "2024-01-20T15:30:00",
+    "description": "Ultra-comfortable Skechers Go Walk slip-on shoes designed specifically for walking and all-day comfort. Lightweight ULTRA GO cushioning provides responsive feedback and energy return with each step. Air Cooled Goga Mat insole offers high-rebound cushioning and breathability for foot comfort. Breathable mesh upper allows airflow to keep feet cool during extended wear. Slip-on design with heel pull tab allows easy on and off without bending down. Flexible outsole provides natural range of motion and ground feel while walking. Machine washable for easy cleaning and maintenance after daily wear. Available in various colors and widths for personalized fit preferences. Podiatrist-certified design promotes foot health and comfort for walking exercise. Ideal for travel, casual wear, and anyone seeking maximum comfort in footwear.",
+    "categoryName": "Footwear",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
+    "price": 2330
+  },
+  {
+    "id": 117,
+    "name": "Gucci Leather Loafers",
+    "insertDate": "2024-01-20T16:00:00",
+    "description": "Luxurious Gucci leather loafers represent Italian craftsmanship and timeless sophisticated style since 1953. Premium leather upper develops beautiful patina with wear for personalized character over time. Signature horsebit hardware detail instantly recognizable as symbol of luxury and heritage. Leather sole with rubber injection provides durability and grip while maintaining elegant appearance. Slip-on design allows easy wear and represents refined effortless style. Available in classic black, brown, and various colors and materials including velvet and exotic skins. Blake stitched construction ensures flexibility and comfort for all-day wear. Leather lining provides breathability and comfort against bare feet or with socks. Versatile styling works with business suits, smart casual outfits, and elevated everyday looks. Investment piece that represents status and remains stylish across fashion seasons.",
+    "categoryName": "Footwear",
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400",
+    "price": 5340
+  },
+  {
+    "id": 118,
+    "name": "ASICS Gel-Kayano Running Shoes",
+    "insertDate": "2024-01-20T16:30:00",
+    "description": "Premium ASICS Gel-Kayano running shoes provide maximum support and stability for overpronators on long runs. GEL technology cushioning in forefoot and rearfoot absorbs shock during impact and toe-off phases. Dynamic DuoMax Support System enhances stability and support with reduced weight compared to previous versions. Engineered mesh upper improves breathability while providing structured support for foot. Space Trusstic technology reduces weight of sole unit while retaining structural integrity. AHAR Plus outsole rubber provides exceptional durability in high-wear areas for extended mileage. Reflective details enhance visibility during low-light running for safety in urban environments. Available in multiple widths for truly personalized fit and comfort. Ideal for runners with flat feet or those needing additional arch support. 20+ years of innovation represents commitment to supporting runners through evolving technology.",
+    "categoryName": "Footwear",
+    "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=400",
+    "price": 4960
+  },
+  {
+    "id": 119,
+    "name": "Reef Fanning Flip Flops",
+    "insertDate": "2024-01-20T17:00:00",
+    "description": "Comfortable Reef Fanning flip flops feature bottle opener in sole for ultimate beach and party convenience. Contoured compression molded EVA footbed with anatomical arch support provides all-day comfort. 360-degree heel airbag cushions heel strike for comfortable walking on hard surfaces. Synthetic nubuck upper with soft padded jersey lining prevents irritation between toes. Herringbone rubber outsole provides excellent traction on wet and dry surfaces safely. Machine washable for easy cleaning after beach days and outdoor activities. Named after pro surfer Mick Fanning representing authentic surf lifestyle heritage. Available in various colors to match board shorts and beachwear. Bottle opener built into rubber outsole provides party trick and practical function. Ideal for beach, pool, casual summer wear, and vacation travel packing.",
+    "categoryName": "Footwear",
+    "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400",
+    "price": 5960
+  },
+  {
+    "id": 120,
+    "name": "Salomon Hiking Boots",
+    "insertDate": "2024-01-20T17:30:00",
+    "description": "Rugged Salomon hiking boots provide stability and protection for challenging trails and backpacking adventures. GORE-TEX waterproof membrane keeps feet dry while allowing moisture vapor to escape during exertion. Contagrip MA outsole provides aggressive traction on wet, dry, hard, and loose surfaces. Advanced Chassis system between outsole and midsole optimizes motion control and energy management. Protective rubber toe cap and mudguard shield foot from rocks, roots, and trail debris. SensiFit construction cradles foot from midsole to lacing system for secure customized fit. OrthoLite sockliner provides superior cushioning and breathability for long-distance comfort. Available in mid and high-top heights for varying ankle support preferences. Quicklace system allows easy on and off with secure one-pull tightening. Ideal for technical hiking, backpacking, and outdoor adventures requiring reliable footwear.",
+    "categoryName": "Footwear",
+    "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400",
+    "price": 3400
+  }
+]

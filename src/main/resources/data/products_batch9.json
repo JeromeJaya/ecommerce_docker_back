@@ -1,0 +1,182 @@
+[
+  {
+    "id": 251,
+    "name": "Car Vacuum Cleaner Portable",
+    "insertDate": "2024-02-01T11:30:00",
+    "description": "High-power handheld vacuum designed specifically for automotive cleaning tasks. 12V DC power plugs into car cigarette lighter for convenient on-the-go use. Strong suction removes dirt crumbs pet hair and debris from seats and carpets. Multiple attachments reach tight spaces between seats vents and cup holders. Washable HEPA filter traps dust allergens and fine particles effectively. Compact lightweight design stores easily in trunk or glove compartment. 16-foot power cord reaches all areas of vehicle including trunk space. LED light illuminates dark areas under seats and in crevices. Durable construction withstands regular use and road trip conditions. Essential tool for maintaining clean vehicle interior and resale value.",
+    "categoryName": "Automotive",
+    "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=400",
+    "price": 20480
+  },
+  {
+    "id": 252,
+    "name": "Dash Cam Front and Rear",
+    "insertDate": "2024-02-01T12:00:00",
+    "description": "Dual-channel dash camera records both front and rear views for complete coverage. 4K front camera and 1080p rear camera capture clear detailed footage day and night. Wide 170-degree viewing angle captures multiple lanes of traffic simultaneously. Built-in GPS logs location and speed data for incident documentation. G-sensor automatically saves footage when collision or sudden impact detected. Loop recording overwrites oldest files when memory card fills up. Parking mode monitors vehicle when unattended for hit-and-run protection. WiFi connectivity allows smartphone viewing and downloading of recordings. Easy installation with adhesive mount and hidden cable routing. Includes 32GB microSD card ready to use out of box.",
+    "categoryName": "Automotive",
+    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=400",
+    "price": 21100
+  },
+  {
+    "id": 253,
+    "name": "Car Battery Jump Starter",
+    "insertDate": "2024-02-01T12:30:00",
+    "description": "Portable lithium jump starter revives dead car batteries without needing another vehicle. 2000-amp peak current starts gasoline engines up to 8.0 liters and diesel up to 6.0 liters. Compact size fits in glove box yet powerful enough for trucks and SUVs. Built-in LED flashlight with SOS mode for nighttime emergencies and roadside safety. USB ports charge smartphones tablets and other devices on road trips. Reverse polarity protection prevents damage from incorrect cable connections. Digital display shows battery status and charging progress clearly. Holds charge up to 6 months for reliable emergency readiness. Works in extreme temperatures from -4\u00b0F to 140\u00b0F for year-round reliability. Essential roadside safety tool every driver should carry.",
+    "categoryName": "Automotive",
+    "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=400",
+    "price": 20250
+  },
+  {
+    "id": 254,
+    "name": "Tire Inflator Portable Air",
+    "insertDate": "2024-02-01T13:00:00",
+    "description": "Digital tire inflator pumps flat tires quickly without visiting gas station air pumps. Preset desired pressure and automatic shutoff prevents overinflation and damage. Inflates standard car tire from flat to 35 PSI in under 5 minutes. Built-in LED light illuminates tire valve for nighttime use and emergencies. 12V power cord plugs into car outlet with 10-foot reach to all tires. Includes adapters for bicycles motorcycles balls and inflatable toys. Compact design stores easily in trunk for roadside emergencies. Digital pressure gauge displays accurate readings in PSI BAR and KPA. Thermal protection prevents overheating during extended use. Peace of mind for long road trips and daily commuting safety.",
+    "categoryName": "Automotive",
+    "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=400",
+    "price": 22300
+  },
+  {
+    "id": 255,
+    "name": "Car Seat Covers Full Set",
+    "insertDate": "2024-02-01T13:30:00",
+    "description": "Universal fit seat covers protect original upholstery from wear spills and pet damage. Premium faux leather material looks luxurious and wipes clean easily. Full set includes front seat covers rear bench cover and headrest covers. Airbag-compatible stitching allows proper deployment in emergency situations. Foam padding adds comfort and support during long drives. Available in multiple colors to match or enhance interior aesthetics. Elastic straps and hooks ensure secure fit on most vehicle seats. Protects resale value by preserving factory seat condition underneath. Breathable material prevents sweating and discomfort in hot weather. Easy installation requires no tools and takes under 30 minutes.",
+    "categoryName": "Automotive",
+    "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=400",
+    "price": 10530
+  },
+  {
+    "id": 256,
+    "name": "Bluetooth FM Transmitter",
+    "insertDate": "2024-02-01T14:00:00",
+    "description": "Wireless Bluetooth adapter adds modern connectivity to older vehicles without Bluetooth. Streams music podcasts and phone calls through car stereo FM radio. Dual USB ports charge devices while playing audio simultaneously. Hands-free calling with built-in microphone for safe driving communication. Large LED display shows frequency and track information clearly. Supports USB flash drive and microSD card for MP3 playback directly. Noise-cancellation technology ensures clear call quality even with road noise. Flexible gooseneck design positions display for optimal driver visibility. Compatible with all smartphones and Bluetooth-enabled devices. Affordable upgrade extends life of vehicles lacking modern infotainment systems.",
+    "categoryName": "Automotive",
+    "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=400",
+    "price": 18580
+  },
+  {
+    "id": 257,
+    "name": "Car Cover All Weather",
+    "insertDate": "2024-02-01T14:30:00",
+    "description": "Heavy-duty car cover protects vehicle from sun rain snow dust and tree sap. Multi-layer construction includes soft inner lining to prevent paint scratches. Waterproof yet breathable material prevents moisture buildup and mold growth. UV-resistant coating prevents paint fading and interior cracking from sun exposure. Elastic hems and adjustable straps ensure snug fit in windy conditions. Mirror pockets and antenna reinforcement provide custom-like fit. Reflective strips increase visibility in dark parking lots for safety. Includes storage bag for compact organization when not in use. Available in multiple sizes for sedans SUVs and trucks. Year-round protection extends vehicle life and maintains resale value.",
+    "categoryName": "Automotive",
+    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=400",
+    "price": 20000
+  },
+  {
+    "id": 258,
+    "name": "OBD2 Scanner Diagnostic Tool",
+    "insertDate": "2024-02-01T15:00:00",
+    "description": "Professional-grade OBD2 scanner reads and clears check engine light codes instantly. Works on all 1996 and newer cars trucks and SUVs sold in USA. Large color display shows code definitions without needing separate reference manual. Emissions readiness check helps ensure vehicle will pass state inspection tests. Live data stream displays real-time sensor readings for advanced troubleshooting. Freeze frame data captures vehicle conditions when fault occurred. Prints diagnostic reports via PC connection for repair shop documentation. Multilingual menu supports English Spanish French and German users. Free software updates add new vehicle coverage and features over time. Saves money on diagnostic fees and empowers DIY vehicle maintenance.",
+    "categoryName": "Automotive",
+    "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=400",
+    "price": 6340
+  },
+  {
+    "id": 259,
+    "name": "Car Phone Mount Dashboard",
+    "insertDate": "2024-02-01T15:30:00",
+    "description": "Universal phone mount keeps smartphone visible and accessible for navigation and calls. Strong suction cup attaches securely to dashboard or windshield surfaces. Adjustable viewing angle positions screen for optimal driver visibility and safety. One-touch release button allows quick phone removal when leaving vehicle. Telescopic arm extends and pivots for perfect positioning in any vehicle. Compatible with all smartphones from 4 to 7 inches screen size. Washable sticky gel maintains strong hold even in extreme temperatures. Case-friendly design works with most phone cases without removal. Legal hands-free solution for GPS navigation and voice calls while driving. Essential safety accessory for rideshare drivers and daily commuters.",
+    "categoryName": "Automotive",
+    "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=400",
+    "price": 6810
+  },
+  {
+    "id": 260,
+    "name": "Floor Mats All Weather Rubber",
+    "insertDate": "2024-02-01T16:00:00",
+    "description": "Heavy-duty rubber floor mats trap mud snow water and debris protecting carpet underneath. Custom-fit design matches vehicle floor contours for maximum coverage and protection. Deep channels and raised edges contain spills and prevent leaking onto carpet. Odorless rubber material withstands extreme temperatures without cracking or curling. Easy cleaning simply remove and hose off or wipe with damp cloth. Anti-slip backing keeps mats securely in place while driving. Available for most popular vehicle makes and models with precise fit. All-weather performance handles rain snow salt and sand year-round. Preserves resale value by keeping factory carpet in pristine condition. Set includes front rear and sometimes third-row mats for complete coverage.",
+    "categoryName": "Automotive",
+    "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=400",
+    "price": 15340
+  },
+  {
+    "id": 261,
+    "name": "Diamond Stud Earrings 1ct",
+    "insertDate": "2024-02-02T10:15:00",
+    "description": "Classic 1-carat total weight diamond stud earrings in 14K white gold setting. Brilliant round-cut diamonds sparkle with exceptional fire and brilliance. Four-prong setting securely holds stones while maximizing light exposure. I-J color and I1-I2 clarity offer beautiful appearance at excellent value. Screw-back closures ensure secure comfortable fit for daily wear. Timeless design complements any outfit from casual to formal occasions. Comes with official jewelry appraisal for insurance and authentication purposes. Elegant gift box included perfect for anniversaries birthdays and special celebrations. Versatile size appropriate for both everyday elegance and special events. Complimentary cleaning kit maintains sparkle and brilliance over years of wear.",
+    "categoryName": "Jewelry & Watches",
+    "image": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400",
+    "price": 38000
+  },
+  {
+    "id": 262,
+    "name": "Smart Watch Fitness Tracker",
+    "insertDate": "2024-02-02T10:45:00",
+    "description": "Advanced smartwatch tracks fitness health metrics and keeps you connected on the go. Heart rate monitor SpO2 sensor and sleep tracking provide comprehensive health insights. Built-in GPS tracks outdoor runs rides and hikes without carrying phone. Water-resistant to 50 meters suitable for swimming and showering. Receive notifications calls texts and apps directly on wrist display. 7-day battery life reduces frequent charging interruptions. Customizable watch faces match personal style and activity preferences. Music storage and controls for phone-free workout motivation. Contactless payment capability for convenient purchases without wallet. Compatible with Android and iOS smartphones for wide accessibility.",
+    "categoryName": "Jewelry & Watches",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400",
+    "price": 74200
+  },
+  {
+    "id": 263,
+    "name": "Gold Chain Necklace 18K",
+    "insertDate": "2024-02-02T11:15:00",
+    "description": "Elegant 18-inch 18K gold chain necklace adds timeless sophistication to any ensemble. Cuban link design offers substantial weight and luxurious appearance. Secure lobster clasp ensures necklace stays safely in place during wear. 3mm width provides perfect balance between delicate and statement-making. Polished finish catches light beautifully and complements all skin tones. Versatile length works with various necklines and layering combinations. Suitable for men and women as standalone piece or pendant holder. Comes in elegant jewelry box perfect for gift giving occasions. Hypoallergenic 18K gold safe for sensitive skin types. Professional polishing cloth included to maintain lustrous shine.",
+    "categoryName": "Jewelry & Watches",
+    "image": "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=400",
+    "price": 16920
+  },
+  {
+    "id": 264,
+    "name": "Analog Watch Leather Band",
+    "insertDate": "2024-02-02T11:45:00",
+    "description": "Classic analog watch with genuine leather band offers sophisticated everyday timekeeping. Japanese quartz movement ensures accurate timekeeping with minimal maintenance. Mineral crystal face resists scratches and impacts from daily wear. Water-resistant to 30 meters withstands splashes and brief water exposure. Date window at 3 o'clock position adds practical functionality. Genuine leather band develops beautiful patina with age and wear. Stainless steel case provides durability and polished professional appearance. Available in multiple dial and band color combinations. Perfect accessory for business casual and formal occasions. Two-year manufacturer warranty covers movement defects.",
+    "categoryName": "Jewelry & Watches",
+    "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400",
+    "price": 76360
+  },
+  {
+    "id": 265,
+    "name": "Pearl Necklace Strand 18 inch",
+    "insertDate": "2024-02-02T12:15:00",
+    "description": "Elegant 18-inch strand of cultured freshwater pearls exudes timeless feminine grace. 7-8mm pearls display beautiful luster and subtle color overtones. Hand-knotted silk cord prevents pearls from rubbing and scattering if broken. 14K gold clasp provides secure closure and luxurious finishing touch. Classic design appropriate for weddings anniversaries and formal events. Versatile length complements various necklines from casual to evening wear. Each pearl unique with natural variations in shape and surface character. Comes in velvet jewelry box with care instructions and authentication certificate. Heirloom-quality piece to treasure and pass down through generations. Professional restringing service available when needed after years of wear.",
+    "categoryName": "Jewelry & Watches",
+    "image": "https://images.unsplash.com/photo-1434056886845-dbd2e7e8ebf2?w=400",
+    "price": 82480
+  },
+  {
+    "id": 266,
+    "name": "Men's Wedding Band Tungsten",
+    "insertDate": "2024-02-02T12:45:00",
+    "description": "Durable tungsten carbide wedding band offers scratch-resistant modern alternative to traditional metals. Polished finish maintains mirror-like shine without frequent polishing maintenance. Comfort-fit interior allows easy wear throughout active daily life. 8mm width provides substantial masculine appearance on hand. Hypoallergenic material safe for sensitive skin and metal allergies. Four times harder than titanium virtually impossible to scratch or dent. Available in various sizes with half-size options for perfect fit. Symbol of commitment designed to last lifetime of marriage. Includes elegant presentation box for wedding ceremony and storage. Lifetime sizing exchange guarantee ensures perfect fit forever.",
+    "categoryName": "Jewelry & Watches",
+    "image": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400",
+    "price": 27230
+  },
+  {
+    "id": 267,
+    "name": "Charm Bracelet Sterling Silver",
+    "insertDate": "2024-02-02T13:15:00",
+    "description": "Classic sterling silver charm bracelet for collecting meaningful mementos and memories. Snake chain design provides smooth comfortable fit on wrist. Compatible with major charm brands for extensive personalization options. Secure barrel clasp keeps bracelet safely closed during daily activities. .925 sterling silver construction ensures lasting quality and value. Start with empty bracelet or choose starter set with initial charms. Perfect gift for birthdays graduations and milestone celebrations. Add charms to commemorate travels hobbies and life events. Polishing cloth included to maintain brilliant silver shine. Gift packaging makes presentation special for recipients of all ages.",
+    "categoryName": "Jewelry & Watches",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400",
+    "price": 77290
+  },
+  {
+    "id": 268,
+    "name": "Sunglasses Aviator Polarized",
+    "insertDate": "2024-02-02T13:45:00",
+    "description": "Classic aviator sunglasses with polarized lenses reduce glare and provide UV protection. Metal frame with double bridge design offers timeless iconic style. Polarized lenses eliminate reflected glare from water snow and roads for clearer vision. 100% UVA and UVB protection shields eyes from harmful sun rays. Scratch-resistant coating extends lens clarity and durability. Adjustable nose pads ensure comfortable customized fit for various face shapes. Includes protective case and cleaning cloth for proper care. Versatile style complements casual and formal outfits equally. Spring hinge temples provide flexible comfortable fit. Iconic design worn by pilots and celebrities for decades.",
+    "categoryName": "Jewelry & Watches",
+    "image": "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=400",
+    "price": 80810
+  },
+  {
+    "id": 269,
+    "name": "Cufflinks Gold Plated Set",
+    "insertDate": "2024-02-02T14:15:00",
+    "description": "Elegant gold-plated cufflinks add sophisticated finishing touch to formal attire. Classic design appropriate for business meetings weddings and black-tie events. Bullet-back closure ensures secure easy fastening on French cuff shirts. High-quality plating resists tarnishing with proper care and storage. Gift box included perfect for groomsmen gifts and Father's Day. Versatile style complements various shirt colors and suit patterns. Adds polish and professionalism to business wardrobe essentials. Detailed craftsmanship shows attention to quality and style. Coordinates with other gold-tone jewelry and watch accessories. Timeless accessory every well-dressed man should own.",
+    "categoryName": "Jewelry & Watches",
+    "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400",
+    "price": 14810
+  },
+  {
+    "id": 270,
+    "name": "Rose Gold Ring Stackable",
+    "insertDate": "2024-02-02T14:45:00",
+    "description": "Delicate rose gold stackable ring offers modern feminine addition to jewelry collection. 14K rose gold plating over sterling silver provides warm pink hue. Thin band design allows comfortable stacking with other rings. Cubic zirconia accent adds subtle sparkle without overwhelming simplicity. Available in multiple sizes for perfect fit on any finger. Versatile piece worn alone for minimal look or stacked for statement. Trendy rose gold color complements various skin tones and styles. Perfect for everyday wear from office to weekend activities. Makes thoughtful gift for friends sisters and significant others. Jewelry pouch included for safe storage and travel.",
+    "categoryName": "Jewelry & Watches",
+    "image": "https://images.unsplash.com/photo-1434056886845-dbd2e7e8ebf2?w=400",
+    "price": 68990
+  }
+]

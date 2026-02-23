@@ -1,0 +1,362 @@
+[
+  {
+    "id": 61,
+    "name": "Samsung French Door Refrigerator",
+    "insertDate": "2024-01-18T11:45:00",
+    "description": "Spacious 28 cubic feet French door refrigerator with Family Hub smart display for modern kitchens. Twin Cooling Plus technology maintains optimal humidity levels in fridge and freezer compartments. FlexZone drawer converts between fridge and freezer modes based on storage needs. Ice and water dispenser provides filtered water and cubed or crushed ice on demand. Energy Star certified for efficient operation and lower electricity bills. Adjustable spill-proof shelves accommodate tall items and contain spills for easy cleanup. LED lighting illuminates every corner brightly while using less energy than traditional bulbs. Smart connectivity allows monitoring and control via smartphone app remotely. Sabbath mode disables certain features for religious observance requirements. Sleek stainless steel finish resists fingerprints and complements contemporary kitchen designs.",
+    "categoryName": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=400",
+    "price": 17830
+  },
+  {
+    "id": 62,
+    "name": "LG Front Load Washing Machine",
+    "insertDate": "2024-01-18T12:15:00",
+    "description": "High-efficiency front load washer with 5.2 cubic feet capacity for large family laundry loads. TurboWash technology reduces wash times by up to 30 minutes without compromising cleaning performance. Steam technology removes allergens and sanitizes fabrics for healthier home environment. SmartThinQ app enables remote start, cycle monitoring, and maintenance alerts on smartphone. Direct Drive motor comes with 10-year warranty for long-term reliability and quiet operation. 14 wash cycles handle everything from delicates to heavy-duty items with appropriate care. ColdWash option provides warm water performance while using cold water to save energy. TrueBalance anti-vibration system minimizes noise and movement during spin cycles. Load sensing automatically adjusts water levels based on laundry size for efficiency. Delay wash feature lets you schedule cycles to start when electricity rates are lowest.",
+    "categoryName": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400",
+    "price": 7350
+  },
+  {
+    "id": 63,
+    "name": "Dyson V15 Cordless Vacuum",
+    "insertDate": "2024-01-18T12:45:00",
+    "description": "Powerful cordless vacuum with laser illumination reveals microscopic dust on hard floors. Intelligent suction optimization automatically adjusts power based on floor type and debris detected. LCD screen displays real-time particle count and remaining run time for informed cleaning. Whole-machine filtration captures 99.99% of particles as small as 0.3 microns for cleaner air. Up to 60 minutes of fade-free suction power on a single battery charge. Hair screw tool effectively removes long hair and pet hair without tangling around brush bar. Lightweight design converts to handheld mode for cleaning cars, stairs, and upholstery easily. Wall-mounted docking station stores and charges the vacuum conveniently between uses. Hygienic bin emptying mechanism ejects dust and debris without touching the dirt. Acoustic design reduces noise levels while maintaining powerful suction performance.",
+    "categoryName": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400",
+    "price": 27120
+  },
+  {
+    "id": 64,
+    "name": "Instant Pot Duo Plus",
+    "insertDate": "2024-01-18T13:15:00",
+    "description": "Versatile 9-in-1 multi-cooker replaces multiple kitchen appliances saving counter space and money. Pressure cooks meals up to 70% faster than traditional cooking methods while retaining nutrients. Slow cook, rice cook, yogurt maker, steamer, saut\u00e9 pan, and warmer functions in one device. 15 customizable smart programs automate cooking times and temperatures for perfect results. Stainless steel inner pot with 3-ply bottom ensures even heat distribution and durability. Large 6-quart capacity feeds up to 6 people perfect for families and meal prep. EasySeal lid automatically seals for pressure cooking and releases steam safely. Food-grade stainless steel cooking pot is dishwasher safe for easy cleanup. Delay start timer lets you prepare ingredients and cook later when convenient. Keep warm function maintains food temperature until ready to serve.",
+    "categoryName": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1563453392212-326f5e854473?w=400",
+    "price": 19060
+  },
+  {
+    "id": 65,
+    "name": "Nespresso Vertuo Coffee Maker",
+    "insertDate": "2024-01-18T13:45:00",
+    "description": "Premium single-serve coffee machine brews both espresso and regular coffee with one touch. Centrifusion technology spins capsules at 7000 RPM for rich crema and full-bodied flavor. Barcode recognition automatically adjusts brewing parameters for each capsule variety. Large 54-ounce water tank reduces refilling frequency for busy mornings. Fast heat-up time reaches optimal brewing temperature in just 15-20 seconds. Adjustable cup support accommodates various cup sizes from espresso to travel mugs. Automatic ejection of used capsules into container holds up to 17 pods before emptying. Energy-saving automatic shutoff after 9 minutes of inactivity reduces power consumption. Sleek modern design available in multiple colors to match kitchen decor. Complimentary welcome set includes variety of capsules to discover your favorites.",
+    "categoryName": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400",
+    "price": 17620
+  },
+  {
+    "id": 66,
+    "name": "Philips Air Fryer XXL",
+    "insertDate": "2024-01-18T14:15:00",
+    "description": "Family-size air fryer with 7-quart capacity cooks whole chickens and family meals with little oil. Rapid Air Technology circulates hot air for crispy results with up to 90% less fat. Digital touchscreen interface with 5 preset programs for popular dishes like fries and chicken. Keep warm function maintains food temperature for up to 30 minutes after cooking. Dishwasher-safe removable parts make cleanup quick and convenient after meals. Compact design fits on countertops without taking excessive space in smaller kitchens. Recipe book included with 30+ ideas for healthy and delicious air-fried meals. Adjustable temperature up to 400\u00b0F provides versatility for various cooking needs. Timer with auto shutoff prevents overcooking and ensures safety. Non-stick coating on basket ensures food releases easily without sticking.",
+    "categoryName": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=400",
+    "price": 8120
+  },
+  {
+    "id": 67,
+    "name": "Bose Smart Soundbar 900",
+    "insertDate": "2024-01-18T14:45:00",
+    "description": "Premium Dolby Atmos soundbar delivers immersive spatial audio for movies and music at home. TrueSpace technology upmixes stereo and 5.1 content to create enveloping sound experience. Voice4Video technology expands Alexa capabilities to control TV and cable box with voice commands. ADAPTiQ audio calibration optimizes sound specifically for your room acoustics and layout. PhaseGuide technology directs sound to specific areas creating wide soundstage without extra speakers. WiFi, Bluetooth, Apple AirPlay 2, and Spotify Connect provide versatile streaming options. Sleek glass top and metal grille design complements modern home theater setups. Bose Music app provides easy setup, control, and access to music services. Optional wireless bass module and surround speakers available for expanded system. HDMI eARC connection ensures high-quality audio from compatible TVs.",
+    "categoryName": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400",
+    "price": 27550
+  },
+  {
+    "id": 68,
+    "name": "iRobot Roomba i7+",
+    "insertDate": "2024-01-18T15:15:00",
+    "description": "Smart robot vacuum with automatic dirt disposal empties itself for up to 60 days hands-free cleaning. Imprint Smart Mapping learns and remembers multiple floor plans for efficient room-specific cleaning. vSLAM navigation with over 230,400 data points maps your home and tracks location precisely. Power-Lifting suction delivers 10x the air power for lifting embedded dirt and pet hair. Dual Multi-Surface Rubber Brushes adjust and flex to stay in constant contact with floors. High-Efficiency Filter captures 99% of cat and dog allergens for cleaner indoor air. Keep Out Zones and Clean Zones allow customizing where robot cleans and avoids. Compatible with Alexa and Google Assistant for voice-activated cleaning commands. Recharge and Resume automatically returns to dock and continues cleaning after charging. iRobot Home app provides scheduling, monitoring, and customization of cleaning jobs.",
+    "categoryName": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400",
+    "price": 38320
+  },
+  {
+    "id": 69,
+    "name": "KitchenAid Stand Mixer",
+    "insertDate": "2024-01-18T15:45:00",
+    "description": "Iconic tilt-head stand mixer with 5-quart stainless steel bowl for baking enthusiasts and professionals. 10-speed slide control ranges from slow stir to fast whip for versatile mixing options. Planetary mixing action ensures thorough ingredient incorporation by touching bowl at 67 points. Over 15 optional attachments available from pasta makers to meat grinders for versatility. Soft Start feature prevents ingredient splash-out by starting slowly before increasing speed. Durable all-metal construction ensures stability and longevity for years of reliable use. Tilting head design provides easy access to bowl and beaters for adding ingredients. Pouring shield prevents flour dust and splatters when adding dry ingredients. Available in 20+ colors to match kitchen decor and personal style preferences. Power hub accepts attachments for making pasta, grinding meat, and more.",
+    "categoryName": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1563453392212-326f5e854473?w=400",
+    "price": 14180
+  },
+  {
+    "id": 70,
+    "name": "Vitamix Professional Blender",
+    "insertDate": "2024-01-18T16:15:00",
+    "description": "High-performance professional blender with 2.2 peak horsepower motor for toughest ingredients. Aircraft-grade stainless steel blades handle ice, frozen fruits, and tough vegetables with ease. Variable speed control and pulse feature provide precise texture control for recipes. Self-cleaning mode with drop of dish soap and warm water cleans container in 60 seconds. 64-ounce low-profile container fits under most kitchen cabinets for convenient storage. Thermal protection system prevents overheating during extended blending sessions. Radial cooling fan and thermal protection system ensure motor longevity. Metal drive system securely connects container to motor base for durability. Seven-year full warranty covers parts, labor, and shipping both ways for peace of mind. Recipe book with hundreds of ideas from smoothies to hot soups included.",
+    "categoryName": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400",
+    "price": 22680
+  },
+  {
+    "id": 71,
+    "name": "DeLonghi Espresso Machine",
+    "insertDate": "2024-01-18T16:45:00",
+    "description": "Semi-automatic espresso machine with 15-bar professional pressure for authentic coffee shop quality drinks. Advanced cappuccino system creates rich creamy froth for perfect cappuccinos and lattes. Double-layer drip tray accommodates tall glasses and travel mugs for versatile serving options. Self-priming operation eliminates annoying start-up preparation for faster brewing. Stainless steel boiler ensures quick heating and consistent temperature for optimal extraction. Removable 35-ounce water tank with visible level indicator prevents unexpected empty situations. Cup warmer on top preheats cups for maintaining optimal coffee temperature. ESE pod compatible for convenient single-serve brewing when time is limited. Durable stainless steel construction ensures longevity and professional appearance. Two separate thermostats control water and steam pressure separately for perfect results.",
+    "categoryName": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=400",
+    "price": 6230
+  },
+  {
+    "id": 72,
+    "name": "Panasonic Microwave Oven",
+    "insertDate": "2024-01-18T17:15:00",
+    "description": "Family-size microwave with 1250 watts of power and 2.2 cubic feet capacity for large dishes. Inverter technology delivers consistent power for even cooking without cold spots or overcooked edges. Genius Sensor automatically adjusts power and time based on food type for optimal results. 14 preset auto cook menus take guesswork out of preparing popular foods and beverages. Keep warm feature maintains food temperature until ready to serve without overcooking. Turbo Defrost speeds up thawing time while maintaining food quality and texture. Child safety lock prevents accidental operation by curious children for peace of mind. Large 16.5-inch turntable accommodates casserole dishes and large plates easily. Stainless steel interior resists stains and wipes clean with minimal effort. Compact exterior dimensions fit on most countertops without sacrificing interior capacity.",
+    "categoryName": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400",
+    "price": 23980
+  },
+  {
+    "id": 73,
+    "name": "Dyson Pure Cool Air Purifier",
+    "insertDate": "2024-01-18T17:45:00",
+    "description": "Dual-function air purifier and cooling fan removes 99.97% of allergens and pollutants as small as 0.3 microns. HEPA H13 and activated carbon filtration capture particles, gases, and odors for cleaner air. Air Multiplier technology amplifies surrounding air delivering over 77 gallons per second of smooth airflow. Oscillation projects purified air throughout the entire room for comprehensive coverage. Real-time air quality reports on LCD display and Dyson Link app keep you informed. Night mode monitors and purifies using quiet settings with dimmed display for undisturbed sleep. Backward airflow mode purifies without cooling when you want clean air without breeze. Voice control compatible with Alexa, Siri, and Google Assistant for hands-free operation. Easy filter changes with automatic filter life notifications on app and display. Sealed HEPA filtration ensures what goes inside stays inside without leaking pollutants back out.",
+    "categoryName": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400",
+    "price": 13040
+  },
+  {
+    "id": 74,
+    "name": "Whirlpool Dishwasher",
+    "insertDate": "2024-01-18T18:15:00",
+    "description": "Quiet dishwasher with 47 dBA operation won't interrupt conversations or entertainment in open kitchens. Third level rack adds 35% more loading space for hard-to-fit items like utensils and ramekins. Sensor cycle automatically selects right wash and dry settings based on load conditions. TotalCoverage spray arm cleans with twice the jets for comprehensive coverage of dishes. Sani Rinse option eliminates 99.999% of food soil bacteria for healthier clean dishes. Adjustable upper rack accommodates tall items like wine glasses and pitchers on lower rack. 1-hour wash cycle cleans lightly soiled dishes quickly when time is limited. Soil sensor determines how dirty dishes are and adjusts cycle accordingly for efficiency. ENERGY STAR certified for excellent energy and water efficiency to save on utility bills. Stainless steel tub resists stains and retains heat better for improved drying performance.",
+    "categoryName": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1563453392212-326f5e854473?w=400",
+    "price": 20530
+  },
+  {
+    "id": 75,
+    "name": "Breville Smart Oven Air",
+    "insertDate": "2024-01-18T18:45:00",
+    "description": "Versatile countertop oven with 13 cooking functions replaces full-size oven for many cooking tasks. Element IQ system transfers heat intelligently across 6 quartz elements for precise cooking. Air fry and dehydrate presets create crispy foods and healthy snacks with super convection. Large 1 cubic foot capacity accommodates 14-pound turkey and 9 slices of toast simultaneously. LCD display with integrated oven light button and easy-to-read blue backlit screen. Magnetic auto-eject rack halfway pulls out when door opens for easy food removal. Super convection technology increases air flow volume for faster and more even cooking. 13 preset functions include toast, bagel, broil, bake, roast, warm, pizza, proof, air fry, reheat, cookies, slow cook, and dehydrate. Temperature conversion and frozen food functions add convenience for various cooking needs. Non-stick cavity coating makes cleaning interior easier after cooking sessions.",
+    "categoryName": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400",
+    "price": 13400
+  },
+  {
+    "id": 76,
+    "name": "Keurig K-Elite Coffee Maker",
+    "insertDate": "2024-01-18T19:15:00",
+    "description": "Single-serve coffee maker with strong brew button increases strength and bold taste of coffee. Iced setting brews hot over ice for full-flavored delicious iced coffee at home. Large 75-ounce removable water reservoir allows brewing 8 cups before refilling. Hot water on demand button perfect for instant oatmeal and soups without coffee taste. Quiet brew technology minimizes noise during operation for peaceful morning routines. Programmable features include auto on and temperature control for customized experience. Compatible with hundreds of K-Cup pod varieties from favorite brands and flavors. Removable drip tray accommodates travel mugs up to 7.2 inches tall for coffee on the go. Brushed slate finish adds modern elegance to kitchen countertops. Maintenance reminder alerts when descaling is needed to maintain optimal performance.",
+    "categoryName": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=400",
+    "price": 30380
+  },
+  {
+    "id": 77,
+    "name": "Honeywell Air Conditioner",
+    "insertDate": "2024-01-18T19:45:00",
+    "description": "Portable air conditioner with 14000 BTU cooling capacity for rooms up to 700 square feet. 3-in-1 functionality provides cooling, dehumidification, and fan modes for year-round comfort. Dual filtration system with washable filter reduces dust and pet dander for cleaner air. Smart digital controls with LED display and full-function remote control for convenient operation. 24-hour programmable timer allows setting schedule to match daily routine and save energy. Auto-evaporation system in cooling mode eliminates need to empty bucket in most environments. Adjustable fan speed with sleep mode gradually increases temperature for overnight comfort. Window venting kit included for easy installation in double-hung and sliding windows. Caster wheels and side handles enable easy movement between rooms as needed. Thermal overload protection ensures safe operation during extended use periods.",
+    "categoryName": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400",
+    "price": 12730
+  },
+  {
+    "id": 78,
+    "name": "Tineco Floor One S5",
+    "insertDate": "2024-01-18T20:15:00",
+    "description": "Smart wet-dry vacuum cleaner washes and vacuums hard floors simultaneously for efficient cleaning. iLoop smart sensor detects wet and dry messes and adjusts suction power and water flow automatically. Self-cleaning cycle flushes brush roller and tube after each use for hands-free maintenance. Edge cleaning design reaches within 1mm of baseboards and corners for thorough cleaning. Large 0.6-liter clean water tank and 0.5-liter dirty water tank minimize interruptions. LED display shows battery level, cleaning mode, and maintenance reminders at a glance. Lightweight design at under 10 pounds makes maneuvering around furniture effortless. Up to 35 minutes runtime on single charge covers large areas without recharging. Voice assistant provides real-time status updates and guidance during cleaning process. App connectivity tracks cleaning history and provides maintenance tips for optimal performance.",
+    "categoryName": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400",
+    "price": 24300
+  },
+  {
+    "id": 79,
+    "name": "Coway Air Purifier",
+    "insertDate": "2024-01-18T20:45:00",
+    "description": "Compact air purifier with 4-stage filtration removes 99.97% of particles as small as 0.3 microns. Pre-filter captures large particles like dust and pet hair extending main filter life. Deodorization filter eliminates unpleasant odors from cooking, pets, and smoke effectively. True HEPA filter traps allergens, pollen, mold, and fine dust for cleaner breathing air. Vital Ion technology releases negative ions to freshen air and reduce static electricity. Eco mode automatically stops fan when no pollution detected for 30 minutes saving energy. Filter change indicator alerts when filters need replacement for optimal performance. Compact design covers up to 361 square feet perfect for bedrooms and offices. Quiet operation at 24.4 dB in sleep mode won't disturb rest or concentration. Three fan speeds and auto mode adjust cleaning power based on air quality.",
+    "categoryName": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1563453392212-326f5e854473?w=400",
+    "price": 20380
+  },
+  {
+    "id": 80,
+    "name": "Shark Navigator Vacuum",
+    "insertDate": "2024-01-18T21:15:00",
+    "description": "Lift-away upright vacuum with detachable pod for cleaning stairs, furniture, and above-floor areas. Anti-Allergen Complete Seal Technology and HEPA filter trap 99.9% of dust and allergens inside. Swivel steering provides excellent control for maneuvering around furniture and obstacles easily. Brushroll shutoff allows instant switch from deep carpet cleaning to gentle bare floor cleaning. Large-capacity dust cup holds more dirt and debris for longer cleaning sessions between emptying. Upholstery tool and crevice tool included for versatile above-floor cleaning tasks. Powerful suction picks up embedded dirt and pet hair from carpets and rugs effectively. Lightweight design at under 14 pounds makes carrying between floors manageable. 25-foot power cord provides extended reach without frequent outlet changes. Five-year limited warranty ensures long-term reliability and customer satisfaction.",
+    "categoryName": "Home Appliances",
+    "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400",
+    "price": 6960
+  },
+  {
+    "id": 81,
+    "name": "Men's Casual Cotton T-Shirt",
+    "insertDate": "2024-01-19T16:30:00",
+    "description": "Premium quality 100% organic cotton t-shirt offers exceptional comfort for everyday casual wear. Soft breathable fabric keeps you cool and comfortable throughout busy days in warm weather. Classic crew neck design with reinforced stitching ensures durability through repeated wash cycles. Pre-shrunk material maintains original fit and shape even after multiple laundry cycles. Available in 15 vibrant colors to match any personal style and wardrobe preference. Tagless design eliminates neck irritation for all-day comfort during extended wear. Double-needle stitching on sleeves and hem provides extra strength at stress points. Machine washable for easy care and maintenance without special washing requirements. Versatile design pairs perfectly with jeans, shorts, or casual pants for various occasions. Eco-friendly manufacturing process reduces environmental impact while maintaining high quality standards.",
+    "categoryName": "Fashion & Clothing",
+    "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=400",
+    "price": 810
+  },
+  {
+    "id": 82,
+    "name": "Women's Summer Floral Dress",
+    "insertDate": "2024-01-19T17:00:00",
+    "description": "Elegant floral print summer dress features lightweight chiffon fabric that flows beautifully with movement. V-neckline with adjustable tie waist flatters various body shapes and sizes comfortably. Short flutter sleeves provide coverage while keeping you cool during hot summer days. Knee-length hemline makes it appropriate for both casual outings and semi-formal events. Hidden side zipper allows easy on and off without disturbing the dress silhouette. Lined bodice prevents transparency while maintaining breathability in warm weather. Available in sizes XS through 3XL ensuring inclusive fit for all body types. Machine washable on gentle cycle for convenient care and maintenance at home. Wrinkle-resistant fabric travels well making it perfect for vacation packing and destination weddings. Versatile styling options work with sandals for day or heels for evening occasions.",
+    "categoryName": "Fashion & Clothing",
+    "image": "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=400",
+    "price": 3400
+  },
+  {
+    "id": 83,
+    "name": "Classic Blue Denim Jeans",
+    "insertDate": "2024-01-19T17:30:00",
+    "description": "Timeless straight-leg denim jeans crafted from premium stretch cotton for all-day comfort and mobility. Mid-rise waistband sits comfortably at natural waist without gaping or sliding down during wear. Classic five-pocket styling provides ample storage for phone, wallet, and everyday essentials. Dark wash indigo color maintains rich hue through multiple washes without significant fading. Stretch fabric blend allows freedom of movement while retaining shape throughout the day. Reinforced belt loops accommodate various belt widths for secure and comfortable fit. Quality zipper fly with button closure ensures reliable fastening wear after wear. Available in regular, tall, and short inseams for personalized length preferences. Machine washable and dryer safe for easy care and maintenance routine. Versatile design transitions seamlessly from casual daytime to dressed-up evening looks.",
+    "categoryName": "Fashion & Clothing",
+    "image": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400",
+    "price": 1910
+  },
+  {
+    "id": 84,
+    "name": "Wool Blend Winter Coat",
+    "insertDate": "2024-01-19T18:00:00",
+    "description": "Sophisticated wool blend overcoat provides warmth and style during cold winter months in urban environments. Double-breasted design with notched lapels creates timeless elegant silhouette for professional settings. Thigh-length cut offers additional coverage and protection from wind and cold temperatures. Fully lined interior with quilted padding adds extra insulation without bulkiness. Two front flap pockets and interior chest pocket provide secure storage for essentials. Buttoned cuffs and back vent allow ease of movement while maintaining tailored appearance. Available in classic black, navy, and charcoal gray to complement any wardrobe. Dry clean only maintenance preserves fabric quality and extends garment lifespan significantly. Versatile styling works equally well over business suits or casual weekend outfits. Quality construction with reinforced seams ensures durability for multiple winter seasons.",
+    "categoryName": "Fashion & Clothing",
+    "image": "https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=400",
+    "price": 4410
+  },
+  {
+    "id": 85,
+    "name": "Athletic Running Shorts",
+    "insertDate": "2024-01-19T18:30:00",
+    "description": "High-performance running shorts with moisture-wicking technology keep you dry during intense workouts. Lightweight breathable fabric allows maximum airflow to prevent overheating during long runs. Built-in compression liner provides support and prevents chafing during extended exercise sessions. Elastic waistband with adjustable drawcord ensures secure personalized fit for various body types. Two side pockets and zippered back pocket securely hold phone, keys, and small essentials. Reflective details enhance visibility during early morning or evening runs in low light. Four-way stretch material moves with your body for unrestricted range of motion. Quick-dry fabric technology allows rapid evaporation of sweat during high-intensity training. Available in multiple colors and lengths to suit personal preferences and activity types. Machine washable for easy care after sweaty workout sessions.",
+    "categoryName": "Fashion & Clothing",
+    "image": "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=400",
+    "price": 2150
+  },
+  {
+    "id": 86,
+    "name": "Silk Necktie Collection",
+    "insertDate": "2024-01-19T19:00:00",
+    "description": "Luxurious 100% silk neckties add sophistication and polish to professional and formal attire. Hand-finished with precise stitching and quality interlining for perfect knot formation every time. Classic 3.5-inch width suits most collar styles and face shapes appropriately. Available in solid colors, stripes, polka dots, and paisley patterns for versatile wardrobe coordination. Rich lustrous sheen of genuine silk catches light beautifully in office and evening settings. Self-tipped construction with fabric loop at back indicates premium quality craftsmanship. Dry clean recommended to maintain silk's natural beauty and extend tie lifespan. Perfect length accommodates various heights and tying styles comfortably. Makes excellent gift for graduations, promotions, weddings, and professional milestones. Timeless designs remain stylish for years making them worthwhile wardrobe investments.",
+    "categoryName": "Fashion & Clothing",
+    "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=400",
+    "price": 3330
+  },
+  {
+    "id": 87,
+    "name": "Leather Biker Jacket",
+    "insertDate": "2024-01-19T19:30:00",
+    "description": "Genuine lambskin leather jacket combines edgy style with exceptional softness and durability. Asymmetric front zipper and wide lapels create iconic moto-inspired silhouette. Quilted shoulder panels and zippered cuffs add authentic biker aesthetic details. Two zippered hand pockets and interior pocket provide secure storage for essentials. Satin lining allows smooth layering over shirts and lightweight sweaters comfortably. Quality YKK zippers ensure smooth operation and longevity through frequent use. Available in classic black and rich brown to suit different style preferences. Professional leather cleaning recommended to maintain suppleness and prevent cracking over time. Versatile styling works with jeans for casual looks or dresses for edgy contrast. Timeless design transcends trends making it a lasting wardrobe staple piece.",
+    "categoryName": "Fashion & Clothing",
+    "image": "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=400",
+    "price": 970
+  },
+  {
+    "id": 88,
+    "name": "Cashmere Turtleneck Sweater",
+    "insertDate": "2024-01-19T20:00:00",
+    "description": "Luxurious cashmere turtleneck sweater offers unparalleled softness and warmth for cold weather elegance. Premium grade-A cashmere fibers provide lightweight insulation without bulk or weight. Classic fitted silhouette flatters figure while allowing comfortable layering under coats and jackets. Ribbed cuffs and hem maintain shape and prevent stretching through repeated wears. Available in timeless neutrals and seasonal fashion colors to update your wardrobe. Turtleneck design provides extra neck warmth and sophisticated polished appearance. Hand wash or dry clean to preserve cashmere's delicate fibers and softness. Versatile styling transitions from office professional to weekend casual effortlessly. Breathable natural fibers regulate temperature for comfort in varying indoor environments. Investment piece that improves with proper care and lasts for many seasons.",
+    "categoryName": "Fashion & Clothing",
+    "image": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400",
+    "price": 4540
+  },
+  {
+    "id": 89,
+    "name": "Linen Button-Down Shirt",
+    "insertDate": "2024-01-19T20:30:00",
+    "description": "Breathable 100% linen shirt keeps you cool and comfortable in hot and humid weather conditions. Relaxed fit allows air circulation while maintaining polished put-together appearance. Classic button-down collar works well with or without tie for versatile styling options. Roll-tab sleeves convert easily from long to three-quarter length for temperature adjustment. Natural linen texture and slight wrinkling create effortless casual elegance aesthetic. Coconut shell buttons add subtle sustainable detail to this eco-friendly garment. Available in crisp white and earthy tones perfect for summer wardrobes. Machine washable and improves with washing becoming softer over time. Versatile enough for beach vacations, casual Fridays, and outdoor summer events. Layer under sweaters or wear alone for adaptable year-round wardrobe essential.",
+    "categoryName": "Fashion & Clothing",
+    "image": "https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=400",
+    "price": 1860
+  },
+  {
+    "id": 90,
+    "name": "Yoga Leggings High Waist",
+    "insertDate": "2024-01-19T21:00:00",
+    "description": "High-waisted yoga leggings with tummy control panel provide confidence and support during workouts. Four-way stretch fabric moves with your body through every pose and exercise movement. Moisture-wicking technology draws sweat away from skin to keep you dry and comfortable. Squat-proof opaque material ensures full coverage during deep stretches and bending. Hidden waistband pocket securely holds phone, cards, or keys during exercise sessions. Flatlock seams prevent chafing and irritation during extended wear and movement. Gusseted crotch design allows full range of motion without restriction or discomfort. Available in multiple lengths including full, capri, and shorts for preference matching. Machine washable and retains shape and color through frequent workouts and washes. Versatile enough for gym, yoga studio, running errands, or lounging at home.",
+    "categoryName": "Fashion & Clothing",
+    "image": "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=400",
+    "price": 650
+  },
+  {
+    "id": 91,
+    "name": "Polo Shirt Classic Fit",
+    "insertDate": "2024-01-19T21:30:00",
+    "description": "Classic fit polo shirt in premium pique cotton offers timeless style for casual and business casual occasions. Soft breathable fabric provides all-day comfort in warm weather while maintaining polished appearance. Two-button placket with ribbed collar and cuffs creates iconic polo silhouette. Side vents allow freedom of movement and comfortable fit when tucked or untucked. Available in extensive color range from traditional navy and white to vibrant seasonal hues. Embroidered logo on chest adds subtle brand recognition without overwhelming design. Machine washable and resists pilling and fading through repeated laundry cycles. Versatile styling works with chinos for office or shorts for weekend golf outings. Classic fit accommodates various body types without being too tight or too loose. Wardrobe essential that transitions seamlessly from season to season.",
+    "categoryName": "Fashion & Clothing",
+    "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=400",
+    "price": 4670
+  },
+  {
+    "id": 92,
+    "name": "Maxi Skirt Bohemian",
+    "insertDate": "2024-01-19T22:00:00",
+    "description": "Flowing bohemian maxi skirt features colorful ethnic print and tiered design for free-spirited style. Elastic waistband ensures comfortable fit around waist without restrictive buttons or zippers. Lightweight rayon fabric drapes beautifully and keeps you cool in warm weather. Ankle-length hem provides elegant coverage while allowing freedom of movement for walking. Lined to prevent transparency while maintaining breathability and comfort. Available in multiple vibrant prints inspired by global travel and cultural patterns. Machine washable on delicate cycle for easy care and maintenance. Versatile styling pairs with tank tops for casual days or blouses for dressier occasions. Perfect for beach vacations, music festivals, and summer outdoor events. Flowy silhouette flatters various body types and sizes inclusively.",
+    "categoryName": "Fashion & Clothing",
+    "image": "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=400",
+    "price": 4300
+  },
+  {
+    "id": 93,
+    "name": "Blazer Slim Fit",
+    "insertDate": "2024-01-19T22:30:00",
+    "description": "Modern slim fit blazer elevates any outfit with tailored sophistication for professional and social occasions. Single-breasted design with notch lapels creates contemporary streamlined silhouette. Two-button closure and flap pockets maintain classic blazer styling elements. Stretch fabric blend allows comfortable movement while maintaining structured shape. Partially lined interior reduces bulk and allows breathability during extended wear. Available in navy, charcoal, and black for versatile wardrobe coordination. Machine washable for convenient care unlike traditional dry-clean-only blazers. Pair with matching trousers for suit or wear with jeans for smart casual look. Perfect for job interviews, business meetings, dinner dates, and special events. Quality construction with reinforced seams ensures lasting shape and appearance.",
+    "categoryName": "Fashion & Clothing",
+    "image": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400",
+    "price": 4320
+  },
+  {
+    "id": 94,
+    "name": "Hooded Sweatshirt",
+    "insertDate": "2024-01-19T23:00:00",
+    "description": "Cozy fleece-lined hoodie provides warmth and comfort for casual everyday wear and lounging. Soft cotton-polyester blend fabric feels gentle against skin and resists pilling. Adjustable drawstring hood offers extra warmth and protection from wind and light rain. Kangaroo front pocket keeps hands warm and stores phone and small essentials conveniently. Ribbed cuffs and hem seal in warmth and maintain shape through repeated washing. Available in wide range of colors from neutral basics to bold statement shades. Machine washable and dryer safe for easy care and maintenance. Unisex sizing accommodates various body types for inclusive comfortable fit. Perfect for layering over t-shirts or under jackets in cooler weather. Essential wardrobe staple for gym, errands, travel, and relaxing at home.",
+    "categoryName": "Fashion & Clothing",
+    "image": "https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=400",
+    "price": 670
+  },
+  {
+    "id": 95,
+    "name": "Evening Gown Sequined",
+    "insertDate": "2024-01-19T23:30:00",
+    "description": "Stunning sequined evening gown creates show-stopping entrance at formal galas and black-tie events. Floor-length design with fitted bodice and flowing skirt flatters feminine silhouette elegantly. All-over sequin embellishment catches light beautifully with every movement on dance floor. Sweetheart neckline and thin spaghetti straps add delicate romantic touches. Hidden back zipper allows smooth silhouette without visible closures. Fully lined for comfort and to prevent sequin irritation against skin. Available in classic black, champagne gold, and ruby red for various occasions. Professional dry cleaning recommended to preserve sequin embellishment and fabric quality. Perfect for weddings, proms, award ceremonies, and formal celebrations. Timeless elegance ensures you'll look back at photos with pride for years.",
+    "categoryName": "Fashion & Clothing",
+    "image": "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=400",
+    "price": 4410
+  },
+  {
+    "id": 96,
+    "name": "Cargo Pants Utility",
+    "insertDate": "2024-01-20T00:00:00",
+    "description": "Durable utility cargo pants combine practical functionality with contemporary streetwear style. Multiple pockets including side cargo pockets provide ample storage for tools and essentials. Relaxed fit through thigh tapers to ankle for modern silhouette that pairs with sneakers. Cotton canvas fabric withstands rugged wear and improves with age like quality denim. Reinforced knees and seat add durability for work and outdoor activities. Adjustable waist tabs allow customized fit without belt for comfort during movement. Available in olive green, khaki, and black for versatile wardrobe coordination. Machine washable and durable enough for work sites and outdoor adventures. Belt loops accommodate work belts when additional tool carrying capacity needed. Functional fashion that serves practical purposes while looking stylish.",
+    "categoryName": "Fashion & Clothing",
+    "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=400",
+    "price": 2260
+  },
+  {
+    "id": 97,
+    "name": "Wrap Dress Jersey",
+    "insertDate": "2024-01-20T00:30:00",
+    "description": "Flattering wrap dress in soft jersey knit offers effortless elegance for various occasions and body types. Adjustable wrap design allows customized fit at waist for personalized comfort and silhouette. V-neckline and flutter sleeves create feminine sophisticated look suitable for day or evening. Knee-length hem provides appropriate coverage for office while remaining stylish for dinner dates. Wrinkle-resistant fabric travels well and drapes beautifully without clinging to body. Available in polka dot, floral, and solid colors for versatile style options. Machine washable and quick-drying for easy care and travel convenience. True wrap style allows easy nursing access for new mothers. Comfortable stretch fabric accommodates weight fluctuations while maintaining flattering fit. Versatile enough for work, weddings, baby showers, and casual weekend brunches.",
+    "categoryName": "Fashion & Clothing",
+    "image": "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=400",
+    "price": 3950
+  },
+  {
+    "id": 98,
+    "name": "Puffer Jacket Lightweight",
+    "insertDate": "2024-01-20T01:00:00",
+    "description": "Packable lightweight puffer jacket provides surprising warmth without bulk for transitional weather. Water-resistant nylon shell protects from light rain and wind during outdoor activities. Synthetic down insulation retains heat even when wet unlike traditional down feathers. Compressible design packs into included stuff sack for easy travel and storage. Stand collar and elastic cuffs seal in warmth and block cold air entry. Two zippered hand pockets securely store phone, keys, and cold hands. Available in bright colors for visibility and classic neutrals for versatile styling. Machine washable for easy care after outdoor adventures and daily commutes. Layer under heavier coats for extreme cold or wear alone in mild weather. Hooded and non-hooded versions available to suit personal preferences.",
+    "categoryName": "Fashion & Clothing",
+    "image": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400",
+    "price": 4700
+  },
+  {
+    "id": 99,
+    "name": "Chino Shorts Classic",
+    "insertDate": "2024-01-20T01:30:00",
+    "description": "Classic chino shorts offer polished casual style perfect for warm weather outings and vacations. Mid-thigh length provides appropriate coverage while keeping cool in hot temperatures. Cotton twill fabric with slight stretch allows comfortable movement during active days. Flat front design with slash pockets creates clean streamlined appearance. Belt loops accommodate leather belts for dressed-up occasions. Available in khaki, navy, olive, and stone colors for versatile coordination. Machine washable and resistant to wrinkling for easy vacation packing. Pair with polo shirts for golf or t-shirts for beach and casual dining. 9-inch inseam suits most heights appropriately without being too short or long. Wardrobe essential for summer vacations, backyard barbecues, and weekend adventures.",
+    "categoryName": "Fashion & Clothing",
+    "image": "https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=400",
+    "price": 3910
+  },
+  {
+    "id": 100,
+    "name": "Trench Coat Classic",
+    "insertDate": "2024-01-20T02:00:00",
+    "description": "Timeless double-breasted trench coat epitomizes sophisticated outerwear for rainy days and transitional seasons. Water-resistant cotton gabardine fabric repels rain while remaining breathable and comfortable. Belted waist with buckle allows customized fit and feminine silhouette definition. Epaulettes, storm flap, and gun flap maintain authentic military-inspired design details. Thigh-length cut provides coverage and protection from wind and rain. Removable wool lining adds warmth for colder months and versatility year-round. Available in classic camel and black to complement any wardrobe palette. Professional dry cleaning maintains water resistance and fabric integrity over time. Perfect for commuting, travel, and looking polished in unpredictable weather. Investment piece that never goes out of style and improves with age.",
+    "categoryName": "Fashion & Clothing",
+    "image": "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=400",
+    "price": 1600
+  }
+]

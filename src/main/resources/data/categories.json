@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Electronics",
+    "insertDate": "2024-01-15T10:30:00",
+    "description": "Electronics category includes a wide range of modern gadgets and devices designed to make life easier and more connected. From smartphones to laptops, this category covers essential technology for both personal and professional use. Our products are sourced from top manufacturers ensuring quality and reliability. We offer the latest models with cutting-edge features and specifications. Customers can find everything from basic electronics to high-end professional equipment. All products come with manufacturer warranty and our store guarantee. We regularly update our inventory to include the newest releases in the tech world. Our electronics are tested for quality and performance before reaching our shelves."
+  },
+  {
+    "id": 2,
+    "name": "Mobile Phones",
+    "insertDate": "2024-01-16T09:15:00",
+    "description": "Mobile Phones category features the latest smartphones from leading brands worldwide. We offer devices with advanced camera systems, powerful processors, and long-lasting batteries. Our collection includes both flagship models and budget-friendly options to suit every need. All phones are unlocked and compatible with major carriers. We provide detailed specifications and comparison tools to help you make the right choice. Our inventory includes the newest 5G enabled devices for ultra-fast connectivity. Each phone comes with essential accessories and optional extended warranty. We also offer trade-in programs for your old devices. Our expert staff can help with setup and data transfer."
+  },
+  {
+    "id": 3,
+    "name": "Laptops & Computers",
+    "insertDate": "2024-01-17T14:20:00",
+    "description": "Laptops and Computers category offers a comprehensive selection of computing devices for every purpose. From ultrabooks for business professionals to gaming laptops with dedicated graphics cards, we have it all. Our desktop computers range from compact workstations to powerful gaming rigs. We stock products from trusted brands known for reliability and performance. Each system is configurable to meet your specific requirements and budget. Our technical team can assist with custom builds and upgrades. We offer both Windows and Mac systems with genuine software pre-installed. All computers come with warranty coverage and technical support. We also provide repair and maintenance services for your convenience."
+  },
+  {
+    "id": 4,
+    "name": "Home Appliances",
+    "insertDate": "2024-01-18T11:45:00",
+    "description": "Home Appliances category brings you essential equipment for modern living and household management. We offer energy-efficient refrigerators, washing machines, air conditioners, and kitchen appliances from top brands. Our products are selected for their durability, performance, and energy-saving features. We understand the importance of reliable appliances in daily life, which is why we only stock quality-tested products. Our range includes both basic models and smart appliances with WiFi connectivity. We provide installation services and extended warranty options for peace of mind. Our team can help you choose the right size and capacity for your home. We also offer exchange programs for old appliances."
+  },
+  {
+    "id": 5,
+    "name": "Fashion & Clothing",
+    "insertDate": "2024-01-19T16:30:00",
+    "description": "Fashion and Clothing category showcases the latest trends in apparel for men, women, and children. We curate collections from popular designers and emerging brands to offer diverse style options. Our inventory includes casual wear, formal attire, activewear, and seasonal collections. We prioritize quality fabrics and comfortable fits in all our products. Size inclusivity is important to us, which is why we offer extended size ranges. Our fashion experts stay updated with global trends to bring you contemporary styles. We offer easy returns and exchanges to ensure customer satisfaction. Our clothing is ethically sourced from responsible manufacturers. Regular sales and promotions make fashion accessible to everyone."
+  },
+  {
+    "id": 6,
+    "name": "Footwear",
+    "insertDate": "2024-01-20T08:00:00",
+    "description": "Footwear category features an extensive collection of shoes for every occasion and activity. From athletic sneakers to formal dress shoes, we offer styles for men, women, and kids. Our selection includes running shoes with advanced cushioning technology and durable outdoor boots. We stock comfortable everyday wear and elegant heels for special events. Quality materials and craftsmanship ensure longevity and comfort in every pair. We offer size guides and fitting advice to help you find the perfect match. Our brands are known for their commitment to foot health and style. We regularly update our inventory with seasonal collections and limited editions. Expert staff can provide personalized recommendations based on your needs."
+  },
+  {
+    "id": 7,
+    "name": "Beauty & Personal Care",
+    "insertDate": "2024-01-21T13:15:00",
+    "description": "Beauty and Personal Care category offers premium products for skincare, haircare, and personal grooming needs. We feature authentic products from renowned international and local brands. Our skincare range includes cleansers, moisturizers, serums, and treatments for all skin types. Haircare products cover shampoos, conditioners, styling tools, and treatments. We also offer makeup, fragrances, and grooming essentials for men. All products are genuine and sourced from authorized distributors. Our beauty consultants can provide personalized recommendations based on your concerns. We prioritize products with quality ingredients and proven results. Regular promotions and loyalty programs offer great value for beauty enthusiasts."
+  },
+  {
+    "id": 8,
+    "name": "Health & Wellness",
+    "insertDate": "2024-01-22T10:45:00",
+    "description": "Health and Wellness category provides products and equipment for maintaining a healthy lifestyle and fitness routine. We offer fitness equipment including treadmills, weights, yoga mats, and resistance bands. Our nutrition section features supplements, vitamins, and health foods from trusted brands. We stock personal health monitoring devices like blood pressure monitors and fitness trackers. Wellness products include massage equipment, aromatherapy, and relaxation aids. All health products meet safety standards and quality certifications. Our team can guide you in selecting appropriate equipment for your fitness goals. We offer products for home gyms and professional fitness centers. Regular health tips and product guides help you make informed choices."
+  },
+  {
+    "id": 9,
+    "name": "Sports & Outdoors",
+    "insertDate": "2024-01-23T15:30:00",
+    "description": "Sports and Outdoors category caters to athletes, fitness enthusiasts, and outdoor adventurers with quality gear. We offer equipment for various sports including cricket, football, basketball, and tennis. Our outdoor section features camping gear, hiking equipment, and adventure accessories. We stock professional-grade equipment as well as beginner-friendly options. Quality and durability are our priorities for all sports products. Our brands are trusted by professional athletes and sports teams. We offer sizing guides and product comparisons for equipment selection. Seasonal collections ensure you have the right gear for any weather condition. Expert advice is available for choosing specialized sports equipment."
+  },
+  {
+    "id": 10,
+    "name": "Books & Stationery",
+    "insertDate": "2024-01-24T09:00:00",
+    "description": "Books and Stationery category offers a vast collection of reading materials and office supplies for all ages. Our book selection includes fiction, non-fiction, educational texts, and reference materials from popular publishers. We feature bestsellers, classics, and new releases across various genres. Stationery items include premium pens, notebooks, art supplies, and office essentials. We cater to students, professionals, and creative individuals with specialized products. Our educational materials support learning at all levels. We offer gift wrapping and personalization services for special occasions. Regular book events and author meetups create a community for literature lovers. Our staff can recommend books based on your interests and reading preferences."
+  },
+  {
+    "id": 11,
+    "name": "Toys & Games",
+    "insertDate": "2024-01-25T14:00:00",
+    "description": "Toys and Games category brings joy to children and adults with entertaining and educational products. We offer age-appropriate toys for infants, toddlers, and older children from trusted brands. Our educational toys promote learning through play and creative exploration. We stock board games, puzzles, and card games for family entertainment. Action figures, dolls, and collectibles cater to various interests and hobbies. All toys meet safety standards and are made from non-toxic materials. We offer gift recommendations and wrapping services for birthdays and special occasions. Our selection includes both classic toys and the latest trending items. Expert staff can suggest toys based on age and developmental stage."
+  },
+  {
+    "id": 12,
+    "name": "Baby & Kids",
+    "insertDate": "2024-01-26T11:30:00",
+    "description": "Baby and Kids category provides essential products for infants, toddlers, and young children with safety as priority. We offer baby care products including diapers, feeding bottles, and hygiene essentials from trusted brands. Our clothing range features comfortable, soft fabrics designed for delicate skin. We stock nursery furniture, strollers, car seats, and baby monitors for new parents. Safety-certified products give parents peace of mind for their little ones. Our selection grows with your child from newborn to early school years. We offer parenting guides and product recommendations from experienced staff. Regular promotions on bulk purchases help families save on essentials. Gift registries are available for baby showers and welcome celebrations."
+  },
+  {
+    "id": 13,
+    "name": "Groceries & Food",
+    "insertDate": "2024-01-27T16:45:00",
+    "description": "Groceries and Food category offers fresh, quality food items and pantry essentials for daily cooking needs. We source fresh produce, dairy products, and meats from trusted local suppliers. Our pantry section includes spices, grains, oils, and canned goods from popular brands. We offer organic and health-focused food options for conscious consumers. Specialty items cater to various dietary requirements and cultural cuisines. Our quality control ensures freshness and proper storage of all food items. We provide recipe suggestions and cooking tips with relevant ingredients. Regular deals and bundle offers make grocery shopping budget-friendly. Fast delivery ensures perishable items reach you in optimal condition."
+  },
+  {
+    "id": 14,
+    "name": "Furniture",
+    "insertDate": "2024-01-28T08:30:00",
+    "description": "Furniture category showcases stylish and functional pieces for every room in your home and office. We offer living room sets, bedroom furniture, dining tables, and storage solutions. Our office furniture range includes ergonomic chairs, desks, and filing cabinets. We feature both contemporary designs and classic styles to match your decor preferences. Quality materials and craftsmanship ensure durability and comfort in every piece. Customization options are available for select furniture items. We provide assembly services and delivery for large items. Our design consultants can help you plan room layouts and furniture placement. Regular sales events offer great savings on premium furniture collections."
+  },
+  {
+    "id": 15,
+    "name": "Home Decor",
+    "insertDate": "2024-01-29T12:00:00",
+    "description": "Home Decor category offers beautiful accessories and decorative items to personalize your living spaces. We feature wall art, photo frames, mirrors, and decorative accents for every room. Our lighting collection includes lamps, chandeliers, and ambient lighting solutions. We offer curtains, rugs, and cushions in various styles and color schemes. Seasonal decorations help you celebrate holidays and special occasions at home. Our products range from budget-friendly options to premium designer pieces. We provide styling tips and room inspiration through our lookbooks and catalogs. Gift items and home fragrances add finishing touches to any space. Regular new arrivals keep our collection fresh and on-trend."
+  },
+  {
+    "id": 16,
+    "name": "Kitchen & Dining",
+    "insertDate": "2024-01-30T15:15:00",
+    "description": "Kitchen and Dining category provides everything needed for cooking, serving, and enjoying meals at home. We offer cookware sets, utensils, and kitchen gadgets from renowned brands. Our dinnerware collections include plates, bowls, and serving pieces in various styles. We stock small appliances like blenders, coffee makers, and toasters for modern kitchens. Storage solutions help organize pantries and keep ingredients fresh. Quality materials ensure our kitchen products are durable and safe for food contact. We offer sets and individual pieces to build your perfect kitchen collection. Cooking enthusiasts can find specialized tools for various cuisines and techniques. Gift registries are available for weddings and housewarming celebrations."
+  },
+  {
+    "id": 17,
+    "name": "Pet Supplies",
+    "insertDate": "2024-01-31T09:45:00",
+    "description": "Pet Supplies category caters to the needs of your beloved pets with quality food, toys, and care products. We offer nutritious pet food for dogs, cats, birds, and small animals from trusted brands. Our accessories include leashes, collars, beds, and grooming tools for pet care. We stock toys and treats to keep your pets entertained and rewarded. Health supplements and hygiene products support your pet's wellbeing. Our team includes pet lovers who can offer advice on product selection. We offer products for various breeds and sizes to ensure proper fit and nutrition. Regular promotions on bulk purchases help you save on pet essentials. Loyalty programs reward regular customers with exclusive benefits."
+  },
+  {
+    "id": 18,
+    "name": "Automotive",
+    "insertDate": "2024-02-01T13:30:00",
+    "description": "Automotive category offers accessories, tools, and maintenance products for car owners and enthusiasts. We feature car care products including cleaners, waxes, and interior protectants. Our accessories range covers seat covers, floor mats, and organizers for vehicle interiors. We stock essential tools and emergency kits for roadside safety and repairs. Electronics include dash cams, GPS devices, and phone mounts for modern driving needs. Our products are compatible with various vehicle makes and models. We offer installation guidance and product recommendations based on your vehicle type. Quality brands ensure reliability and durability for automotive products. Regular deals help you maintain your vehicle without breaking the bank."
+  },
+  {
+    "id": 19,
+    "name": "Jewelry & Watches",
+    "insertDate": "2024-02-02T10:00:00",
+    "description": "Jewelry and Watches category features elegant accessories for personal adornment and special occasions. We offer fine jewelry including necklaces, earrings, bracelets, and rings in precious metals. Our watch collection includes both classic timepieces and smartwatches with modern features. We cater to various budgets with fashion jewelry and investment-grade pieces. All precious jewelry comes with certificates of authenticity and quality. Our designs range from traditional to contemporary styles for diverse preferences. We offer customization services for special orders and personalized gifts. Secure packaging and insurance options protect your valuable purchases. Expert staff can guide you in selecting pieces for gifts or personal collections."
+  },
+  {
+    "id": 20,
+    "name": "Gifts & Occasions",
+    "insertDate": "2024-02-03T14:45:00",
+    "description": "Gifts and Occasions category helps you find the perfect present for every celebration and special moment. We offer curated gift sets for birthdays, anniversaries, weddings, and holidays. Our selection includes personalized items, luxury hampers, and thoughtful tokens of appreciation. We cater to all budgets with both affordable and premium gift options. Our gift wrapping service adds a special touch to your presents. We provide gift cards for those who prefer to let recipients choose. Seasonal collections ensure you find relevant gifts throughout the year. Corporate gifting solutions are available for business needs. Our team can suggest gifts based on recipient interests and occasion requirements."
+  }
+]

@@ -1,0 +1,452 @@
+[
+  {
+    "id": 121,
+    "name": "La Mer Moisturizing Cream",
+    "insertDate": "2024-01-21T13:15:00",
+    "description": "Luxurious La Mer Moisturizing Cream features legendary Miracle Broth for transformative hydration and renewal. Rich, ultra-nourishing formula deeply moisturizes dry skin and restores natural radiance over time. Iconic sea kelp-based broth undergoes 3-4 month fermentation process to unlock potent nutrients. Lime tea concentrate provides antioxidant protection against environmental stressors and premature aging. Patented Moisturizing Sphere technology creates time-released hydration that lasts throughout the day. Suitable for dry to very dry skin types seeking intensive moisture and comfort. Warm cream between fingers before pressing gently into cleansed face and neck morning and evening. Visible improvement in skin texture, firmness, and luminosity with consistent daily use. Prestigious skincare investment that has achieved cult status among beauty enthusiasts worldwide. Elegant jar packaging reflects luxury positioning and makes beautiful vanity display piece.",
+    "categoryName": "Beauty & Personal Care",
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400",
+    "price": 300
+  },
+  {
+    "id": 122,
+    "name": "Dyson Supersonic Hair Dryer",
+    "insertDate": "2024-01-21T13:45:00",
+    "description": "Revolutionary Dyson Supersonic hair dryer uses intelligent heat control to prevent extreme heat damage while drying fast. Digital V9 motor is engineered for fast drying and is acoustically tuned for reduced noise. Air Multiplier technology amplifies airflow to produce controlled high-velocity jet of air for precise styling. Measures air temperature over 40 times per second to regulate heat and protect hair's natural shine. Magnetic attachments including smoothing nozzle, styling concentrator, and diffuser snap securely into place. Lightweight balanced design shifts weight to handle for comfortable holding during styling sessions. Cold shot button sets style after drying with burst of cool air for longer-lasting results. Available in multiple colors and limited edition collaborations with stylists and fashion brands. Professional-grade results at home with salon-quality finish and reduced frizz. Includes non-slip heat mat and storage hanger for convenient organization.",
+    "categoryName": "Beauty & Personal Care",
+    "image": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=400",
+    "price": 1620
+  },
+  {
+    "id": 123,
+    "name": "SK-II Facial Treatment Essence",
+    "insertDate": "2024-01-21T14:15:00",
+    "description": "Iconic SK-II Facial Treatment Essence contains over 90% Pitera for radiant crystal clear skin transformation. Pitera is naturally derived yeast ingredient rich in vitamins, amino acids, and minerals for skin renewal. Lightweight watery texture absorbs quickly and preps skin for better absorption of subsequent products. Improves skin texture, reduces appearance of dark spots, and enhances overall radiance with consistent use. Suitable for all skin types including sensitive skin when patch tested before full application. Pour 2-3 drops into palms and press gently into face and neck morning and evening after cleansing. Over 35 years of research and beloved by millions of women across Asia and worldwide. Often called miracle water for visible skin transformation and healthy glowing complexion results. Elegant bottle design reflects premium positioning and makes beautiful bathroom counter display. Investment skincare product that delivers noticeable improvements in skin clarity and texture.",
+    "categoryName": "Beauty & Personal Care",
+    "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=400",
+    "price": 2130
+  },
+  {
+    "id": 124,
+    "name": "Charlotte Tilbury Pillow Talk Lipstick",
+    "insertDate": "2024-01-21T14:45:00",
+    "description": "Universally flattering Charlotte Tilbury Pillow Talk lipstick features iconic nude-pink shade that suits all skin tones. Matte Revolution formula provides long-lasting color with cashmere-soft feel on lips. 3D glowing pigments create illusion of fuller wider lips with luminous finish. Orchid extract and papaya extract nourish and soften lips while providing beautiful color payoff. Square-angled tip mimics lip brush for precise application without additional tools needed. Pillow Talk shade works for day and night transitioning seamlessly from office to evening events. Available in original matte, intense, and diamonds finishes for different occasions and preferences. One lipstick sold every 2 minutes worldwide demonstrating universal appeal and popularity. Complimentary matching lip liner and blush available for complete monochromatic makeup look. Elegant rose gold packaging reflects luxury brand aesthetic and looks beautiful in makeup bag.",
+    "categoryName": "Beauty & Personal Care",
+    "image": "https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=400",
+    "price": 950
+  },
+  {
+    "id": 125,
+    "name": "Olaplex No. 3 Hair Perfector",
+    "insertDate": "2024-01-21T15:15:00",
+    "description": "Revolutionary Olaplex No. 3 Hair Perfector repairs and strengthens hair from within using patented bond-building technology. Bis-Aminopropyl Diglycol Dimaleate actively repairs broken disulfide bonds caused by chemical and thermal damage. At-home treatment continues strengthening process started with professional Olaplex salon services. Apply to damp hair from roots to ends and leave for minimum 10 minutes before shampooing. Suitable for all hair types including color-treated, chemically processed, and heat-damaged hair. Dramatically reduces breakage and split ends while improving hair's look, feel, and manageability. pH-balanced formula maintains hair health while delivering professional-grade repair results at home. Free of sulfates, parabens, and phthalates for clean beauty conscious consumers. Use once weekly for maintenance or 2-3 times weekly for damaged hair recovery. Salon professionals worldwide recommend as essential treatment for maintaining healthy beautiful hair.",
+    "categoryName": "Beauty & Personal Care",
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=400",
+    "price": 980
+  },
+  {
+    "id": 126,
+    "name": "Estee Lauder Double Wear Foundation",
+    "insertDate": "2024-01-21T15:45:00",
+    "description": "Long-wearing Estee Lauder Double Wear Stay-in-Place foundation provides 24-hour flawless coverage without touch-ups. Transfer-resistant formula stays fresh through heat, humidity, and non-stop activity without fading or settling. Wide shade range with 60+ options ensures perfect match for every skin tone and undertone. Medium to full buildable coverage conceals imperfections while looking natural and skin-like. Oil-free and fragrance-free formula suitable for all skin types including sensitive and acne-prone. Dermatologist and ophthalmologist tested for safety around sensitive eye area. SPF 10 provides minimal sun protection for everyday incidental exposure. Stays color-true without oxidizing or changing shade throughout the day. Pump dispenser allows controlled hygienic product application without contamination. Most awarded and best-selling foundation in America for long-wear performance category.",
+    "categoryName": "Beauty & Personal Care",
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400",
+    "price": 1120
+  },
+  {
+    "id": 127,
+    "name": "Glossier Boy Brow",
+    "insertDate": "2024-01-21T16:15:00",
+    "description": "Cult-favorite Glossier Boy Brow grooms, thickens, and shapes eyebrows for effortless polished look. Creamy wax formula fluffs and holds brows in place without stiffness or crunchiness. Tiny tapered brush deposits just right amount of product for precise application. Available in clear and tinted shades blonde, brown, and black for different hair colors. Builds natural-looking fullness by adhering to brow hairs and skin for defined shape. Water-resistant formula stays put through workouts and humid weather conditions. Vegan and cruelty-free formula aligns with conscious beauty consumer values. Apply in short upward strokes following natural brow growth direction for best results. Washes off easily with regular cleanser at end of day without harsh rubbing. Affordable prestige product that delivers professional-looking brows at accessible price point.",
+    "categoryName": "Beauty & Personal Care",
+    "image": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=400",
+    "price": 1930
+  },
+  {
+    "id": 128,
+    "name": "The Ordinary Niacinamide Serum",
+    "insertDate": "2024-01-21T16:45:00",
+    "description": "Affordable The Ordinary Niacinamide 10% + Zinc 1% serum targets blemishes and congestion for clearer skin. High-strength vitamin B3 reduces appearance of blemishes and balances visible sebum activity. Zinc PCA supports formula in regulating sebum production and minimizing pore appearance. Water-based serum texture absorbs quickly without residue before moisturizer application. Suitable for oily and acne-prone skin types seeking affordable effective treatment. Apply few drops to entire face morning and evening before heavier creams. Free of alcohol, oil, silicone, and gluten for clean ingredient-conscious formulation. pH balanced between 5.5-6.5 for optimal skin compatibility and effectiveness. Transparent pricing reflects brand commitment to accessible clinical skincare formulations. One of brand's best-selling products with thousands of positive reviews worldwide.",
+    "categoryName": "Beauty & Personal Care",
+    "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=400",
+    "price": 2840
+  },
+  {
+    "id": 129,
+    "name": "NARS Radiant Creamy Concealer",
+    "insertDate": "2024-01-21T17:15:00",
+    "description": "Multi-purpose NARS Radiant Creamy Concealer provides buildable coverage with light-diffusing technology for natural finish. Award-winning formula conceals dark circles, blemishes, and imperfections without creasing or caking. Botanical blend hydrates and firms skin while providing beautiful coverage that lasts all day. Light-diffusing mineral powder optically blurs imperfections for soft-focus effect under eyes and on face. Doe-foot applicator allows precise application directly to areas needing coverage. 30 shades available with range of undertones for perfect match across all skin tones. Can be used for highlighting and contouring when selecting shades 1-2 tones lighter or deeper. Crease-proof formula stays put without settling into fine lines throughout wear time. Multi-purpose product reduces need for multiple concealers in makeup routine. Professional makeup artist favorite for red carpet and editorial makeup applications.",
+    "categoryName": "Beauty & Personal Care",
+    "image": "https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=400",
+    "price": 2190
+  },
+  {
+    "id": 130,
+    "name": "CeraVe Moisturizing Cream",
+    "insertDate": "2024-01-21T17:45:00",
+    "description": "Dermatologist-developed CeraVe Moisturizing Cream provides 24-hour hydration with essential ceramides and hyaluronic acid. Three essential ceramides restore and maintain skin's natural protective barrier function. MVE Technology delivers controlled release of ingredients for hydration that lasts throughout day and night. Hyaluronic acid attracts moisture to skin's surface for immediate and long-lasting hydration. Non-greasy formula suitable for face and body on dry to very dry skin types. Fragrance-free and non-comedogenic formula won't clog pores or irritate sensitive skin. Accepted by National Eczema Association for safe use on eczema-prone skin. Developed with dermatologists and recommended by skincare professionals worldwide. Large family size provides excellent value for daily moisturizing needs. Pump dispenser available for convenient hygienic application without contamination.",
+    "categoryName": "Beauty & Personal Care",
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=400",
+    "price": 2110
+  },
+  {
+    "id": 131,
+    "name": "Peloton Bike Plus",
+    "insertDate": "2024-01-22T10:45:00",
+    "description": "Premium Peloton Bike Plus delivers immersive cardio experience with 24-inch HD rotating touchscreen display. Auto-follow digital resistance system automatically adjusts based on instructor guidance for hands-free workout. Apple GymKit integration allows one-tap pairing with Apple Watch for accurate heart rate monitoring. Four-speaker sound system with 2.2 channel audio creates immersive studio experience at home. Compact 4x2 footprint fits easily in apartments and homes without dedicated gym space. Access to thousands of live and on-demand classes beyond cycling including strength, yoga, and meditation. World-class instructors motivate and guide through challenging effective workouts for all fitness levels. Leaderboard feature allows competing with friends and community members for added motivation. Monthly membership provides unlimited access to entire content library for whole household. Delivery and professional installation included with purchase for hassle-free setup experience.",
+    "categoryName": "Health & Wellness",
+    "image": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400",
+    "price": 4740
+  },
+  {
+    "id": 132,
+    "name": "Theragun Elite Massage Gun",
+    "insertDate": "2024-01-22T11:15:00",
+    "description": "Professional-grade Theragun Elite percussive therapy device accelerates recovery and relieves muscle tension effectively. QX65 motor with QuietForce Technology delivers powerful treatment without loud noise disruption. OLED screen displays current speed and force meter for guided treatment feedback. Five built-in speeds from 1750 to 2400 percussions per minute for customized intensity. Ergonomic multi-grip design allows comfortable holding and reaching 90% of body independently. Five attachments target different muscle groups and treatment needs from large muscles to sensitive areas. 120-minute battery life provides multiple sessions between charges for consistent recovery routine. Bluetooth connectivity to Therabody app provides personalized wellness routines and guidance. Scientifically calibrated to reach 60% deeper into muscle than average massagers for effective treatment. Trusted by professional athletes, trainers, and physical therapists for muscle recovery and pain relief.",
+    "categoryName": "Health & Wellness",
+    "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400",
+    "price": 8020
+  },
+  {
+    "id": 133,
+    "name": "Fitbit Charge 5",
+    "insertDate": "2024-01-22T11:45:00",
+    "description": "Advanced Fitbit Charge 5 fitness tracker features built-in GPS and stress management tools for holistic health monitoring. Daily Readiness Score reveals if body is ready to exercise or needs recovery based on metrics. EDA Scan app detects electrodermal activity for body response to stress management. ECG app checks for atrial fibrillation right from wrist for heart health awareness. Built-in GPS maps outdoor runs, hikes, and rides without needing to carry phone. 24/7 heart rate tracking provides insights into resting heart rate and cardio fitness level. Sleep Score and sleep stages breakdown help understand and improve sleep quality over time. 7-day battery life ensures continuous tracking without frequent charging interruptions. Water-resistant to 50 meters for tracking swims and wearing in shower. 6-month Premium membership included for deeper insights and guided programs.",
+    "categoryName": "Health & Wellness",
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400",
+    "price": 1960
+  },
+  {
+    "id": 134,
+    "name": "Lululemon Yoga Mat",
+    "insertDate": "2024-01-22T12:15:00",
+    "description": "Premium Lululemon The Reversible yoga mat provides excellent grip and cushioning for yoga practice. Natural rubber base offers cushioning and stability for joints during floor poses and transitions. Polyurethane top layer absorbs moisture to prevent slipping during hot yoga and sweaty sessions. 5mm thickness provides joint cushioning while maintaining stability for balance poses. Antimicrobial additive prevents mold and mildew buildup for hygienic practice surface. Reversible design allows choosing between smooth or textured surface based on preference. 71-inch length accommodates taller practitioners comfortably in savasana and stretching poses. Use yoga mat cleaner or wipe with damp cloth for easy maintenance after practice. Available in various colors to match personal style and studio aesthetic. Investment mat that improves with use and proper care over many years of practice.",
+    "categoryName": "Health & Wellness",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400",
+    "price": 3620
+  },
+  {
+    "id": 135,
+    "name": "NordicTrack Treadmill",
+    "insertDate": "2024-01-22T12:45:00",
+    "description": "Commercial-grade NordicTrack treadmill features immersive 22-inch HD touchscreen for interactive training experiences. iFit membership provides access to thousands of live and on-demand workouts with world-class trainers. AutoAdjust technology allows trainers to remotely control incline and speed for hands-free workouts. -3% to 15% incline range and 0-12 MPH speed accommodate walking to sprint training. FlexSelect cushioning allows choosing between cushioned deck or firm road-like surface. SpaceSaver design with EasyLift Assist folds deck vertically for compact storage when not in use. Dual 3-inch digitally amplified speakers provide immersive audio for workouts and entertainment. Integrated fan keeps you cool during intense training sessions with multiple speed settings. 300-pound weight capacity accommodates users of various sizes safely. 10-year frame warranty demonstrates commitment to quality and durability.",
+    "categoryName": "Health & Wellness",
+    "image": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400",
+    "price": 9620
+  },
+  {
+    "id": 136,
+    "name": "Apple Watch Series 9",
+    "insertDate": "2024-01-22T13:15:00",
+    "description": "Advanced Apple Watch Series 9 features S9 SiP for faster performance and brighter always-on display. Double tap gesture allows controlling watch with one hand without touching the screen. Advanced health sensors track blood oxygen, take ECG, and monitor temperature for health insights. Crash Detection and Fall Detection provide emergency assistance when serious accidents detected. Workout app tracks wide range of activities with advanced metrics for running, cycling, and swimming. Sleep stages tracking provides insights into REM, core, and deep sleep for better rest. Cellular connectivity allows calls, texts, and streaming without iPhone nearby for freedom. Precision Finding helps locate iPhone with distance and direction guidance on watch display. Carbon neutral case and band combinations available for environmentally conscious consumers. Seamlessly integrates with Apple Fitness+ for guided workouts and activity tracking.",
+    "categoryName": "Health & Wellness",
+    "image": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400",
+    "price": 2400
+  },
+  {
+    "id": 137,
+    "name": "Bowflex SelectTech Dumbbells",
+    "insertDate": "2024-01-22T13:45:00",
+    "description": "Space-saving Bowflex SelectTech 552 dumbbells replace 15 sets of weights with adjustable dial system. Adjust from 5 to 52.5 pounds in 2.5-pound increments up to first 25 pounds. Dial adjustment system changes weight quickly between exercises for efficient strength training. Durable molding around metal plates provides smooth lift-off and quieter workouts. Compact design requires minimal storage space compared to traditional dumbbell sets. Includes 2-month JRNY membership for personalized workouts and adaptive training guidance. Compatible with Bowflex SelectTech app for tracking reps, sets, and workout history. Ergonomic handles provide comfortable secure grip during various exercises and movements. Perfect for home gyms, apartments, and anyone seeking versatile strength training equipment. Two-year warranty covers parts and weight plates for peace of mind.",
+    "categoryName": "Health & Wellness",
+    "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400",
+    "price": 7050
+  },
+  {
+    "id": 138,
+    "name": "Manduka PRO Yoga Mat",
+    "insertDate": "2024-01-22T14:15:00",
+    "description": "Professional Manduka PRO yoga mat is the industry standard for yoga teachers and serious practitioners. Dense cushioned surface provides unmatched support and joint protection during practice. Closed-cell surface prevents sweat and moisture from seeping into mat for hygienic use. Proprietary dot pattern bottom prevents mat from sliding on floor during dynamic movements. 6mm thickness offers superior cushioning while maintaining stability for standing poses. Lifetime guarantee demonstrates confidence in durability and quality construction. Break-in period required as mat improves grip with use and salt treatment over time. 71-inch and 79-inch lengths available for different height practitioners. OEKO-TEX certified free of harmful substances for safe practice surface. Investment mat that lasts lifetime of practice with proper care and maintenance.",
+    "categoryName": "Health & Wellness",
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400",
+    "price": 560
+  },
+  {
+    "id": 139,
+    "name": "Concept2 Rowing Machine",
+    "insertDate": "2024-01-22T14:45:00",
+    "description": "Commercial-grade Concept2 Model D rowing machine provides full-body low-impact workout for all fitness levels. Air resistance flywheel responds to every stroke for smooth natural rowing feel. PM5 performance monitor tracks distance, speed, pace, calories, and watts with accurate comparable data. Bluetooth and ANT+ wireless connectivity allows heart rate monitoring and app integration. Adjustable monitor arm positions screen for optimal viewing angle during workouts. Quick-release frame lock mechanism separates into two pieces for compact storage. 14-inch seat height provides easy on and off for users of all mobility levels. Nickel-plated chain requires minimal maintenance and provides durable long-lasting performance. 500-pound weight capacity accommodates users of various sizes safely. Used by Olympic athletes and fitness enthusiasts worldwide for effective cardio training.",
+    "categoryName": "Health & Wellness",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400",
+    "price": 9240
+  },
+  {
+    "id": 140,
+    "name": "Whoop Strap 4.0",
+    "insertDate": "2024-01-22T15:15:00",
+    "description": "Advanced Whoop Strap 4.0 fitness tracker provides 24/7 personalized fitness, sleep, and recovery coaching. Continuous monitoring tracks heart rate, HRV, skin temperature, and blood oxygen for comprehensive insights. Strain Coach quantifies cardiovascular load and recommends optimal training intensity daily. Sleep Coach provides personalized sleep recommendations based on performance goals and schedule. Recovery score indicates body's readiness to perform based on physiological metrics. Waterproof design allows continuous wear including swimming and showering without removal. 5-day battery life with on-wrist battery pack charging for uninterrupted tracking. Whoop membership includes hardware and access to analytics platform and community. Used by professional athletes, military personnel, and high performers for optimization. Minimalist design without screen focuses purely on data collection and insights.",
+    "categoryName": "Health & Wellness",
+    "image": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400",
+    "price": 7340
+  },
+  {
+    "id": 141,
+    "name": "Wilson Tennis Racket Pro",
+    "insertDate": "2024-01-23T15:30:00",
+    "description": "Professional Wilson Pro Staff tennis racket delivers precision and control for competitive players. Braided graphite and kevlar construction provides classic solid feel and exceptional control. 97 square inch head size offers ideal balance of control and forgiveness for advanced players. 12.6 ounce strung weight provides stability against heavy hitters and on volleys. 16x19 string pattern generates optimal spin potential for modern aggressive baseline game. Parallel Drilling expands sweet spot for more consistent response on off-center hits. Used by professional players on ATP and WTA tours for Grand Slam competition. Leather grip provides premium feel and moisture absorption during intense matches. String vibration dampening reduces arm fatigue during long practice sessions and matches. Classic black and white cosmetic with red accents represents professional heritage and tradition.",
+    "categoryName": "Sports & Outdoors",
+    "image": "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=400",
+    "price": 9830
+  },
+  {
+    "id": 142,
+    "name": "Yeti Cooler Tundra",
+    "insertDate": "2024-01-23T16:00:00",
+    "description": "Rugged Yeti Tundra cooler provides unmatched ice retention for camping, fishing, and outdoor adventures. Rotomolded construction makes cooler virtually indestructible for extreme outdoor conditions. Permafrost insulation pressure-injected commercial-grade polyurethane foam for maximum ice retention. Fatwall design extra-thick walls hold up to two inches of insulation for unmatched ice retention. Coldlock gasket freezer-quality gasket circles length of lid to block out heat and seal in cold. Neverfail hinge system two hinge pins and interlocking design prevent hinge breakage. T-rex lid latches heavy-duty rubber latches are patented and made to never bust. Anchorpoint tie-down slots molded for solid mounting in boat or truck bed. Vortex drain system leakproof and rugged drain plug for easy draining and cleaning. Bearfoot non-slip feet prevent sliding on boat deck or truck bed during transport.",
+    "categoryName": "Sports & Outdoors",
+    "image": "https://images.unsplash.com/photo-1461896836934- voices-6e9f5e2e7e1f?w=400",
+    "price": 8550
+  },
+  {
+    "id": 143,
+    "name": "Garmin GPS Watch",
+    "insertDate": "2024-01-23T16:30:00",
+    "description": "Advanced Garmin Fenix GPS multisport watch tracks performance for running, cycling, swimming, and outdoor adventures. Solar charging extends battery life up to 24 days in smartwatch mode with sufficient sunlight. Topo and ski maps provide navigation for off-trail adventures and ski resort navigation. PacePro feature helps grade-adjusted pace guidance for running courses and races. ClimbPro ascent planner shows real-time information on current and upcoming climbs. Body Battery energy monitoring tracks energy levels to plan activities and rest accordingly. Pulse Ox sensor monitors blood oxygen saturation for altitude acclimation and sleep monitoring. Incident detection sends automatic message with location to emergency contacts if incident detected. Garmin Pay contactless payment solution allows paying from wrist without wallet or phone. DLC coated bezel and titanium construction provide durability for extreme conditions.",
+    "categoryName": "Sports & Outdoors",
+    "image": "https://images.unsplash.com/photo-1530549387789-4c1017266635?w=400",
+    "price": 2280
+  },
+  {
+    "id": 144,
+    "name": "Spalding Basketball Official",
+    "insertDate": "2024-01-23T17:00:00",
+    "description": "Official Spalding NBA game ball features full-grain leather cover for professional feel and durability. Horween leather manufacturer provides same leather used in NBA games since 1983. Indoor use only as leather requires breaking in and not suitable for outdoor courts. Official size 7 29.5 inches for men and professional competition play. Deep channel design improves ball grip and control for dribbling and shooting accuracy. Inflation retention lining creates longer lasting air retention for consistent bounce. NBA logo stamped on ball represents official status and professional quality standards. Break-in period required as leather softens and develops better grip over time. Pump not included so separate inflation device needed for initial setup. Collectible item for basketball fans and serious players seeking authentic game experience.",
+    "categoryName": "Sports & Outdoors",
+    "image": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=400",
+    "price": 7540
+  },
+  {
+    "id": 145,
+    "name": "North Face Tent 2-Person",
+    "insertDate": "2024-01-23T17:30:00",
+    "description": "Lightweight North Face two-person backpacking tent provides reliable shelter for backcountry camping adventures. Dome design offers excellent space-to-weight ratio with easy setup in minutes. Drywall bathtub floor wraps up sides to prevent ground water from entering tent. High-low ventilation system allows airflow while keeping rain out during storms. DAC Featherlite aluminum poles provide strength and durability with minimal weight penalty. Two doors and vestibules provide convenient entry and gear storage for two campers. Color-coded poles and clips make setup intuitive even in low-light conditions. Factory-taped seams and polyurethane coating provide waterproof protection in rainy weather. Mesh canopy panels provide stargazing opportunities and ventilation on clear nights. Compression stuff sack packs tent small for fitting in backpack without taking excessive space.",
+    "categoryName": "Sports & Outdoors",
+    "image": "https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?w=400",
+    "price": 10500
+  },
+  {
+    "id": 146,
+    "name": "Callaway Golf Driver",
+    "insertDate": "2024-01-23T18:00:00",
+    "description": "Advanced Callaway Paradym driver features industry-first 360-degree carbon chassis for exceptional distance and forgiveness. Jailbreak A.I. technology enhances stability in horizontal and vertical directions for faster ball speeds. A.I.-designed face optimizes speed, launch, and spin across entire face for forgiveness. Triaxial carbon crown and sole save weight redistributed for high MOI and optimal launch. Adjustable hosel allows loft and lie adjustments for personalized trajectory and shot shape. Project X Hzrdus shaft provides stability and low spin for maximum distance off tee. Premium headcover included protects club during transport and storage between rounds. Used by professional golfers on PGA Tour for tournament competition. Available in standard, draw, and triple diamond models for different player needs. Significant distance gains compared to previous generation drivers through advanced technology.",
+    "categoryName": "Sports & Outdoors",
+    "image": "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=400",
+    "price": 6390
+  },
+  {
+    "id": 147,
+    "name": "Osprey Backpack 65L",
+    "insertDate": "2024-01-23T18:30:00",
+    "description": "Versatile Osprey Atmos AG 65 backpack features Anti-Gravity suspension for exceptional comfort on long backpacking trips. Adjustable harness and hipbelt provide customized fit for various torso lengths and body types. Ventilated backpanel keeps back cool through suspended mesh design allowing airflow. Integrated raincover stores in bottom pocket for quick deployment during unexpected storms. Stow-on-the-go trekking pole attachment allows securing poles without removing pack. Dual zippered front panel pockets provide easy access to frequently needed items on trail. Sleeping bag compartment with removable divider accommodates various bag sizes and shapes. Dual upper and lower side compression straps stabilize load and compress pack when not full. Hydration sleeve with hose port in harness allows drinking on the go without stopping. Lifetime warranty covers any damage or defect regardless of cause for complete confidence.",
+    "categoryName": "Sports & Outdoors",
+    "image": "https://images.unsplash.com/photo-1461896836934- voices-6e9f5e2e7e1f?w=400",
+    "price": 4610
+  },
+  {
+    "id": 148,
+    "name": "Babolat Tennis String",
+    "insertDate": "2024-01-23T19:00:00",
+    "description": "Professional Babolat RPM Blast tennis string provides maximum spin and control for aggressive players. Octagonal cross-section grips ball for exceptional spin generation on groundstrokes and serves. Co-polyester construction provides durability for heavy hitters who break strings frequently. High-density co-polyester monofilament offers excellent control for precise shot placement. Used by professional players including Rafael Nadal for tour-level performance. Black color provides sleek aesthetic that complements any racket cosmetic. 17 gauge offers better feel and spin while 16 gauge provides more durability. Ideal string for intermediate to advanced players seeking spin and control over power. String tension maintenance holds tension well compared to other polyester strings. Recommended for full bed or hybrid setup with multifilament or natural gut.",
+    "categoryName": "Sports & Outdoors",
+    "image": "https://images.unsplash.com/photo-1530549387789-4c1017266635?w=400",
+    "price": 14270
+  },
+  {
+    "id": 149,
+    "name": "Patagonia Fleece Jacket",
+    "insertDate": "2024-01-23T19:30:00",
+    "description": "Classic Patagonia Better Sweater fleece jacket provides warmth and style for outdoor activities and casual wear. Fair Trade Certified sewn ensures factory workers paid premium for labor. Recycled polyester fleece reduces environmental impact compared to virgin polyester production. Quarter-zip design allows easy temperature regulation during varying activity levels. Zip-through stand-up collar protects neck from wind and cold temperatures. Raglan sleeves provide full range of motion for climbing, hiking, and everyday activities. Zippered left-chest pocket secures small valuables like keys and cards safely. Elasticized cuffs and hem seal in warmth and prevent cold air entry. Available in various colors for men and women in regular and tall sizes. Lifetime Ironclad Guarantee ensures repair or replacement if product fails.",
+    "categoryName": "Sports & Outdoors",
+    "image": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=400",
+    "price": 3290
+  },
+  {
+    "id": 150,
+    "name": "Under Armour Compression Shirt",
+    "insertDate": "2024-01-23T20:00:00",
+    "description": "High-performance Under Armour HeatGear compression shirt provides support and moisture management for training. Compression fit improves muscle support and circulation during intense workouts and competition. UA HeatGear fabric wicks sweat away from body to keep cool and dry during exertion. Anti-odor technology prevents growth of odor-causing microbes for fresh feeling longer. 4-way stretch construction moves better in every direction for unrestricted movement. Mesh underarm panels provide strategic ventilation where needed most during exercise. UPF 30+ protects skin from harmful sun rays during outdoor training sessions. Ergonomic flatlock seams prevent chafing and irritation during repetitive movements. Drop-tail hem provides extra coverage that stays put during bending and stretching. Available in short sleeve, long sleeve, and sleeveless versions for different preferences.",
+    "categoryName": "Sports & Outdoors",
+    "image": "https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?w=400",
+    "price": 13140
+  },
+  {
+    "id": 151,
+    "name": "Harry Potter Complete Collection",
+    "insertDate": "2024-01-24T09:00:00",
+    "description": "Magical Harry Potter complete book set contains all seven novels in the beloved fantasy series by J.K. Rowling. Follow Harry Potter's journey from discovering he's wizard to epic battle against dark lord Voldemort. Beautifully designed box set makes perfect gift for new readers and collectors alike. Includes Philosopher's Stone, Chamber of Secrets, Prisoner of Azkaban, Goblet of Fire, Order of Phoenix, Half-Blood Prince, and Deathly Hallows. Over 4000 pages of magical storytelling that captivated generation of readers worldwide. Suitable for ages 8 and up though beloved by adults for complex themes and character development. Sparked global phenomenon including movies, theme parks, merchandise, and dedicated fan community. Themes of friendship, courage, and standing up for what's right resonate across age groups. Multiple cover designs available from original Mary GrandPre illustrations to adult minimalist versions. Literary phenomenon that defined childhood for millions and continues enchanting new readers.",
+    "categoryName": "Books & Stationery",
+    "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400",
+    "price": 330
+  },
+  {
+    "id": 152,
+    "name": "Moleskine Classic Notebook",
+    "insertDate": "2024-01-24T09:30:00",
+    "description": "Iconic Moleskine Classic hardcover notebook features legendary design used by artists and thinkers for centuries. Durable hard cover protects pages during travel and daily commuting in bags and pockets. Expandable inner pocket stores loose notes, cards, and small papers securely. Elastic closure band keeps notebook closed when not in use for protection. Ribbon bookmark marks important pages for quick reference and organization. Ivory-colored acid-free paper provides smooth writing surface for pen and pencil. Available in ruled, plain, squared, and dotted page formats for different uses. Multiple sizes from pocket to extra-large accommodate various writing needs and preferences. Legendary tool used by Hemingway, Picasso, and Chatwin for creative work and journaling. Attached history leaflet tells story of Moleskine's heritage and famous users.",
+    "categoryName": "Books & Stationery",
+    "image": "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=400",
+    "price": 910
+  },
+  {
+    "id": 153,
+    "name": "Atomic Habits Book",
+    "insertDate": "2024-01-24T10:00:00",
+    "description": "Transformative Atomic Habits by James Clear provides practical framework for building good habits and breaking bad ones. Over 5 million copies sold worldwide making it one of best-selling self-help books of decade. Clear explains how tiny changes can lead to remarkable results through compound growth over time. Four-step model cue, craving, response, reward provides actionable framework for habit formation. Real-world examples from Olympic athletes, business leaders, and scientists illustrate principles effectively. Practical strategies include habit stacking, environment design, and implementation intentions for success. Suitable for anyone seeking personal improvement in health, productivity, relationships, or career. Written in accessible engaging style without academic jargon or pseudoscience claims. Backed by scientific research from psychology, neuroscience, and behavioral economics fields. Over 15,000 five-star reviews on Amazon demonstrate widespread positive impact on readers.",
+    "categoryName": "Books & Stationery",
+    "image": "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=400",
+    "price": 1450
+  },
+  {
+    "id": 154,
+    "name": "Pilot G2 Gel Pens",
+    "insertDate": "2024-01-24T10:30:00",
+    "description": "America's number one selling gel ink pen Pilot G2 delivers smooth writing experience with vibrant ink. Retractable design protects pocket and bags from unwanted ink marks when not writing. Comfortable rubber grip provides fatigue-free writing during long note-taking sessions and exams. G2 ink dries quickly preventing smears and smudges for left-handed writers. Refillable design reduces waste and saves money compared to disposable pens. Available in point sizes ultra fine 0.38mm, extra fine 0.5mm, fine 0.7mm, and bold 1.0mm. Wide color selection includes black, blue, red, green, purple, and assorted fashion colors. Archival-safe acid-free ink ensures writing lasts without fading over decades. Smooth gel ink flows consistently without skipping or blobbing during writing. Dozen packs provide excellent value for students, professionals, and office supply needs.",
+    "categoryName": "Books & Stationery",
+    "image": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=400",
+    "price": 730
+  },
+  {
+    "id": 155,
+    "name": "Sapiens History Book",
+    "insertDate": "2024-01-24T11:00:00",
+    "description": "Thought-provoking Sapiens by Yuval Noah Harari explores history of humankind from Stone Age to modern era. Over 12 million copies sold worldwide translated into 45 languages demonstrating global impact. Harari examines how biology and history have defined us and enhanced our understanding of what it means to be human. Explores cognitive revolution, agricultural revolution, and scientific revolution shaping human societies. Challenges conventional wisdom about money, religion, empires, and human rights as shared fictions. Written in accessible engaging style making complex historical concepts understandable for general readers. Suitable for anyone interested in history, anthropology, philosophy, or understanding human nature. Sparked global conversations and debates about future of humanity and technological advancement. Recommended by Barack Obama, Bill Gates, and Mark Zuckerberg among other influential figures. Companion volume Homo Deus explores future of humanity after Sapiens historical survey.",
+    "categoryName": "Books & Stationery",
+    "image": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400",
+    "price": 800
+  },
+  {
+    "id": 156,
+    "name": "Leuchtturm1917 Bullet Journal",
+    "insertDate": "2024-01-24T11:30:00",
+    "description": "Official Leuchtturm1917 Bullet Journal notebook designed with Ryder Carroll for organized productivity system. Numbered pages and blank table of contents allow creating personalized index and organization system. Two ribbon bookmarks mark current and reference pages for quick navigation. 120g paper provides substantial surface that prevents bleed-through from fountain pens and markers. Dot grid pattern provides subtle guide for writing, drawing, and creating layouts. Stickers for labeling and archiving help organize completed journals in collection. Thread-bound pages lay flat for comfortable writing across entire spread. Expandable pocket stores loose papers, receipts, and notes securely. Available in various colors with embossed Bullet Journal logo on cover. Official notebook for Bullet Journal method used by millions for productivity and mindfulness.",
+    "categoryName": "Books & Stationery",
+    "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400",
+    "price": 1500
+  },
+  {
+    "id": 157,
+    "name": "Prismacolor Colored Pencils",
+    "insertDate": "2024-01-24T12:00:00",
+    "description": "Professional Prismacolor Premier colored pencils feature soft thick cores perfect for blending and shading. Wax-based formula creates smooth color laydown and rich saturation on paper. 150 colors available in complete set providing extensive palette for detailed artwork. Lightfast pigments resist fading ensuring artwork remains vibrant over time. Thick robust leads resist cracking and chipping during sharpening and use. Soft cores blend seamlessly together creating smooth gradients and transitions. Ideal for adult coloring books, fine art, illustration, and mixed media projects. Tin case provides organized storage and protection for valuable pencil collection. Professional artists, students, and hobbyists worldwide trust Prismacolor for quality results. Colorless blender pencil included for creating additional blending effects and techniques.",
+    "categoryName": "Books & Stationery",
+    "image": "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=400",
+    "price": 310
+  },
+  {
+    "id": 158,
+    "name": "The Alchemist Novel",
+    "insertDate": "2024-01-24T12:30:00",
+    "description": "Inspirational The Alchemist by Paulo Coelho follows Santiago's journey to discover his personal legend and destiny. Over 65 million copies sold worldwide making it one of best-selling books in history. Translated into 80 languages demonstrating universal appeal across cultures and countries. Simple yet profound storytelling conveys spiritual wisdom about following dreams and listening to heart. Allegorical tale resonates with readers seeking purpose, meaning, and courage to pursue passions. Suitable for young adults and adults alike with timeless message about self-discovery. Sparked global following with devoted readers returning to book multiple times throughout life. Short length makes it accessible introduction to literary fiction for reluctant readers. Themes of omens, universal language, and soul of world connect with spiritual seekers. Modern classic that continues inspiring new generation of dreamers and adventurers.",
+    "categoryName": "Books & Stationery",
+    "image": "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=400",
+    "price": 630
+  },
+  {
+    "id": 159,
+    "name": "Sharpie Permanent Markers",
+    "insertDate": "2024-01-24T13:00:00",
+    "description": "Bold Sharpie permanent markers deliver vivid permanent marks on almost any surface imaginable. Quick-drying ink is both fade-resistant and water-resistant for lasting durable marks. Fine, ultra-fine, chisel, and twin tip options available for various marking needs. AP certified non-toxic formula safe for use in homes, schools, and offices. Permanent on paper, plastic, metal, glass, wood, and fabric for versatile marking applications. Available in black and wide range of colors including limited edition collections. Industrial markers feature stronger tips for rough surfaces and demanding environments. King Size markers provide bold thick lines visible from distance for industrial use. Twin tip markers offer fine point and chisel tip in one convenient marker. Dozen packs provide excellent value for schools, offices, and industrial applications.",
+    "categoryName": "Books & Stationery",
+    "image": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=400",
+    "price": 1480
+  },
+  {
+    "id": 160,
+    "name": "Faber-Castell Fountain Pen",
+    "insertDate": "2024-01-24T13:30:00",
+    "description": "Elegant Faber-Castell Ambition fountain pen combines modern design with German engineering excellence. Resin barrel with distinctive wood grain texture provides comfortable lightweight writing experience. Chrome-plated metal grip section adds weight balance for comfortable extended writing sessions. Stainless steel nib available in extra fine, fine, medium, and broad sizes for preferences. Cartridge-converter system accepts standard international cartridges or bottled ink with converter. Spring-loaded clip secures pen securely in pockets and notebook covers without damage. Made in Germany representing centuries of craftsmanship and writing instrument expertise. Available in various colors including black, pearwood, coconut, and op-art white. Suitable for everyday writing, journaling, and special correspondence with elegant presentation. Gift packaging makes beautiful present for graduates, professionals, and pen enthusiasts.",
+    "categoryName": "Books & Stationery",
+    "image": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400",
+    "price": 920
+  },
+  {
+    "id": 161,
+    "name": "LEGO Star Wars Millennium Falcon",
+    "insertDate": "2024-01-25T14:00:00",
+    "description": "Ultimate Collector Series LEGO Millennium Falcon is largest and most detailed LEGO Star Wars model ever created. 7541 pieces assemble into stunning 33-inch long replica of iconic Corellian freighter. Includes crew minifigures from original trilogy and sequel trilogy for display versatility. Detailed interior includes main hold, rear compartment, and gunnery station accessible by removing hull plates. Exterior features intricate detailing including sensor dish, landing ramps, and quad laser cannons. Display stand with informational plaque included for museum-quality presentation. Retractable landing gear and rotating gun turrets add play functionality to display piece. Recommended for ages 16 and up due to complexity and advanced building techniques. Ultimate centerpiece for LEGO and Star Wars collectors seeking definitive Millennium Falcon model. Previous versions have appreciated significantly in value making it potential investment piece.",
+    "categoryName": "Toys & Games",
+    "image": "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=400",
+    "price": 1300
+  },
+  {
+    "id": 162,
+    "name": "Monopoly Board Game Classic",
+    "insertDate": "2024-01-25T14:30:00",
+    "description": "Classic Monopoly board game brings families together for competitive real estate trading fun. Buy, sell, and trade properties to build houses and hotels and bankrupt opponents. Iconic tokens including race car, top hat, and dog move around familiar board spaces. Chance and Community Chest cards add unexpected twists and fortune changes during gameplay. Banker manages money, properties, and auctions for smooth game flow and rule enforcement. Houses and hotels in classic green and red colors build property values and rent costs. Jail, Free Parking, and Go to Jail spaces create strategic decisions and memorable moments. Game continues until one player owns everything or time limit reached with richest player winning. Suitable for ages 8 and up with 2-8 players for family game nights. Countless themed editions available from cities to movies to customize experience.",
+    "categoryName": "Toys & Games",
+    "image": "https://images.unsplash.com/photo-1558060370-d644479cb6f7?w=400",
+    "price": 4060
+  },
+  {
+    "id": 163,
+    "name": "Barbie Dreamhouse Dollhouse",
+    "insertDate": "2024-01-25T15:00:00",
+    "description": "Magical Barbie Dreamhouse stands over 3 feet tall with 3 stories and 8 rooms of play possibilities. Working elevator fits 4 dolls or Barbie doll riding her bicycle for realistic storytelling. Pool with slide creates splash as dolls slide down into water for summer fun scenarios. Lights and sounds throughout house including fireplace crackling and oven timer for immersive play. 70+ accessories including furniture, household items, and pet accessories for complete storytelling. Working garage door opens and closes for Barbie car parking and storage. Smart home features like transforming furniture and working shower add modern touches. Three-story spiral staircase connects all levels for dolls to move between rooms. Suitable for ages 3 and up with adult assembly required for initial setup. Dreamhouse has evolved over decades representing latest trends and play patterns for children.",
+    "categoryName": "Toys & Games",
+    "image": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=400",
+    "price": 3500
+  },
+  {
+    "id": 164,
+    "name": "Nintendo Switch Console",
+    "insertDate": "2024-01-25T15:30:00",
+    "description": "Versatile Nintendo Switch gaming system transforms from home console to portable handheld instantly. Play on TV by docking console or undock to play anywhere with built-in screen. Joy-Con controllers attach to sides for handheld mode or detach for multiplayer gaming anywhere. HD Rumble provides advanced vibration feedback for immersive gaming experiences. IR Motion Camera in right Joy-Con detects shapes and movements for unique gameplay. Local multiplayer supports up to 8 systems playing together for party gaming fun. Online service provides access to classic NES and SNES games with subscription. Exclusive games include Mario, Zelda, Pokemon, and Animal Crossing franchises beloved worldwide. Three models available standard, Lite handheld-only, and OLED with enhanced screen. Family-friendly gaming library suitable for all ages from children to adults.",
+    "categoryName": "Toys & Games",
+    "image": "https://images.unsplash.com/photo-1560859251-d563a49c5e4a?w=400",
+    "price": 1720
+  },
+  {
+    "id": 165,
+    "name": "Hot Wheels Track Builder",
+    "insertDate": "2024-01-25T16:00:00",
+    "description": "Creative Hot Wheels Track Builder Unlimited system allows designing and building custom racing tracks. Various stunt pieces including loops, curves, launchers, and boosters create exciting racing action. Connects to existing Hot Wheels sets for expanding track possibilities without limits. Includes Hot Wheels die-cast car to start racing immediately after assembly. Track pieces compatible with standard Hot Wheels orange track for expanded building options. Design options include gravity-powered or motor-boosted sections for different racing experiences. Storage bin doubles as track component for space-efficient organization when playtime ends. Suitable for ages 6 and up encouraging creativity and problem-solving through building challenges. Additional track packs and cars available separately for expanding collection over time. Classic toy brand that has inspired car enthusiasm in children for over 50 years.",
+    "categoryName": "Toys & Games",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400",
+    "price": 1150
+  },
+  {
+    "id": 166,
+    "name": "Catan Board Game",
+    "insertDate": "2024-01-25T16:30:00",
+    "description": "Strategic Catan board game has players collect resources and build settlements on mysterious island. Trade wood, brick, sheep, wheat, and ore with other players to build roads and cities. First player to reach 10 victory points wins through various development strategies. Modular board creates different island layout every game for endless replayability. No player elimination keeps everyone engaged until final victory points counted. Expansion packs add seafarers, cities and knights, and traders and barbarians for extended play. Suitable for ages 10 and up with 3-4 players base game expandable to 6. Gateway strategy game introducing eurogame mechanics to new board game enthusiasts. Over 30 million copies sold worldwide in 40 languages demonstrating global popularity. Klaus Teuber designed masterpiece that launched modern board game renaissance.",
+    "categoryName": "Toys & Games",
+    "image": "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=400",
+    "price": 3160
+  },
+  {
+    "id": 167,
+    "name": "Play-Doh Modeling Compound",
+    "insertDate": "2024-01-25T17:00:00",
+    "description": "Classic Play-Doh modeling compound sparks creativity and imagination in children through hands-on play. Non-toxic formula safe for children to squish, sculpt, and shape into endless creations. Reusable compound allows creating again and again when stored in airtight containers. Bright vibrant colors mix together to create new shades and color combinations. Various playsets available from kitchen creations to construction zones for themed play. Develops fine motor skills and hand-eye coordination through squeezing and shaping activities. Suitable for ages 2 and up providing sensory play experience for toddlers and preschoolers. Hasbro quality ensures consistent texture and vibrant colors batch after batch. Compound made primarily from flour, water, and salt for safe play experience. Classic toy that has inspired creativity in children since 1956.",
+    "categoryName": "Toys & Games",
+    "image": "https://images.unsplash.com/photo-1558060370-d644479cb6f7?w=400",
+    "price": 1800
+  },
+  {
+    "id": 168,
+    "name": "Rubik's Cube Puzzle",
+    "insertDate": "2024-01-25T17:30:00",
+    "description": "Iconic Rubik's Cube 3x3 puzzle challenges players to align colors on all six sides. Over 43 quintillion possible combinations with only one solution for each scramble. Smooth turning mechanism allows fast solving speeds for competitive cubers and casual players. Stickerless design with colored plastic tiles prevents peeling and fading over time. Speed cube versions feature magnetic positioning for precise alignment and faster solves. Solution guide included for beginners learning to solve the classic puzzle. Competitive sport with World Cube Association governing official competitions worldwide. Develops problem-solving skills, spatial awareness, and patience through challenging gameplay. Collectible special editions feature branded designs and alternative shapes beyond classic cube. Invented by Erno Rubik in 1974 becoming best-selling toy of all time.",
+    "categoryName": "Toys & Games",
+    "image": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=400",
+    "price": 2590
+  },
+  {
+    "id": 169,
+    "name": "Nerf Blaster Elite",
+    "insertDate": "2024-01-25T18:00:00",
+    "description": "Exciting Nerf Elite 2.0 blaster delivers foam dart blasting action for indoor and outdoor play. Motorized blasting powers rapid-fire action for overwhelming opponents in Nerf battles. 25-dart drum provides ample ammo before needing to reload during intense battles. Darts fly up to 90 feet for long-distance targeting and competitive play. Slam fire action allows holding trigger and pumping for continuous rapid firing. Tactical rails accommodate Nerf accessories for customizing blaster configuration. Compatible with most Nerf Elite darts for easy resupply and replacement. Safety glasses included for eye protection during active play sessions. Suitable for ages 8 and up with adult supervision recommended for younger children. Active play encourages running, aiming, and coordination skills through exciting battles.",
+    "categoryName": "Toys & Games",
+    "image": "https://images.unsplash.com/photo-1560859251-d563a49c5e4a?w=400",
+    "price": 4400
+  },
+  {
+    "id": 170,
+    "name": "Fisher-Price Baby Gym",
+    "insertDate": "2024-01-25T18:30:00",
+    "description": "Engaging Fisher-Price Deluxe Kick and Play Piano Gym grows with baby through four play modes. Lay and play, tummy time, sit and play, and take along modes adapt to developmental stages. Five activity toys and self-discovery mirror encourage reaching and grasping skills. Piano keys respond to baby's kicks with music, lights, and sounds for cause-and-effect learning. Soft padded mat provides comfortable surface for playtime on floor. Machine washable mat for easy cleaning after spills and accidents. Musical settings include long play, short play, and baby-activated options for variety. Suitable from birth through toddler years providing years of play value. Smart Stages technology offers three levels of songs and sounds as baby grows. Classic Fisher-Price quality trusted by parents for over 85 years.",
+    "categoryName": "Toys & Games",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400",
+    "price": 2670
+  }
+]
